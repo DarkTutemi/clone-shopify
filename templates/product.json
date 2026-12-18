@@ -1,21 +1,508 @@
 {
   "sections": {
     "main": {
-      "type": "zavelyn-v4-pdp-main",
-      "settings": {}
+      "type": "zvhc-pdp-main",
+      "settings": {
+        "tp_rating": "4.9",
+        "tp_reviews": "28,490",
+        "eyebrow": "✦ ACCELERATED EDGE & FOLLICLE RESTORATION • 3A–4C NATURAL COILS",
+        "short_title": "BotanaRoots™ Batana Hair Growth & Edge Oil",
+        "spec_label": "",
+        "subtitle": "Unrefined Honduran Batana for thinning edges, fragile hairlines & slow-growing crowns. A 90-second nightly ritual built for 3A–4C coils, locs & protective styles. 100% raw. Wildcrafted. Nothing added.",
+        "benefit_1": "Wake up thinning edges: Rich in natural tocotrienols and oleic acid to revive hairlines damaged by wig glue, braid tension & traction stress",
+        "benefit_2": "Zero mineral oil or petroleum: 100% raw, unrefined Honduran Batana sinks directly into dry roots without coating strands in heavy grease",
+        "benefit_3": "Protective style safe: Easily melts between braids, under sew-in tracks, along locs, and leave-outs for 3A–4C textures with zero flaking",
+        "container_unit": "Jar",
+        "enable_subscription_tabs": true,
+        "tier1_title": "Buy 1 Get 1 FREE (2x 120ml Jars)",
+        "tier1_title_mobile": "Buy 1 Get 1 FREE",
+        "tier1_badge": "BOGO · 2 Jars",
+        "tier1_sub": "60-Day Starter Routine · 2 Jars Fulfillment (1 Jar + 1 FREE)",
+        "tier2_top_badge": "MOST POPULAR",
+        "tier2_title": "Buy 2 Get 2 FREE (4x 120ml Jars)",
+        "tier2_title_mobile": "Buy 2 Get 2 FREE",
+        "tier2_badge": "BOGO · 4 Jars",
+        "tier2_sub": "60-Day Intensive Course · 4 Jars Fulfillment (2 Jars + 2 FREE)",
+        "tier3_top_badge": "BEST VALUE",
+        "tier3_title": "Buy 4 Get 4 FREE + Extra 10% OFF (8x 120ml Jars)",
+        "tier3_title_mobile": "Buy 4 Get 4 FREE",
+        "tier3_badge": "BOGO + Extra 10% · 8 Jars",
+        "tier3_extra_pill": "+ EXTRA 10% OFF",
+        "tier3_mobile_badge": "BOGO · 8 Jars",
+        "tier3_sub": "120-Day Full Restoration · 8 Jars Fulfillment (4 Jars + 4 FREE + 10% OFF)",
+        "cta_text": "RECLAIM MY EDGES",
+        "enable_upsell": false,
+        "upsell_title": "Add BotanaRoots™ Batana Hair Growth & Edge Oil",
+        "upsell_sub": "Daily precision dropper oil for targeted follicle stimulation",
+        "upsell_image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/zvhc-3256807907799249-hero.jpg?v=1795584519",
+        "upsell_price": "$39.99",
+        "upsell_variant_id": "",
+        "guarantee_heading": "THE 60-DAY EDGE RECOVERY PROMISE",
+        "guarantee_text": "Give your hairline 60 days. Take a photo on Day 1 and Day 60. If you don’t see fuller, healthier edges and visible new baby hairs, simply email us at support@tryzavelyn.com with your photos for an immediate 100% refund — no questions asked. You risk nothing; your edges gain everything.",
+        "how_to_text": "THE 90-SECOND EDGE RITUAL: 1) Section dry or damp hair into 4 quadrants exposing edges or crown. 2) Scoop a pea-sized amount directly from the 120ml jar with clean fingertips and warm between palms for 3 seconds until melted into a golden lipid oil. 3) Gently massage melted oil into edges, temples, and scalp with circular motions for 60 seconds. 4) Smooth excess down ends and wrap under a satin bonnet overnight. Use 3–4x weekly.",
+        "safety_text": "Patch test on inner arm 24 hours prior to first use. For external cosmetic hair and scalp conditioning only. Avoid direct contact with eyes; rinse with cool water if contact occurs. If pregnant, nursing, or managing an active scalp condition, consult your physician. Keep out of reach of children.",
+        "inci_text": "INCI: Elaeis Oleifera Kernel Oil (100% Pure Raw Honduran Batana Butter/Oil). 100% naturally derived. Zero mineral oil, petroleum, silicones, sulfates, fragrance, or parabens.",
+        "show_doctor_card": true,
+        "doctor_quote": "With so many fakes flooding the market, BotanaRoots’s Oil stood out as the purest we tested. It shows proven efficacy in supporting scalp health, strengthening follicles, and promoting visibly thicker hair growth, including visible improvements along thinning edges and alopecia patches.",
+        "doctor_name": "Dr. Elaine Matthews",
+        "doctor_role": "Hair Restoration Specialist",
+        "countdown_enabled": false,
+        "campaign_badge": "LIMITED BOTANICAL ALLOCATION",
+        "campaign_heading": "Save up to 45% + Free US Shipping over $69",
+        "countdown_end": "2026-12-01T23:59:59"
+      }
     },
-    "story": {
-      "type": "zavelyn-v4-pdp-story",
-      "settings": {}
+    "before_after": {
+      "type": "zvhc-pdp-before-after",
+      "blocks": {
+        "phase_1": {
+          "type": "phase",
+          "settings": {
+            "badge": "PHASE 01",
+            "time": "WEEK 1–2",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/1_96760bf0-a1b8-43b7-b6b2-3e530a922d52.webp?v=1795533939",
+            "title": "The Absorption",
+            "desc": "You notice it the first night: no grease slick, no heavy cast. Raw batana is thin enough to sink into your scalp, so it feeds the follicle instead of sitting on your hairline waiting to stain a pillowcase.",
+            "milestone": "No grease, no buildup"
+          }
+        },
+        "phase_2": {
+          "type": "phase",
+          "settings": {
+            "badge": "PHASE 02",
+            "time": "WEEK 3–4",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/2.webp?v=1795533938",
+            "title": "Less Shedding At The Part",
+            "desc": "Your comb and your shower drain tell you before the mirror does. Breakage at the hairline slows because your edges are hydrated enough to bend under tension instead of snapping.",
+            "milestone": "Reduced breakage"
+          }
+        },
+        "phase_3": {
+          "type": "phase",
+          "settings": {
+            "badge": "PHASE 03",
+            "time": "WEEK 10–12",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/3.webp?v=1795533939",
+            "title": "The Baby Hairs",
+            "desc": "Short, dense fuzz fills in along your temples and your part stops looking wide. Same lighting, same angle, two-week photos — this is where the difference becomes undeniable.",
+            "milestone": "Visible new growth"
+          }
+        }
+      },
+      "block_order": ["phase_1", "phase_2", "phase_3"],
+      "settings": {
+        "eyebrow": "THE 12-WEEK EDGE PROTOCOL",
+        "title": "What 3–12 Weeks of Raw Batana Does For Your Edges",
+        "subtitle": "The original. Cold-pressed, unrefined, and the reason 14,800+ women stopped buying drugstore oils.",
+        "cta_label": "START MY PROTOCOL →"
+      }
     },
-    "shipping": {
-      "type": "zavelyn-pdp-shipping",
-      "settings": {}
+    "reviews": {
+      "type": "zvhc-pdp-reviews",
+      "blocks": {
+        "rev_1": {
+          "type": "review",
+          "settings": {
+            "name": "Amara O.",
+            "badge": "★ VERIFIED BUYER • 4C COILS",
+            "text": "I was skeptical because I’ve bought so-called batana oils before that were clearly coconut oil with a nice label. This one is thick and smells like the real thing. My edges are back. Simple as that.",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/1_1.webp?v=1795535093"
+          }
+        },
+        "rev_2": {
+          "type": "review",
+          "settings": {
+            "name": "Simone W.",
+            "badge": "★ VERIFIED BUYER • TRACTION ALOPECIA",
+            "text": "My edges were gone from years of tight ponytails. Eight weeks of nightly use and I have actual hair along my temples again. I stopped wearing tight styles too, which mattered just as much.",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/2_1.webp?v=1795535094"
+          }
+        },
+        "rev_3": {
+          "type": "review",
+          "settings": {
+            "name": "Imani D.",
+            "badge": "★ VERIFIED BUYER • LACE WIG WEARER",
+            "text": "I apply this to my braided base under the wig twice a week. My scalp doesn’t flake and my hairline hasn’t thinned out from wearing closures. I don’t install without it now.",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/Screenshot_2026-11-24_224417.png?v=1795535097"
+          }
+        },
+        "std_1": {
+          "type": "standard",
+          "settings": {
+            "title": "100% Unrefined Plant Lipids",
+            "desc": "Cold-pressed oils extracted without harsh chemical solvents, coal tar, or mineral oil diluents."
+          }
+        },
+        "std_2": {
+          "type": "standard",
+          "settings": {
+            "title": "Zero Heavy Mineral Oil or Silicones",
+            "desc": "Gentle botanical formulations that absorb completely, leaving no waxy grey residue on dark scalps."
+          }
+        },
+        "std_3": {
+          "type": "standard",
+          "settings": {
+            "title": "60-Day Satisfaction Guarantee",
+            "desc": "If you are not completely satisfied with your edge results within 60 days, email support@tryzavelyn.com for a full refund."
+          }
+        }
+      },
+      "block_order": ["rev_1", "rev_2", "rev_3", "std_1", "std_2", "std_3"],
+      "settings": {
+        "top_eyebrow": "VERIFIED TRANSPARENCY",
+        "top_title": "Customer Reviews & Formulation Integrity",
+        "top_subtitle": "We collect authentic feedback exclusively from verified purchasers after order delivery.",
+        "left_eyebrow": "VERIFIED COMMUNITY SPOTLIGHT",
+        "left_title": "The Reviews That Started The Waitlist",
+        "cta_label": "ORDER NOW WITH RISK-FREE SATISFACTION",
+        "right_eyebrow": "QUALITY COMMITMENT",
+        "right_title": "Our Clean Cosmetic Standard",
+        "interstitial_image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/5.webp?v=1795535511"
+      }
+    },
+    "vs_drugstore": {
+      "type": "zvhc-pdp-vs-drugstore",
+      "blocks": {
+        "row_1": {
+          "type": "row",
+          "settings": {
+            "label": "FIRST INGREDIENT",
+            "brand_text": "100% cold-pressed Batana",
+            "competitor_text": "Mineral oil"
+          }
+        },
+        "row_2": {
+          "type": "row",
+          "settings": {
+            "label": "INGREDIENT COUNT",
+            "brand_text": "One. That’s the entire list.",
+            "competitor_text": "Eleven, including dyes and fragrance"
+          }
+        },
+        "row_3": {
+          "type": "row",
+          "settings": {
+            "label": "ABSORPTION",
+            "brand_text": "Sinks into the scalp in minutes",
+            "competitor_text": "Coats the strand and never absorbs"
+          }
+        },
+        "row_4": {
+          "type": "row",
+          "settings": {
+            "label": "EDGE RESULTS",
+            "brand_text": "Visible new growth by week 6–8",
+            "competitor_text": "Softer hair, same edges"
+          }
+        }
+      },
+      "block_order": ["row_1", "row_2", "row_3", "row_4"],
+      "settings": {
+        "eyebrow": "THE OIL AISLE IS LYING TO YOU",
+        "title": "Why 14,800+ Black Queens Ditch Drugstore Oils",
+        "subtitle": "Eleven ingredients. Two of them are fragrance. None of them are batana.",
+        "col1_label": "KEY CONCERN",
+        "brand_title": "ZAVELYN RAW BATANA OIL",
+        "brand_sub": "Single-origin, cold-pressed",
+        "competitor_title": "DRUGSTORE HAIR OILS",
+        "competitor_sub": "Mineral oil and fragrance",
+        "cta_label": "UPGRADE TO ZAVELYN BOTANICAL FORMULA →"
+      }
+    },
+    "how_it_works": {
+      "type": "zvhc-pdp-how-it-works",
+      "blocks": {
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "step_num": "01",
+            "phase_badge": "SECTION & ACCESS",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/1_3.webp?v=1795538610",
+            "title": "Section Your Hair",
+            "desc": "Part dry or lightly damp hair into four workable sections. Expose the hairline, temples, crown, or parting lines where follicle nourishment is needed most.",
+            "pro_tip": "Ideal for targeted scalp access under box braids, twists, and sew-ins."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "step_num": "02",
+            "phase_badge": "WARM FROM JAR",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/2_2.webp?v=1795538610",
+            "title": "Warm a Small Amount",
+            "desc": "Scoop a pea-sized amount directly from the 120ml jar with clean fingertips. Rub your palms together for three seconds until the raw butter melts into a rich, golden lipid oil.",
+            "pro_tip": "A little goes a long way — body heat instantly liquefies pure raw Batana. No dropper, no dilution."
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "step_num": "03",
+            "phase_badge": "MASSAGE & NOURISH",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/3_1.webp?v=1795538611",
+            "title": "Massage & Nourish",
+            "desc": "Gently press and massage the melted oil into your scalp, hairline, temples, and nape using circular fingertip motions for 60 seconds. Boosts microcirculation without stressing delicate baby hairs.",
+            "pro_tip": "Use the pads of your fingers, never nails, to protect sensitive hairlines."
+          }
+        },
+        "step_4": {
+          "type": "step",
+          "settings": {
+            "step_num": "04",
+            "phase_badge": "SEAL & PROTECT",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/4.webp?v=1795538610",
+            "title": "Complete Your Ritual",
+            "desc": "Smooth any remaining oil down the lengths and ends to seal the cuticle. Leave on overnight under a satin bonnet, or apply 30 minutes before wash day as a deep lipid soak.",
+            "pro_tip": "Practice 3–4 nights weekly for visible new edge growth within 3–6 weeks."
+          }
+        }
+      },
+      "block_order": ["step_1", "step_2", "step_3", "step_4"],
+      "settings": {
+        "eyebrow": "✦ FOUR-STEP RESTORATIVE APPLICATION",
+        "title": "How To Practice The Batana Edge & Follicle Ritual",
+        "subtitle": "A simple, transformative ritual designed for natural coils and protective styles. Unrefined Honduran Batana butter warms to liquid gold in seconds."
+      }
+    },
+    "protective_styles": {
+      "type": "zvhc-pdp-protective-styles",
+      "blocks": {
+        "card_1": {
+          "type": "card",
+          "settings": {
+            "icon": "✨",
+            "title": "Knotless Braids & Twists",
+            "tag": "BETWEEN BRAID ROWS",
+            "desc": "Drop oil directly onto the exposed scalp between your rows twice a week. Massage with fingertips — not nails — so you’re stimulating the follicle instead of scratching it open."
+          }
+        },
+        "card_2": {
+          "type": "card",
+          "settings": {
+            "icon": "👑",
+            "title": "Lace Front Wigs & Weaves",
+            "tag": "UNDER YOUR LACE",
+            "desc": "Apply to your braided base before the wig goes on. Keeps the hairline hydrated so sustained tension from the lace doesn’t thin it out over months of wear."
+          }
+        },
+        "card_3": {
+          "type": "card",
+          "settings": {
+            "icon": "🌿",
+            "title": "Locs & Low Manipulation",
+            "tag": "LOC SCALP DROPS",
+            "desc": "Two drops per section, directly on the scalp between locs. Keeps your scalp fed without greasing the locs themselves or loosening a fresh retwist."
+          }
+        },
+        "card_4": {
+          "type": "card",
+          "settings": {
+            "icon": "🤎",
+            "title": "Raw 3A–4C Natural Coils",
+            "tag": "EDGE MASSAGE",
+            "desc": "Two drops at each temple, sixty seconds of circular massage, every night. Consistency is the entire protocol — missed nights are what flatten the results."
+          }
+        }
+      },
+      "block_order": ["card_1", "card_2", "card_3", "card_4"],
+      "settings": {
+        "eyebrow": "✦ ENGINEERED FOR HOW YOU WEAR YOUR HAIR",
+        "title": "Made For Hairlines That Live Under Braids And Lace",
+        "subtitle": "Oil goes on the scalp. Here’s exactly where it belongs in each style."
+      }
+    },
+    "harvest_origin": {
+      "type": "zvhc-pdp-harvest-origin",
+      "blocks": {
+        "pillar_1": {
+          "type": "pillar",
+          "settings": {
+            "icon": "🌴",
+            "title": "Wild Rainforest Canopy",
+            "desc": "Gathered by local indigenous communities from wild-growing palm nuts. Never cultivated on monoculture industrial plantations; zero chemical pesticides or artificial fertilizers."
+          }
+        },
+        "pillar_2": {
+          "type": "pillar",
+          "settings": {
+            "icon": "🔥",
+            "title": "Artisanal Wood-Fire Roasting",
+            "desc": "Traditional wood-fire roasting releases active phytosterols and gives authentic Batana its dark golden hue and natural roasted aroma. Pure cold expeller-pressed with zero chemical solvents."
+          }
+        },
+        "pillar_3": {
+          "type": "pillar",
+          "settings": {
+            "icon": "🔬",
+            "title": "Lipid Barrier Affinity",
+            "desc": "With over 50% oleic acid (Omega-9), Batana oil mimics the scalp's natural cutaneous sebum, allowing deep penetration into hair cuticles rather than sitting heavy on the surface."
+          }
+        }
+      },
+      "block_order": ["pillar_1", "pillar_2", "pillar_3"],
+      "settings": {
+        "eyebrow": "BOTANICAL SOURCING HERITAGE",
+        "title": "Wild-Harvested Honduran Batana",
+        "subtitle": "Sourced directly from native Elaeis oleifera palms in the tropical rainforest canopy of La Mosquitia, Honduras. Produced using centuries-old artisanal roasting that preserves delicate phytosterols and restorative bio-lipids."
+      }
+    },
+    "regimen_pair": {
+      "type": "zvhc-pdp-regimen-pair",
+      "settings": {
+        "enable_section": false,
+        "step_label": "PERFECT RITUAL COMPANION",
+        "cta_label": "+ ADD TO RITUAL"
+      }
+    },
+    "faq": {
+      "type": "zvhc-pdp-faq",
+      "blocks": {
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "How soon can I expect baby hairs and edge regrowth?",
+            "answer": "Most women with Type 3A–4C textures and thinning edges from protective styles notice reduced shedding and active baby hair awakening within <strong>3 to 4 weeks</strong> of consistent nightly application. Visible, dense restoration along temple edges and sparse crown areas typically manifests within <strong>6 to 8 weeks</strong>."
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "Is this safe to use with box braids, locs, weaves, and lace wigs?",
+            "answer": "Yes, absolutely! It is ideal for protective styles. Scoop a small pea-sized amount directly from the 120ml jar, warm gently between fingertips until melted, and press along exposed partings between braids, under weave tracks, or around delicate hairlines to relieve scalp tightness, prevent traction stress, and lock in moisture without sticky buildup."
+          }
+        },
+        "faq_3": {
+          "type": "faq",
+          "settings": {
+            "question": "What is authentic Honduran Batana and how is it sourced?",
+            "answer": "Authentic raw Batana is extracted from the wild American oil palm (<em>Elaeis oleifera</em>) nuts native to the La Mosquitia rainforest of Honduras. Handcrafted by indigenous Miskito communities using time-honored artisanal roasting, the unrefined raw butter yields a rich, warm roasted coffee-nut aroma, dark golden lipid color, and concentrated fatty acids (Omega-9 &amp; Omega-6) that nourish dormant follicles."
+          }
+        },
+        "faq_4": {
+          "type": "faq",
+          "settings": {
+            "question": "How should I apply the raw butter from the 120ml wide-mouth jar?",
+            "answer": "1. <strong>Section:</strong> Part hair into 4 manageable sections exposing hairline, temples, or parting lines where nourishment is needed most.<br>2. <strong>Scoop:</strong> Scoop a pea-sized amount directly from the 120ml wide-mouth jar with clean, dry fingertips or a spatula.<br>3. <strong>Warm:</strong> Rub fingertips together for 3 seconds — body heat instantly liquefies the raw Honduran butter into a rich, golden lipid oil.<br>4. <strong>Massage:</strong> Gently press and massage into the scalp and edges using circular fingertip motions for 60 seconds. Smooth any excess down lengths to seal cuticles."
+          }
+        },
+        "faq_5": {
+          "type": "faq",
+          "settings": {
+            "question": "Can I leave this raw butter on overnight as an intensive conditioning soak?",
+            "answer": "Yes! Leaving the raw melted butter on overnight under a satin bonnet or silk wrap allows the botanical lipids to thoroughly soften brittle cuticles, soothe dry roots, and restore fragile hairlines. Cleanse with your gentle shampoo on your regular wash day."
+          }
+        },
+        "faq_6": {
+          "type": "faq",
+          "settings": {
+            "question": "Does this raw butter wash out cleanly with regular shampoo?",
+            "answer": "Because BotanaRoots™ contains 100% pure raw botanical butter with zero synthetic silicones, mineral oils, or paraffin waxes, it melts completely on skin contact and rinses out cleanly with one to two gentle shampoo lathers without leaving gummy residue."
+          }
+        },
+        "faq_7": {
+          "type": "faq",
+          "settings": {
+            "question": "What is the shelf life and proper storage condition for the 120ml jar?",
+            "answer": "Stored in its wide-mouth jar with the lid firmly secured in a cool, dry place away from direct sunlight, the 100% pure raw formula maintains full botanical potency for up to 24 months unopened (12 months after opening). In cooler room temperatures, the raw butter naturally stays firm; simply warm between clean fingertips before applying."
+          }
+        },
+        "faq_8": {
+          "type": "faq",
+          "settings": {
+            "question": "How does shipping work, and how do I qualify for Free US Shipping?",
+            "answer": "<strong>Free Standard US Shipping</strong> is automatically applied at checkout for all eligible US orders with a subtotal of <strong>$69 USD and above</strong>. Orders below $69 USD incur standard calculated delivery fees.<br><br>All orders are inspected, packaged, and dispatched within 24 to 48 business hours with complete carrier tracking details emailed upon dispatch."
+          }
+        },
+        "faq_9": {
+          "type": "faq",
+          "settings": {
+            "question": "What is your 60-Day Edge Recovery Promise?",
+            "answer": "Give your hairline 60 days. Take a photo on Day 1 and Day 60. If you are not completely satisfied with your results, simply email us at <strong>support@tryzavelyn.com</strong> with your order confirmation number for a full refund."
+          }
+        }
+      },
+      "block_order": ["faq_1", "faq_2", "faq_3", "faq_4", "faq_5", "faq_6", "faq_7", "faq_8", "faq_9"],
+      "settings": {
+        "eyebrow": "FREQUENTLY ASKED QUESTIONS",
+        "title": "Everything You Need To Know",
+        "subtitle": "Clear answers about our botanical sourcing, routine application, free US shipping over $69, and satisfaction guarantee.",
+        "show_insight_card": true,
+        "insight_eyebrow": "ZAVELYN FORMULATION INSIGHT",
+        "insight_title": "Cosmetic Science & Botanical Efficacy",
+        "insight_text": "BotanaRoots™ is 100% pure, unrefined raw Honduran Batana (Elaeis oleifera kernel oil) formulated with zero additives, fillers, or essential oils. Characterized by a concentrated botanical lipid matrix rich in oleic acid (Omega-9, ~50–60%) and linoleic acid (Omega-6), these natural botanical fatty acids possess high biocompatibility with the hair shaft's epicuticular lipid layer. Sourced as a solid-to-liquid raw butter that liquefies instantly at body temperature, the pure unrefined lipids penetrate intercellular cuticular spaces, delivering restorative emollient slip, sealing moisture along fragile edges, and dramatically reducing mechanical combing friction without weighing down hair fibers.",
+        "insight_attribution": "Zavelyn Hair Care · Product Formulation Team (Cosmetic Science & Botanical R&D)"
+      }
+    },
+    "delivery_guarantee": {
+      "type": "zvhc-pdp-delivery-guarantee",
+      "blocks": {
+        "feat_1": {
+          "type": "feature",
+          "settings": {
+            "icon": "⏱",
+            "title": "24–48h Dispatch",
+            "desc": "Rapid order processing from regional US fulfillment hubs."
+          }
+        },
+        "feat_2": {
+          "type": "feature",
+          "settings": {
+            "icon": "📦",
+            "title": "Insured Transit",
+            "desc": "Full protection against lost, stolen, or damaged parcels."
+          }
+        },
+        "feat_3": {
+          "type": "feature",
+          "settings": {
+            "icon": "🔍",
+            "title": "Tracking Updates",
+            "desc": "Instant carrier tracking notifications via SMS and email."
+          }
+        },
+        "feat_4": {
+          "type": "feature",
+          "settings": {
+            "icon": "💰",
+            "title": "60-Day Guarantee",
+            "desc": "60-Day Edge Recovery Promise for complete confidence."
+          }
+        }
+      },
+      "block_order": ["feat_1", "feat_2", "feat_3", "feat_4"],
+      "settings": {
+        "image_1_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/5555.webp?v=1792856415",
+        "image_2_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/44444.webp?v=1792856415",
+        "eyebrow": "🚚 FAST & INSURED TRACKED US DELIVERY",
+        "title": "Doorstep Delivery Guarantee<br>&amp; Real-Time Tracking",
+        "description": "Every Zavelyn order is cushioned in heavy-duty protective packaging, inspected for quality, and dispatched from regional US warehouses within 24–48 business hours. We partner directly with USPS, FedEx, and DHL Express to guarantee rapid, dependable doorstep transit."
+      }
+    },
+    "customer_reviews": {
+      "type": "zvhc-pdp-customer-reviews",
+      "settings": {
+        "enable_section": true,
+        "eyebrow": "★ VERIFIED COMMUNITY REVIEWS",
+        "title": "Real Queens. Real Edges. Real Growth.",
+        "subtitle": "See what 28,490+ women experienced after replacing drugstore petroleum oils with pure, single-origin Honduran Batana.",
+        "score": "4.9",
+        "total_reviews": "28,490"
+      }
     }
   },
   "order": [
     "main",
-    "story",
-    "shipping"
+    "before_after",
+    "reviews",
+    "vs_drugstore",
+    "how_it_works",
+    "protective_styles",
+    "harvest_origin",
+    "regimen_pair",
+    "faq",
+    "delivery_guarantee",
+    "customer_reviews"
   ]
 }

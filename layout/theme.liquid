@@ -18,7 +18,7 @@
 
     {%- liquid
       assign is_haircare_route = false
-      if request.page_type == 'index'
+      if request.page_type == 'index' or request.page_type == 'product'
         assign is_haircare_route = true
       elsif template.suffix contains 'zvhc'
         assign is_haircare_route = true
@@ -28,13 +28,6 @@
         assign is_haircare_route = true
       elsif request.path contains '/pages/track-order' or page.handle == 'track-order'
         assign is_haircare_route = true
-      endif
-
-      # Protected legacy registry: ensure legacy ad landing pages never get misclassified
-      if product.handle == 'zavelyn-botanaroots-organic-batana-hair-growth-oil' or product.handle == 'zavelyn-botanaroots-bogo-special' or product.handle == 'breakout-2-0-holster-built-for-maximum-concealment-copy' or product.handle == 'zavelyn-rehabilitation-glove' or product.handle == 'babiguard-head-protector' or product.handle == 'the-yeoman-sweep' or product.handle contains 'saker' or product.handle contains 'srefalsteam'
-        unless template.suffix contains 'zvhc'
-          assign is_haircare_route = false
-        endunless
       endif
 
       if is_haircare_route

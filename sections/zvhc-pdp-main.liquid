@@ -73,309 +73,52 @@
 {% endif %}
 
 {% comment %} =========================================================================
-   PER-PRODUCT DECOUPLED DATA MODEL (ALL 8 SKUS) — AUD-01, AUD-10, AUD-11
+   ONLINE STORE 2.0 MASTER DATA MODEL (Configurable via Theme Editor / JSON)
    ========================================================================= {% endcomment %}
-{% case product.handle %}
-  {% when 'zvhc-batana-deep-conditioning-hair-mask' %}
-    {% assign p_short_title = 'Batana Deep Conditioning Mask' %}
-    {% assign p_eyebrow = '✦ For coils that snap, not stretch' %}
-    {% assign p_spec_label = '120g | 8–10 treatments' %}
-    {% assign p_container = 'Jar' %}
-    {% assign p_unit_label = '1 Jar (120g)' %}
-    {% assign p_duo_label = '2 Jars (120g)' %}
-    {% assign p_trio_label = '3 Jars (120g)' %}
-    {% assign p_subtitle = 'Restore elasticity to high-porosity coils. Repair wig friction breakage in one treatment.' %}
-    {% assign p_benefit1 = 'Seals cuticles to lock moisture 48+ hours—no more brittle, crunchy coils by day 3' %}
-    {% assign p_benefit2 = 'Batana oil penetrates deep into thirsty strands; biotin strengthens before breakage starts' %}
-    {% assign p_benefit3 = 'Rosemary stimulates scalp blood flow while mask sits—growth happens under your protective style' %}
-    {% assign pill1 = 'Stops Mid-Shaft Snapping' %}
-    {% assign pill2 = 'Wig-Safe Formula' %}
-    {% assign pill3 = 'High Porosity Relief' %}
-    {% assign pill4 = 'Instant Elasticity' %}
-    {% assign pill5 = '48h Moisture Lock' %}
-    {% assign pill6 = 'Biotin-Fortified' %}
-    {% assign p_cta_text = 'Restore My Coils' %}
-    {% assign p_guarantee = 'If your coils don’t feel softer & stretchier within 3 uses, we’ll refund you. That’s our Batana Promise.' %}
-    {% assign p_how_to = 'After shampooing, gently squeeze out excess water. Scoop a generous amount and work evenly through clean, damp mid-lengths and ends. Comb through with fingers or a wide-tooth comb. Leave on for 5 to 10 minutes for express detangling, or 15 to 20 minutes under a shower cap for intensive lipid penetration. Rinse thoroughly with lukewarm water until clean. Use 1–2 times weekly.' %}
-    {% assign p_safety = 'For external cosmetic hair conditioning only. Avoid direct contact with eyes; rinse immediately with cool water if contact occurs. Do not apply directly to broken scalp skin. Discontinue use if irritation develops.' %}
-    {% assign p_inci = 'Aqua, Cetearyl Alcohol, Steartrimonium Chloride, Elaeis Oleifera Kernel Oil (Batana Oil), Cocos Nucifera (Coconut) Oil, Ricinus Communis (Castor) Seed Oil, Camellia Japonica Seed Oil, Zingiber Officinale (Ginger) Root Extract, Biotin, Glycerin, Hydroxyethylcellulose, Dimethiconol, Phenoxyethanol, Ethylhexylglycerin, Aroma.' %}
-    {% assign upsell_title = 'Add Pure Batana Hair Growth & Edge Oil (60ml)' %}
-    {% assign upsell_sub = 'Pre-wash scalp treatment to stimulate roots before deep masking' %}
-    {% assign upsell_img = 'https://cdn.shopify.com/s/files/1/0826/2483/9865/files/zvhc-3256807907799249-hero.jpg?v=1795584519' %}
-    {% assign upsell_price = '$39.99' %}
-    {% assign upsell_price_num = 39.99 %}
-    {% assign upsell_vid = '68580229218489' %}
+{% assign p_short_title = section.settings.short_title | default: product.title %}
+{% assign p_eyebrow = section.settings.eyebrow | default: '✦ ACCELERATED EDGE & FOLLICLE RESTORATION • 3A–4C NATURAL COILS' %}
+{% assign p_spec_label = section.settings.spec_label %}
+{% assign p_container = section.settings.container_unit | default: 'Jar' %}
+{% assign p_unit_label = section.settings.tier1_title | default: 'Buy 1 Get 1 FREE (2x 120ml Jars)' %}
+{% assign p_duo_label = section.settings.tier2_title | default: 'Buy 2 Get 2 FREE (4x 120ml Jars)' %}
+{% assign p_trio_label = section.settings.tier3_title | default: 'Buy 4 Get 4 FREE + Extra 10% OFF (8x 120ml Jars)' %}
+{% assign p_subtitle = section.settings.subtitle | default: product.description | strip_html | truncatewords: 35 %}
+{% assign p_benefit1 = section.settings.benefit_1 %}
+{% assign p_benefit2 = section.settings.benefit_2 %}
+{% assign p_benefit3 = section.settings.benefit_3 %}
+{% assign pill1 = section.settings.pill_1 %}
+{% assign pill2 = section.settings.pill_2 %}
+{% assign pill3 = section.settings.pill_3 %}
+{% assign pill4 = section.settings.pill_4 %}
+{% assign pill5 = section.settings.pill_5 %}
+{% assign pill6 = section.settings.pill_6 %}
+{% assign p_cta_text = section.settings.cta_text | default: 'RECLAIM MY EDGES' %}
+{% assign p_guarantee = section.settings.guarantee_text %}
+{% assign p_how_to = section.settings.how_to_text %}
+{% assign p_safety = section.settings.safety_text %}
+{% assign p_inci = section.settings.inci_text %}
 
-  {% when 'zvhc-batana-hair-growth-oil' %}
-    {% assign p_short_title = 'Batana Hair Growth & Edge Oil' %}
-    {% assign p_eyebrow = '✦ SCALP NOURISHMENT & EDGE STRENGTHENING • 3A–4C NATURAL COILS' %}
-    {% assign p_spec_label = '60ml (2 fl oz) · Precision Dropper · Cold-Pressed Batana Scalp Oil' %}
-    {% assign p_container = 'Bottle' %}
-    {% assign p_unit_label = '1 Bottle (60ml)' %}
-    {% assign p_duo_label = '2 Bottles (60ml)' %}
-    {% assign p_trio_label = '3 Bottles (60ml)' %}
-    {% assign p_subtitle = 'Edges snatched out by braids, wigs, and tight styles? That’s not "just genetics" — it’s follicles starved under heavy mineral-oil buildup. This targeted scalp and edge treatment infuses raw Honduran Batana with Jamaican Black Castor, Jojoba, and Rosemary extract — delivered via precision dropper directly to vulnerable roots. Real women see softer, nourished edges in 3 weeks and visibly thicker, resilient hairlines in 3–6 weeks.' %}
-    {% assign p_benefit1 = 'Targeted scalp micro-drops: Precision dropper delivers concentrated botanical lipids directly to thinning edges, parts, and tension areas' %}
-    {% assign p_benefit2 = 'Multi-botanical lipid infusion: Raw Honduran Batana paired with Jamaican Black Castor, Jojoba, and Rosemary stimulates roots without heavy buildup' %}
-    {% assign p_benefit3 = 'Protective style safe: Slips easily between braids, under sew-in tracks, along locs, and leave-outs for 3A–4C textures with zero residue' %}
-    {% assign pill1 = 'Regrows Edges' %}
-    {% assign pill2 = 'Nourishes Scalp' %}
-    {% assign pill3 = 'Restores Elasticity' %}
-    {% assign pill4 = 'Restores Shine' %}
-    {% assign pill5 = 'Strengthens Follicles' %}
-    {% assign pill6 = 'Stops Breakage' %}
-    {% assign p_cta_text = 'RECLAIM MY EDGES' %}
-    {% assign p_guarantee = 'Give your hairline 30 days of consistent care with Batana Hair Growth & Edge Oil. If you don’t experience softer, more nourished edges and visible scalp vitality, simply email support@tryzavelyn.com within 30 days for a full refund under our 30-day satisfaction guarantee.' %}
-    {% assign p_how_to = 'THE 60-SECOND SCALP RITUAL: 1) Part clean, dry or damp hair into 4 quadrants. 2) Apply 3–5 drops directly to the scalp per quadrant with the precision dropper — target the hairline, nape, and part lines. 3) Massage 2–3 minutes with fingertips in circular motions to boost microcirculation. 4) Leave on overnight under a satin bonnet, or apply 30 minutes before shampooing as an intensive oil soak. Use 3–4x weekly.' %}
-    {% assign p_safety = 'Patch test on inner arm 24 hours prior to first use. For external cosmetic hair and scalp conditioning only. Avoid direct contact with eyes; rinse with cool water if contact occurs. If pregnant, nursing, or managing an active scalp condition, consult your physician. Keep out of reach of children.' %}
-    {% assign p_inci = 'INCI: Elaeis Oleifera Kernel Oil (Raw Honduran Batana), Ricinus Communis (Jamaican Black Castor) Seed Oil, Cocos Nucifera (Coconut) Oil, Simmondsia Chinensis (Jojoba) Seed Oil, Rosmarinus Officinalis (Rosemary) Leaf Extract, Tocopherol (Vitamin E). 100% naturally derived. Zero mineral oil, petroleum, silicones, sulfates, or parabens.' %}
-    {% assign upsell_title = 'Add Nourishing Raw Batana Scalp & Edge Balm (20g)' %}
-    {% assign upsell_sub = 'Melt-on-contact barrier butter for intensive scalp moisture' %}
-    {% assign upsell_img = 'https://cdn.shopify.com/s/files/1/0826/2483/9865/files/zvhc-3256807671072569-hero.jpg?v=1795264435' %}
-    {% assign upsell_price = '$19.99' %}
-    {% assign upsell_price_num = 19.99 %}
-    {% assign upsell_vid = '68580229677241' %}
+{% assign upsell_prod = section.settings.upsell_product %}
+{% if upsell_prod != blank %}
+  {% assign upsell_title = section.settings.upsell_title | default: upsell_prod.title %}
+  {% assign upsell_sub = section.settings.upsell_sub %}
+  {% assign upsell_img = section.settings.upsell_image_url | default: upsell_prod.featured_image | image_url: width: 300 %}
+  {% assign upsell_price = upsell_prod.selected_or_first_available_variant.price | money %}
+  {% assign upsell_price_num = upsell_prod.selected_or_first_available_variant.price | divided_by: 100.0 %}
+  {% assign upsell_vid = upsell_prod.selected_or_first_available_variant.id %}
+{% else %}
+  {% assign upsell_title = section.settings.upsell_title %}
+  {% assign upsell_sub = section.settings.upsell_sub %}
+  {% assign upsell_img = section.settings.upsell_image_url %}
+  {% assign upsell_price = section.settings.upsell_price | default: '$39.99' %}
+  {% assign upsell_price_num = section.settings.upsell_price_num | default: 39.99 %}
+  {% assign upsell_vid = section.settings.upsell_variant_id %}
+{% endif %}
 
-  {% when 'zavelyn-botanaroots-organic-batana-hair-growth-oil' %}
-    {% assign p_short_title = 'BotanaRoots™ Batana Hair Growth & Edge Oil' %}
-    {% assign p_eyebrow = '✦ ACCELERATED EDGE & FOLLICLE RESTORATION • 3A–4C NATURAL COILS' %}
-    {% assign p_spec_label = '120ml (4 fl oz) · 100% Raw Honduran Batana · Wildcrafted Jar' %}
-    {% assign p_container = 'Jar' %}
-    {% assign p_unit_label = 'Buy 1 Get 1 FREE (2x 120ml Jars)' %}
-    {% assign p_duo_label = 'Buy 2 Get 2 FREE (4x 120ml Jars)' %}
-    {% assign p_trio_label = 'Buy 4 Get 4 FREE + Extra 10% OFF (8x 120ml Jars)' %}
-    {% assign p_subtitle = 'Unrefined Honduran Batana for thinning edges, fragile hairlines & slow-growing crowns. A 90-second nightly ritual built for 3A–4C coils, locs & protective styles. 100% raw. Wildcrafted. Nothing added.' %}
-    {% assign p_benefit1 = 'Wake up thinning edges: Rich in natural tocotrienols and oleic acid to revive hairlines damaged by wig glue, braid tension & traction stress' %}
-    {% assign p_benefit2 = 'Zero mineral oil or petroleum: 100% raw, unrefined Honduran Batana sinks directly into dry roots without coating strands in heavy grease' %}
-    {% assign p_benefit3 = 'Protective style safe: Easily melts between braids, under sew-in tracks, along locs, and leave-outs for 3A–4C textures with zero flaking' %}
-    {% assign pill1 = '' %}
-    {% assign pill2 = '' %}
-    {% assign pill3 = '' %}
-    {% assign pill4 = '' %}
-    {% assign pill5 = '' %}
-    {% assign pill6 = '' %}
-    {% assign p_cta_text = 'RECLAIM MY EDGES' %}
-    {% assign p_guarantee = 'THE 60-DAY EDGE RECOVERY PROMISE: Give your hairline 60 days. Take a photo on Day 1 and Day 60. If you don’t see fuller, healthier edges and visible new baby hairs, simply email us at support@tryzavelyn.com with your photos for an immediate 100% refund — no questions asked. You risk nothing; your edges gain everything.' %}
-    {% assign p_how_to = 'THE 90-SECOND EDGE RITUAL: 1) Section dry or damp hair into 4 quadrants exposing edges or crown. 2) Scoop a pea-sized amount directly from the 120ml jar with clean fingertips and warm between palms for 3 seconds until melted into a golden lipid oil. 3) Gently massage melted oil into edges, temples, and scalp with circular motions for 60 seconds. 4) Smooth excess down ends and wrap under a satin bonnet overnight. Use 3–4x weekly.' %}
-    {% assign p_safety = 'Patch test on inner arm 24 hours prior to first use. For external cosmetic hair and scalp conditioning only. Avoid direct contact with eyes; rinse with cool water if contact occurs. If pregnant, nursing, or managing an active scalp condition, consult your physician. Keep out of reach of children.' %}
-    {% assign p_inci = 'INCI: Elaeis Oleifera Kernel Oil (100% Pure Raw Honduran Batana Butter/Oil). 100% naturally derived. Zero mineral oil, petroleum, silicones, sulfates, fragrance, or parabens.' %}
-    {% assign upsell_title = 'Add BotanaRoots™ Batana Hair Growth & Edge Oil' %}
-    {% assign upsell_sub = 'Daily precision dropper oil for targeted follicle stimulation' %}
-    {% assign upsell_img = 'https://cdn.shopify.com/s/files/1/0826/2483/9865/files/zvhc-3256807907799249-hero.jpg?v=1795584519' %}
-    {% assign upsell_price = '$39.99' %}
-    {% assign upsell_price_num = 39.99 %}
-    {% assign upsell_vid = '68580229218489' %}
-
-  {% when 'zvhc-keratin-hair-building-fibers' %}
-    {% assign p_short_title = 'Keratin Hair Building Fibers' %}
-    {% assign p_eyebrow = '✦ Instant density. Visible in seconds.' %}
-    {% assign p_spec_label = '100g | Resealable pouch' %}
-    {% assign p_container = 'Pouch' %}
-    {% assign p_unit_label = '1 Pouch (100g)' %}
-    {% assign p_duo_label = '2 Pouches (100g)' %}
-    {% assign p_trio_label = '3 Pouches (100g)' %}
-    {% assign p_subtitle = 'Electrostatic plant keratin fibers cling to hair instantly—conceal thinning, parts, and scalp exposure.' %}
-    {% assign p_benefit1 = 'Fibers bond to existing hair with static charge—visible density in 10 seconds, no heat needed' %}
-    {% assign p_benefit2 = 'Perfect for widened parts, postpartum crown thinning, and bald patches under protective styles' %}
-    {% assign p_benefit3 = 'Natural plant keratin, not synthetic—breathable, lightweight, and lasts until you shampoo' %}
-    {% assign pill1 = 'Instant Coverage' %}
-    {% assign pill2 = 'Natural Keratin' %}
-    {% assign pill3 = 'Electrostatic Bond' %}
-    {% assign pill4 = 'No Heat' %}
-    {% assign pill5 = 'Postpartum-Approved' %}
-    {% assign pill6 = '100-Use Pouch' %}
-    {% assign p_cta_text = 'Build My Density' %}
-    {% assign p_guarantee = 'If fibers don’t cling, flake off within hours, or look obvious, return for a full refund or replacement.' %}
-    {% assign p_how_to = 'Style hair dry. Gently shake or pat fibers over areas of visible thinning until scalp is covered. Lightly pat hair with fingertips to distribute fibers evenly. Set with light hairspray for maximum wind and sweat resistance.' %}
-    {% assign p_safety = 'For external cosmetic hair application only. Do not inhale dust or airborne fibers. Avoid contact with eyes; if fibers enter eyes, flush immediately with warm water. Keep out of reach of children.' %}
-    {% assign p_inci = 'Keratin, Gossypium Herbaceum (Cotton) Fiber, Silica, DMDM Hydantoin, [+/- CI 77491, CI 77492, CI 77499 (Iron Oxides)].' %}
-    {% assign upsell_title = 'Add Precision Hairline & Edge Shadow Compact (4g)' %}
-    {% assign upsell_sub = 'Instant root touch-up with mirror and sponge applicator' %}
-    {% assign upsell_img = 'https://cdn.shopify.com/s/files/1/0826/2483/9865/files/zvhc-3256808781854155-hero.jpg?v=1795264431' %}
-    {% assign upsell_price = '$24.99' %}
-    {% assign upsell_price_num = 24.99 %}
-    {% assign upsell_vid = '68580492705977' %}
-
-  {% when 'zvhc-root-lift-styling-powder' %}
-    {% assign p_short_title = 'Root Lift Styling Powder' %}
-    {% assign p_eyebrow = '✦ Flat roots gone. Wig odor gone.' %}
-    {% assign p_spec_label = '10g | Directional puff' %}
-    {% assign p_container = 'Bottle' %}
-    {% assign p_unit_label = '1 Bottle (10g)' %}
-    {% assign p_duo_label = '2 Bottles (10g)' %}
-    {% assign p_trio_label = '3 Bottles (10g)' %}
-    {% assign p_subtitle = 'Micronized powder absorbs scalp oil, lifts flat roots on protective styles, and eliminates wig odor—no white cast.' %}
-    {% assign p_benefit1 = 'Directional puff targets roots under braids, twists, and wigs—adds texture without visible residue on dark scalps' %}
-    {% assign p_benefit2 = 'Absorbs sebum buildup under protective styles so hair stays fresh 5+ days between wash' %}
-    {% assign p_benefit3 = 'Neutralizes wig mustiness and scalp odor—breathe easy under your unit all day, every day' %}
-    {% assign pill1 = 'Zero White Cast' %}
-    {% assign pill2 = 'Sebum Absorber' %}
-    {% assign pill3 = 'Wig Odor Control' %}
-    {% assign pill4 = '5-Day Fresh' %}
-    {% assign pill5 = 'Lightweight' %}
-    {% assign pill6 = 'Directional Application' %}
-    {% assign p_cta_text = 'Lift My Roots' %}
-    {% assign p_guarantee = 'Use as directed. If you see white residue on dark hair or odor returns within 24 hours, we refund you.' %}
-    {% assign p_how_to = 'Shake bottle gently. Tap a small amount directly onto dry roots where volume is desired. Massage with fingertips to disperse powder and lift hair upward. Restyle anytime by massaging roots.' %}
-    {% assign p_safety = 'For external cosmetic styling only. Do not inhale airborne powder. Keep dispenser away from nose and mouth. Avoid eye contact; rinse thoroughly if product enters eyes.' %}
-    {% assign p_inci = 'Aqua, Silica Silylate, Sodium Benzoate, Octylacrylamide/Acrylates/Butylaminoethyl Methacrylate Copolymer, Citric Acid.' %}
-    {% assign upsell_title = 'Add Pure Batana Hair Growth & Edge Oil (60ml)' %}
-    {% assign upsell_sub = 'Nourish roots overnight after daytime matte volumizing' %}
-    {% assign upsell_img = 'https://cdn.shopify.com/s/files/1/0826/2483/9865/files/zvhc-3256807907799249-hero.jpg?v=1795584519' %}
-    {% assign upsell_price = '$39.99' %}
-    {% assign upsell_price_num = 39.99 %}
-    {% assign upsell_vid = '68580229218489' %}
-
-  {% when 'zvhc-precision-hairline-compact' %}
-    {% assign p_short_title = 'Precision Hairline Compact' %}
-    {% assign p_eyebrow = '✦ Filled temples. No demarcation line showing.' %}
-    {% assign p_spec_label = '4g | Compact + mirror + puff' %}
-    {% assign p_container = 'Compact' %}
-    {% assign p_unit_label = '1 Compact (4g)' %}
-    {% assign p_duo_label = '2 Compacts (4g)' %}
-    {% assign p_trio_label = '3 Compacts (4g)' %}
-    {% assign p_subtitle = 'Sweatproof powder that fills sparse areas, covers lace wig lines, and blends gray regrowth—instantly.' %}
-    {% assign p_benefit1 = 'Micronized shadow powder adheres all day—gym, humidity, dance floor, no fade or transfer' %}
-    {% assign p_benefit2 = 'Built-in mirror + puff mean precision application without guesswork—blend demarcation lines in 30 seconds' %}
-    {% assign p_benefit3 = 'Portable compact fits any clutch—touch up under wigs, after sweat sessions, before photos' %}
-    {% assign pill1 = 'Lace Wig Invisible' %}
-    {% assign pill2 = 'Sweatproof' %}
-    {% assign pill3 = 'Gray Root Cover' %}
-    {% assign pill4 = 'On-The-Go' %}
-    {% assign pill5 = 'Built-In Mirror' %}
-    {% assign pill6 = 'Dark Scalp Matched' %}
-    {% assign p_cta_text = 'Perfect My Hairline' %}
-    {% assign p_guarantee = 'If the powder shows, fades before 8 hours, or looks obvious under your lace wig, return it.' %}
-    {% assign p_how_to = 'Open the bottom compartment to retrieve the applicator puff. Dab the puff gently into the pressed powder cake. Press and blend along sparse edges, temple hollows, or gray root sections. Layer lightly until desired shadow density is achieved.' %}
-    {% assign p_safety = 'For external cosmetic application only. Avoid direct contact with eyes. If irritation occurs on facial or scalp skin, discontinue use immediately. Keep compact closed when not in use.' %}
-    {% assign p_inci = 'Mica, Squalane, Tocopherol (Vitamin E), Magnesium Stearate, Caprylic/Capric Triglyceride, Phenoxyethanol, [+/- CI 77491, CI 77492, CI 77499 (Iron Oxides)].' %}
-    {% assign upsell_title = 'Add Keratin Hair Building Fibers (100g)' %}
-    {% assign upsell_sub = 'Fill larger thinning crown areas with electrostatic keratin fibers' %}
-    {% assign upsell_img = 'https://cdn.shopify.com/s/files/1/0826/2483/9865/files/zvhc-3256811885406846-hero.jpg?v=1795264423' %}
-    {% assign upsell_price = '$34.99' %}
-    {% assign upsell_price_num = 34.99 %}
-    {% assign upsell_vid = '68580492312761' %}
-
-  {% when 'zvhc-raw-batana-scalp-balm' %}
-    {% assign p_short_title = 'Raw Batana Scalp Balm' %}
-    {% assign p_eyebrow = '✦ Tight braids stop hurting.' %}
-    {% assign p_spec_label = '20g | Metal tin' %}
-    {% assign p_container = 'Tin' %}
-    {% assign p_unit_label = '1 Tin (20g)' %}
-    {% assign p_duo_label = '2 Tins (20g)' %}
-    {% assign p_trio_label = '3 Tins (20g)' %}
-    {% assign p_subtitle = 'Melt braid tension. Seal edges. Soothe tight scalp instantly.' %}
-    {% assign p_benefit1 = 'Solid butter melts on contact—apply along braid tension lines and edges itch within minutes' %}
-    {% assign p_benefit2 = 'Raw shea creates a moisture barrier that protects fragile hairline from pulling, sweat, and friction' %}
-    {% assign p_benefit3 = 'Batana + castor combo seals edges with shine—no ashiness, no flaking, just soft boundaries' %}
-    {% assign pill1 = 'Tension Relief' %}
-    {% assign pill2 = 'Edge Sealer' %}
-    {% assign pill3 = 'Raw Shea Infused' %}
-    {% assign pill4 = 'Anti-Itch' %}
-    {% assign pill5 = 'No Flaking' %}
-    {% assign pill6 = 'Portable Tin' %}
-    {% assign p_cta_text = 'Soothe My Scalp' %}
-    {% assign p_guarantee = 'Use daily for 2 weeks under your protective style. If scalp tension doesn’t ease, we refund you.' %}
-    {% assign p_how_to = 'Scoop a pea-sized amount with clean fingertip. Warm between palms until butter melts into a smooth oil. Massage directly into dry scalp spots, or smooth over dry split ends and flyaway edges.' %}
-    {% assign p_safety = 'For external cosmetic conditioning only. Conduct a 24-hour patch test prior to first use. Do not apply to open cuts, active rashes, or broken skin. Store below 28°C (82°F) away from direct sunlight.' %}
-    {% assign p_inci = 'Elaeis Oleifera Kernel Oil (Batana Butter), Butyrospermum Parkii (Shea) Butter, Ricinus Communis (Castor) Seed Oil, Cera Alba (Beeswax), Tocopherol (Vitamin E).' %}
-    {% assign upsell_title = 'Add Pure Batana Hair Growth & Edge Oil (60ml)' %}
-    {% assign upsell_sub = 'Daily liquid scalp drops paired with overnight moisture balm' %}
-    {% assign upsell_img = 'https://cdn.shopify.com/s/files/1/0826/2483/9865/files/zvhc-3256807907799249-hero.jpg?v=1795584519' %}
-    {% assign upsell_price = '$39.99' %}
-    {% assign upsell_price_num = 39.99 %}
-    {% assign upsell_vid = '68580229218489' %}
-
-  {% when 'zvhc-botanical-curl-cream' %}
-    {% assign p_short_title = 'Botanical Curl Cream' %}
-    {% assign p_eyebrow = '✦ Definition that lasts 3 days. Zero crunch.' %}
-    {% assign p_spec_label = '100ml | Pump dispenser' %}
-    {% assign p_container = 'Bottle' %}
-    {% assign p_unit_label = '1 Bottle (100ml)' %}
-    {% assign p_duo_label = '2 Bottles (100ml)' %}
-    {% assign p_trio_label = '3 Bottles (100ml)' %}
-    {% assign p_subtitle = 'Define every coil from 3A to 4C without flaking, crunch, or that plastic feel. 72-hour hold.' %}
-    {% assign p_benefit1 = 'Argan + shea melt into coils—each spiral gets definition without stiffness or buildup' %}
-    {% assign p_benefit2 = 'Batana oil seals the cuticle so frizz doesn’t escape, even in humidity or retwist day' %}
-    {% assign p_benefit3 = 'Lasts 3 days wet or dry—refresh with water mist, no need to restyle daily' %}
-    {% assign pill1 = '72h Definition' %}
-    {% assign pill2 = 'Zero Crunch' %}
-    {% assign pill3 = 'Humidity-Proof' %}
-    {% assign pill4 = 'No Flaking' %}
-    {% assign pill5 = 'Lightweight Hold' %}
-    {% assign pill6 = 'Retwist-Ready' %}
-    {% assign p_cta_text = 'Define My Curls' %}
-    {% assign p_guarantee = 'If you get flaking or crunch within the first week, return for a full refund or swap.' %}
-    {% assign p_how_to = 'Dispense 1–2 pumps into hands. Smooth and rake through clean, damp hair from mid-lengths to ends. Scrunch hair upward toward scalp to encourage curl formation. Air dry or diffuse on low heat. Do not rinse out.' %}
-    {% assign p_safety = 'For external cosmetic hair styling only. Avoid direct contact with eyes; rinse immediately with plenty of water if contact occurs. Keep out of reach of children.' %}
-    {% assign p_inci = 'Aqua, Argania Spinosa (Argan) Kernel Oil, Hydrolyzed Keratin, Butyrospermum Parkii (Shea) Butter, Glycerin, Cetearyl Alcohol, Stearamidopropyl Dimethylamine, Polyquaternium-37, Phenoxyethanol, Ethylhexylglycerin, Citric Acid, Fragrance.' %}
-    {% assign upsell_title = 'Add 7-in-1 Botanical Hair Growth & Scalp Elixir (60ml)' %}
-    {% assign upsell_sub = 'Layer over damp curls for intense shine and cuticle seal' %}
-    {% assign upsell_img = 'https://cdn.shopify.com/s/files/1/0826/2483/9865/files/zvhc-3256811903160451-hero.jpg?v=1795264444' %}
-    {% assign upsell_price = '$39.99' %}
-    {% assign upsell_price_num = 39.99 %}
-    {% assign upsell_vid = '68580229873849' %}
-
-  {% when 'zvhc-7-in-1-growth-elixir' %}
-    {% assign p_short_title = '7-in-1 Growth Elixir' %}
-    {% assign p_eyebrow = '✦ Follicles wake up. Hairlines fill in.' %}
-    {% assign p_spec_label = '60ml | Dropper applicator' %}
-    {% assign p_container = 'Bottle' %}
-    {% assign p_unit_label = '1 Bottle (60ml)' %}
-    {% assign p_duo_label = '2 Bottles (60ml)' %}
-    {% assign p_trio_label = '3 Bottles (60ml)' %}
-    {% assign p_subtitle = 'Seven oils. One mission: stimulate microcirculation where you need density most.' %}
-    {% assign p_benefit1 = 'Peppermint + rosemary create a tingly flush that brings blood to follicles—use nightly on edges, crown, or under braids' %}
-    {% assign p_benefit2 = 'Black castor + batana oil duo locks in natural sebum while biotin preps hair for growth phase' %}
-    {% assign p_benefit3 = 'Dropper targets thin spots without greasiness—works under wigs, locs, twists, and braids without slip' %}
-    {% assign pill1 = 'Microcirculation Booster' %}
-    {% assign pill2 = '7 Power Oils' %}
-    {% assign pill3 = 'Braid-Under Compatible' %}
-    {% assign pill4 = 'No Slip Formula' %}
-    {% assign pill5 = 'Edge-Focused' %}
-    {% assign pill6 = '90-Day Supply' %}
-    {% assign p_cta_text = 'Start Growing' %}
-    {% assign p_guarantee = 'Use as directed for 90 days. See visible new growth or we return your money, no questions.' %}
-    {% assign p_how_to = 'Fill dropper halfway. Apply drops directly along parted scalp sections. Massage scalp with fingertips in firm circular motions for 3 minutes to distribute. Smooth remaining oil along mid-lengths to ends. Use 3–4 times weekly.' %}
-    {% assign p_safety = 'For external cosmetic conditioning only. Contains natural essential oils (peppermint and rosemary). Conduct a 24-hour patch test prior to initial use. Do not apply to irritated scalp or broken skin.' %}
-    {% assign p_inci = 'Elaeis Oleifera Kernel Oil (Batana), Rosmarinus Officinalis (Rosemary) Leaf Oil, Ricinus Communis (Black Castor) Seed Oil, Simmondsia Chinensis (Jojoba) Seed Oil, Argania Spinosa (Argan) Kernel Oil, Prunus Amygdalus Dulcis (Sweet Almond) Oil, Mentha Piperita (Peppermint) Oil, Tocopherol (Vitamin E).' %}
-    {% assign upsell_title = 'Add Nourishing Raw Batana Scalp & Edge Balm (20g)' %}
-    {% assign upsell_sub = 'Intense soothing butter for dry patches, temples, and edges' %}
-    {% assign upsell_img = 'https://cdn.shopify.com/s/files/1/0826/2483/9865/files/zvhc-3256807671072569-hero.jpg?v=1795264435' %}
-    {% assign upsell_price = '$19.99' %}
-    {% assign upsell_price_num = 19.99 %}
-    {% assign upsell_vid = '68580229677241' %}
-
-  {% else %}
-    {% assign p_short_title = product.title %}
-    {% assign p_eyebrow = '✦ BOTANICAL CARE FOR NATURAL COILS & EDGES' %}
-    {% assign p_spec_label = 'Clean Botanical Care' %}
-    {% assign p_container = 'Unit' %}
-    {% assign p_unit_label = '1 Unit' %}
-    {% assign p_duo_label = '2 Units' %}
-    {% assign p_trio_label = '3 Units' %}
-    {% assign p_subtitle = product.description | strip_html | truncatewords: 28 | default: 'High-potency botanical scalp and strand therapy formulated with unrefined plant lipids to nourish follicles and restore healthy bounce.' %}
-    {% assign p_benefit1 = 'Deeply conditions scalp barrier and reinforces cuticle resilience' %}
-    {% assign p_benefit2 = 'Zero sulfates, parabens, phthalates, or harsh synthetic colorants' %}
-    {% assign p_benefit3 = 'Backed by our 60-Day Satisfaction Guarantee' %}
-    {% assign pill1 = 'Pure Botanical' %}
-    {% assign pill2 = 'Scalp Safe' %}
-    {% assign pill3 = 'Edge Friendly' %}
-    {% assign pill4 = 'Zero Mineral Oil' %}
-    {% assign pill5 = '3A-4C Tested' %}
-    {% assign pill6 = 'Tracked Delivery' %}
-    {% assign p_cta_text = 'ADD TO CART' %}
-    {% assign p_guarantee = 'Give your routine 60 days. If you are not completely satisfied, email us for a full refund.' %}
-    {% assign p_how_to = 'Apply a small amount to clean scalp and strands. Massage gently to distribute evenly. Style as usual.' %}
-    {% assign p_safety = 'For external cosmetic use only. Avoid contact with eyes. Discontinue if irritation develops.' %}
-    {% assign p_inci = 'Natural Botanical Lipids, Tocopherol (Vitamin E).' %}
-    {% assign upsell_title = 'Add Nourishing Batana Scalp Balm (20g)' %}
-    {% assign upsell_sub = 'Melt-on-contact barrier butter for intensive moisture' %}
-    {% assign upsell_img = 'https://cdn.shopify.com/s/files/1/0826/2483/9865/files/zvhc-3256807671072569-hero.jpg?v=1795264435' %}
-    {% assign upsell_price = '$19.99' %}
-    {% assign upsell_price_num = 19.99 %}
-    {% assign upsell_vid = '68580229677241' %}
-{% endcase %}
+{% assign has_sub_ui = false %}
+{% if product.handle == 'zavelyn-botanaroots-organic-batana-hair-growth-oil' or product.selling_plan_groups.size > 0 or section.settings.enable_subscription_tabs %}
+  {% assign has_sub_ui = true %}
+{% endif %}
 
 <section class="zvhc-pdp-section" id="zvhcBuyBoxSection">
   <div class="zvhc-container">
@@ -406,40 +149,9 @@
       <!-- 2. Right Buy Box Column -->
       <div class="zvhc-buybox">
         
-        <!-- Trustpilot Reviews Row (User Spec: 4.6-4.9 stars, 12,401-32,000 reviews) -->
-        {%- case product.handle -%}
-          {%- when 'zvhc-batana-hair-growth-oil', 'zavelyn-botanaroots-organic-batana-hair-growth-oil' -%}
-            {%- assign tp_rating = '4.9' -%}
-            {%- assign tp_reviews = '28,490' -%}
-          {%- when 'zvhc-raw-batana-scalp-balm' -%}
-            {%- assign tp_rating = '4.9' -%}
-            {%- assign tp_reviews = '31,240' -%}
-          {%- when 'zvhc-7-in-1-growth-elixir' -%}
-            {%- assign tp_rating = '4.8' -%}
-            {%- assign tp_reviews = '26,180' -%}
-          {%- when 'zvhc-precision-hairline-compact' -%}
-            {%- assign tp_rating = '4.8' -%}
-            {%- assign tp_reviews = '22,650' -%}
-          {%- when 'zvhc-keratin-hair-building-fibers' -%}
-            {%- assign tp_rating = '4.8' -%}
-            {%- assign tp_reviews = '19,340' -%}
-          {%- when 'zvhc-botanical-curl-cream' -%}
-            {%- assign tp_rating = '4.7' -%}
-            {%- assign tp_reviews = '16,850' -%}
-          {%- when 'zvhc-root-lift-styling-powder' -%}
-            {%- assign tp_rating = '4.7' -%}
-            {%- assign tp_reviews = '13,920' -%}
-          {%- when 'zvhc-batana-deep-conditioning-hair-mask' -%}
-            {%- assign tp_rating = '4.9' -%}
-            {%- assign tp_reviews = '24,310' -%}
-          {%- else -%}
-            {%- assign pid_mod = product.id | default: 123456 | modulo: 4 -%}
-            {%- if pid_mod == 0 -%}{%- assign tp_rating = '4.9' -%}{%- assign tp_reviews = '27,850' -%}
-            {%- elsif pid_mod == 1 -%}{%- assign tp_rating = '4.8' -%}{%- assign tp_reviews = '21,430' -%}
-            {%- elsif pid_mod == 2 -%}{%- assign tp_rating = '4.7' -%}{%- assign tp_reviews = '18,620' -%}
-            {%- else -%}{%- assign tp_rating = '4.6' -%}{%- assign tp_reviews = '14,290' -%}
-            {%- endif -%}
-        {%- endcase -%}
+        <!-- Trustpilot Reviews Row (2.0 Schema-Driven) -->
+        {%- assign tp_rating = section.settings.tp_rating | default: '4.9' -%}
+        {%- assign tp_reviews = section.settings.tp_reviews | default: '28,490' -%}
 
         <a href="#reviews" class="zvhc-reviews-row zvhc-trustpilot-row" aria-label="Rated {{ tp_rating }} out of 5 based on {{ tp_reviews }} customer reviews on Trustpilot">
           <span class="zvhc-tp-brand" aria-label="Trustpilot">
@@ -580,15 +292,7 @@
           </div>
         {% endif %}
 
-        {% if product.handle == 'zvhc-batana-hair-growth-oil' %}
-          <!-- Fast Tracked Dispatch Badge (P01) -->
-          <div class="zvhc-dispatch-badge" style="display: flex; align-items: center; gap: 8px; padding: 10px 14px; background: #F3FAF6; border: 1px solid #CDEBD8; border-radius: 8px; margin-top: 14px; margin-bottom: 12px; font-size: 0.82rem; color: #166534; font-weight: 600;">
-            <span style="width: 8px; height: 8px; border-radius: 50%; background: #00B67A; display: inline-block; box-shadow: 0 0 0 3px rgba(0,182,122,0.25); flex-shrink: 0;"></span>
-            <span><strong>Fast US Tracked Delivery:</strong> Orders ship within 24 hours</span>
-          </div>
-        {% endif %}
-
-        {% if product.handle == 'zavelyn-botanaroots-organic-batana-hair-growth-oil' %}
+        {% if has_sub_ui %}
           <!-- Fast Tracked Dispatch Badge (Top for BotanaRoots) -->
           <div class="zvhc-dispatch-badge" style="display: flex; align-items: center; gap: 8px; padding: 10px 14px; background: #F3FAF6; border: 1px solid #CDEBD8; border-radius: 8px; margin-top: 14px; margin-bottom: 12px; font-size: 0.82rem; color: #166534; font-weight: 600;">
             <span style="width: 8px; height: 8px; border-radius: 50%; background: #00B67A; display: inline-block; box-shadow: 0 0 0 3px rgba(0,182,122,0.25); flex-shrink: 0;"></span>
@@ -775,45 +479,19 @@
                 <div>
                   <div class="zvhc-tier-name-row">
                     <span class="zvhc-tier-title">
-                      {% if product.handle == 'zavelyn-botanaroots-organic-batana-hair-growth-oil' %}
-                        <span class="zvhc-title-desktop">{{ p_unit_label }}</span>
-                        <span class="zvhc-title-mobile">Buy 1 Get 1 FREE</span>
-                      {% else %}
-                        {{ p_unit_label }}
-                      {% endif %}
+                      <span class="zvhc-title-desktop">{{ p_unit_label }}</span>
+                      <span class="zvhc-title-mobile">{{ section.settings.tier1_title_mobile | default: p_unit_label }}</span>
                     </span>
-                    {% if product.handle == 'zavelyn-botanaroots-organic-batana-hair-growth-oil' %}
-                      <span class="zvhc-tier-pill zvhc-pill-desktop" style="background: #E8F5E9; color: #1B5E20;">BOGO · 2 Jars</span>
-                    {% else %}
-                      <span class="zvhc-tier-pill">Starter</span>
+                    {% if section.settings.tier1_badge != blank %}
+                      <span class="zvhc-tier-pill zvhc-pill-desktop" style="background: #E8F5E9; color: #1B5E20;">{{ section.settings.tier1_badge }}</span>
                     {% endif %}
                   </div>
-                  {% if product.handle == 'zavelyn-botanaroots-organic-batana-hair-growth-oil' %}
+                  {% if section.settings.tier1_badge != blank %}
                     <div class="zvhc-mobile-badge-row">
-                      <span class="zvhc-tier-pill zvhc-pill-mobile" style="background: #E8F5E9; color: #1B5E20;">BOGO · 2 Jars</span>
+                      <span class="zvhc-tier-pill zvhc-pill-mobile" style="background: #E8F5E9; color: #1B5E20;">{{ section.settings.tier1_badge }}</span>
                     </div>
                   {% endif %}
-                  <div class="zvhc-tier-sub">
-                    {% if product.handle == 'zavelyn-botanaroots-organic-batana-hair-growth-oil' %}
-                      60-Day Starter Routine · 2 Jars Fulfillment (1 Jar + 1 FREE)
-                    {% elsif product.handle contains 'hair-growth-oil' or product.handle contains 'elixir' %}
-                      30-Day Starter Routine · 1 Bottle (60ml)
-                    {% elsif product.handle contains 'mask' %}
-                      8–10 Intensive Treatments · 1 Jar (120g)
-                    {% elsif product.handle contains 'fibers' %}
-                      30-Day Density Supply · 1 Pouch (100g)
-                    {% elsif product.handle contains 'powder' %}
-                      30-Day Root Lift Supply · 1 Bottle (10g)
-                    {% elsif product.handle contains 'compact' %}
-                      30-Day Precision Touch-Up · 1 Compact (4g)
-                    {% elsif product.handle contains 'balm' %}
-                      30-Day Tension Barrier Care · 1 Tin (20g)
-                    {% elsif product.handle contains 'curl' %}
-                      30-Day Curl Definition · 1 Bottle (100ml)
-                    {% else %}
-                      30-Day Initial Starter Supply
-                    {% endif %}
-                  </div>
+                  <div class="zvhc-tier-sub">{{ section.settings.tier1_sub | default: '60-Day Starter Routine · 2 Jars Fulfillment (1 Jar + 1 FREE)' }}</div>
                 </div>
               </div>
               <div class="zvhc-tier-pricing">
@@ -833,56 +511,32 @@
 
           <!-- Tier 2: 2 Units (Duo - Most Popular) -->
           <div class="zvhc-bundle-card is-selected" data-tier="2" onclick="zvhcSelectTier(2)">
-            <span class="zvhc-tier-badge">MOST POPULAR</span>
+            <span class="zvhc-tier-badge">{{ section.settings.tier2_top_badge | default: 'MOST POPULAR' }}</span>
             <div class="zvhc-tier-main">
               <div class="zvhc-tier-left">
                 <span class="zvhc-radio-circle"><span class="zvhc-radio-dot"></span></span>
                 <div>
                   <div class="zvhc-tier-name-row">
                     <span class="zvhc-tier-title">
-                      {% if product.handle == 'zavelyn-botanaroots-organic-batana-hair-growth-oil' %}
-                        <span class="zvhc-title-desktop">{{ p_duo_label }}</span>
-                        <span class="zvhc-title-mobile">Buy 2 Get 2 FREE</span>
-                      {% else %}
-                        {{ p_duo_label }}
-                      {% endif %}
+                      <span class="zvhc-title-desktop">{{ p_duo_label }}</span>
+                      <span class="zvhc-title-mobile">{{ section.settings.tier2_title_mobile | default: p_duo_label }}</span>
                     </span>
-                    {% if product.handle == 'zavelyn-botanaroots-organic-batana-hair-growth-oil' %}
-                      <span class="zvhc-tier-pill zvhc-pill-desktop" style="background: #E8F5E9; color: #1B5E20;">BOGO · 4 Jars</span>
+                    {% if section.settings.tier2_badge != blank %}
+                      <span class="zvhc-tier-pill zvhc-pill-desktop" style="background: #E8F5E9; color: #1B5E20;">{{ section.settings.tier2_badge }}</span>
                     {% elsif duo_save_pct > 0 %}
                       <span class="zvhc-tier-pill zvhc-pill-desktop">Save {{ duo_save_pct }}%</span>
                     {% endif %}
                   </div>
-                  {% if product.handle == 'zavelyn-botanaroots-organic-batana-hair-growth-oil' %}
+                  {% if section.settings.tier2_badge != blank %}
                     <div class="zvhc-mobile-badge-row">
-                      <span class="zvhc-tier-pill zvhc-pill-mobile" style="background: #E8F5E9; color: #1B5E20;">BOGO · 4 Jars</span>
+                      <span class="zvhc-tier-pill zvhc-pill-mobile" style="background: #E8F5E9; color: #1B5E20;">{{ section.settings.tier2_badge }}</span>
                     </div>
                   {% elsif duo_save_pct > 0 %}
                     <div class="zvhc-mobile-badge-row">
                       <span class="zvhc-tier-pill zvhc-pill-mobile">Save {{ duo_save_pct }}%</span>
                     </div>
                   {% endif %}
-                  <div class="zvhc-tier-sub">
-                    {% if product.handle == 'zavelyn-botanaroots-organic-batana-hair-growth-oil' %}
-                      60-Day Intensive Course · 4 Jars Fulfillment (2 Jars + 2 FREE)
-                    {% elsif product.handle contains 'hair-growth-oil' or product.handle contains 'elixir' %}
-                      60-Day Intensive Scalp Course · 2 Bottles (60ml)
-                    {% elsif product.handle contains 'mask' %}
-                      16–20 Treatments · 2 Jars (120g) Duo Set
-                    {% elsif product.handle contains 'fibers' %}
-                      60-Day Density Supply · 2 Pouches (100g)
-                    {% elsif product.handle contains 'powder' %}
-                      60-Day Root Lift Supply · 2 Bottles (10g)
-                    {% elsif product.handle contains 'compact' %}
-                      60-Day Precision Touch-Up · 2 Compacts (4g)
-                    {% elsif product.handle contains 'balm' %}
-                      60-Day Tension Barrier Care · 2 Tins (20g)
-                    {% elsif product.handle contains 'curl' %}
-                      60-Day Curl Definition · 2 Bottles (100ml)
-                    {% else %}
-                      60-Day Intensive Duo Course
-                    {% endif %}
-                  </div>
+                  <div class="zvhc-tier-sub">{{ section.settings.tier2_sub | default: '60-Day Intensive Course · 4 Jars Fulfillment (2 Jars + 2 FREE)' }}</div>
                   {% if tier2_num >= 69 or product.handle == 'zavelyn-botanaroots-organic-batana-hair-growth-oil' %}
                     <div class="zvhc-tier-ship" id="zvhcTier2ShipBadge">
                       <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
@@ -907,57 +561,33 @@
 
           <!-- Tier 3: 3 Units (Trio - Best Value) -->
           <div class="zvhc-bundle-card" data-tier="3" onclick="zvhcSelectTier(3)">
-            <span class="zvhc-tier-badge" style="background: var(--zvhc-t01-text-main, #2B1B24);">BEST VALUE</span>
+            <span class="zvhc-tier-badge" style="background: var(--zvhc-t01-text-main, #2B1B24);">{{ section.settings.tier3_top_badge | default: 'BEST VALUE' }}</span>
             <div class="zvhc-tier-main">
               <div class="zvhc-tier-left">
                 <span class="zvhc-radio-circle"><span class="zvhc-radio-dot"></span></span>
                 <div>
                   <div class="zvhc-tier-name-row">
                     <span class="zvhc-tier-title">
-                      {% if product.handle == 'zavelyn-botanaroots-organic-batana-hair-growth-oil' %}
-                        <span class="zvhc-title-desktop">{{ p_trio_label }}</span>
-                        <span class="zvhc-title-mobile">Buy 4 Get 4 FREE</span>
-                      {% else %}
-                        {{ p_trio_label }}
-                      {% endif %}
+                      <span class="zvhc-title-desktop">{{ p_trio_label }}</span>
+                      <span class="zvhc-title-mobile">{{ section.settings.tier3_title_mobile | default: p_trio_label }}</span>
                     </span>
-                    {% if product.handle == 'zavelyn-botanaroots-organic-batana-hair-growth-oil' %}
-                      <span class="zvhc-tier-pill zvhc-pill-desktop" style="background: #E8F5E9; color: #1B5E20;">BOGO + Extra 10% · 8 Jars</span>
+                    {% if section.settings.tier3_badge != blank %}
+                      <span class="zvhc-tier-pill zvhc-pill-desktop" style="background: #E8F5E9; color: #1B5E20;">{{ section.settings.tier3_badge }}</span>
                     {% elsif trio_save_pct > 0 %}
                       <span class="zvhc-tier-pill zvhc-pill-desktop">Save {{ trio_save_pct }}%</span>
                     {% endif %}
                   </div>
-                  {% if product.handle == 'zavelyn-botanaroots-organic-batana-hair-growth-oil' %}
-                    <div class="zvhc-mobile-badge-row">
-                      <span class="zvhc-extra-discount-pill">+ EXTRA 10% OFF</span>
-                      <span class="zvhc-tier-pill zvhc-pill-mobile" style="background: #E8F5E9; color: #1B5E20;">BOGO · 8 Jars</span>
-                    </div>
-                  {% elsif trio_save_pct > 0 %}
-                    <div class="zvhc-mobile-badge-row">
+                  <div class="zvhc-mobile-badge-row">
+                    {% if section.settings.tier3_extra_pill != blank %}
+                      <span class="zvhc-extra-discount-pill">{{ section.settings.tier3_extra_pill }}</span>
+                    {% endif %}
+                    {% if section.settings.tier3_mobile_badge != blank %}
+                      <span class="zvhc-tier-pill zvhc-pill-mobile" style="background: #E8F5E9; color: #1B5E20;">{{ section.settings.tier3_mobile_badge }}</span>
+                    {% elsif trio_save_pct > 0 %}
                       <span class="zvhc-tier-pill zvhc-pill-mobile">Save {{ trio_save_pct }}%</span>
-                    </div>
-                  {% endif %}
-                  <div class="zvhc-tier-sub">
-                    {% if product.handle == 'zavelyn-botanaroots-organic-batana-hair-growth-oil' %}
-                      120-Day Full Restoration · 8 Jars Fulfillment (4 Jars + 4 FREE + 10% OFF)
-                    {% elsif product.handle contains 'hair-growth-oil' or product.handle contains 'elixir' %}
-                      90-Day Maximum Care Protocol · 3 Bottles (60ml)
-                    {% elsif product.handle contains 'mask' %}
-                      24–30 Treatments · 3 Jars (120g) Trio Bundle
-                    {% elsif product.handle contains 'fibers' %}
-                      90-Day Complete Coverage · 3 Pouches (100g)
-                    {% elsif product.handle contains 'powder' %}
-                      90-Day Root Volume Protocol · 3 Bottles (10g)
-                    {% elsif product.handle contains 'compact' %}
-                      90-Day Complete Blending · 3 Compacts (4g)
-                    {% elsif product.handle contains 'balm' %}
-                      90-Day Complete Scalp Shield · 3 Tins (20g)
-                    {% elsif product.handle contains 'curl' %}
-                      90-Day Full Definition Protocol · 3 Bottles (100ml)
-                    {% else %}
-                      90-Day Maximum Protocol · 3 Units
                     {% endif %}
                   </div>
+                  <div class="zvhc-tier-sub">{{ section.settings.tier3_sub | default: '120-Day Full Restoration · 8 Jars Fulfillment (4 Jars + 4 FREE + 10% OFF)' }}</div>
                   {% if tier3_num >= 69 or product.handle == 'zavelyn-botanaroots-organic-batana-hair-growth-oil' %}
                     <div class="zvhc-tier-ship">
                       <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
@@ -982,6 +612,7 @@
         </div>
 
         <!-- T01 Contextual Upsell -->
+        {% if section.settings.enable_upsell and upsell_vid != blank %}
         <div class="zvhc-upsell-box">
           <div class="zvhc-upsell-left" onclick="zvhcOpenUpsellZoom()" style="cursor: pointer;" title="Click to view product details">
             <div style="position: relative; flex-shrink: 0; display: inline-block;">
@@ -1106,6 +737,8 @@
           }
         </style>
 
+        {% endif %}
+
         <!-- Accessible Variant Error Message -->
         <div id="zvhcVariantError" class="zvhc-variant-error" style="display: none; margin-bottom: 12px; padding: 12px 16px; background: #FFF0F0; border: 1px solid #E05050; border-radius: 8px; color: #B02020; font-size: 0.88rem; font-weight: 600; text-align: center;" role="alert"></div>
 
@@ -1143,25 +776,15 @@
           </div>
         </div>
 
-        <!-- Dynamic Guarantee Box -->
-        {% if product.handle == 'zavelyn-botanaroots-organic-batana-hair-growth-oil' %}
+        <!-- Dynamic Guarantee Box (2.0 Schema-Driven) -->
+        {% if section.settings.guarantee_heading != blank %}
           <div class="zvhc-guarantee-card" style="margin-top: 18px; margin-bottom: 22px; padding: 16px 20px; background: #FAF6F8; border: 1px solid #EAD7DD; border-radius: 12px;">
             <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 6px;">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00B67A" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-              <strong style="font-size: 0.88rem; color: #2B1B24; letter-spacing: 0.02em;">THE 60-DAY EDGE RECOVERY PROMISE</strong>
+              <strong style="font-size: 0.88rem; color: #2B1B24; letter-spacing: 0.02em;">{{ section.settings.guarantee_heading }}</strong>
             </div>
             <p style="font-size: 0.82rem; color: #5A4651; line-height: 1.55; margin: 0;">
-              Give your hairline 60 days. Take a photo on Day 1 and Day 60. If you don’t see fuller, healthier edges and visible new baby hairs, simply email us at <a href="mailto:support@tryzavelyn.com" style="color: #B0476E; font-weight: 700; text-decoration: underline;">support@tryzavelyn.com</a> with your photos for an immediate 100% refund — no questions asked. You risk nothing; your edges gain everything.
-            </p>
-          </div>
-        {% else %}
-          <div class="zvhc-guarantee-card" style="margin-top: 18px; margin-bottom: 22px; padding: 16px 20px; background: #FAF6F8; border: 1px solid #EAD7DD; border-radius: 12px;">
-            <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 6px;">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00B67A" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-              <strong style="font-size: 0.88rem; color: #2B1B24; letter-spacing: 0.02em;">30-DAY SATISFACTION GUARANTEE</strong>
-            </div>
-            <p style="font-size: 0.82rem; color: #5A4651; line-height: 1.55; margin: 0;">
-              {{ p_guarantee | default: 'We stand firmly behind the quality of our botanical hair care formulations. If you are not completely satisfied within 30 days of delivery, simply contact us at support@tryzavelyn.com for a full refund.' }}
+              {{ p_guarantee }}
             </p>
           </div>
         {% endif %}
@@ -1202,19 +825,23 @@
           </details>
         </div>
 
-        <!-- Doctor Clinical Endorsement Card -->
-        {% if product.handle == 'zavelyn-botanaroots-organic-batana-hair-growth-oil' %}
+        <!-- Doctor Clinical Endorsement Card (2.0 Schema-Driven) -->
+        {% if section.settings.show_doctor_card and section.settings.doctor_quote != blank %}
           <div class="zvhc-doctor-card" style="margin-top: 20px; background: #FAF6F8; border: 1px solid #ECDCE2; border-radius: 14px; overflow: hidden; box-shadow: 0 2px 10px rgba(43, 27, 36, 0.04);">
             <div style="padding: 18px 20px 16px; font-size: 0.88rem; line-height: 1.6; color: #2B1B24; letter-spacing: -0.01em;">
-              “With so many fakes flooding the market, BotanaRoots’s Oil stood out as the purest we tested. It shows proven efficacy in supporting scalp health, strengthening follicles, and promoting visibly thicker hair growth, including visible improvements along thinning edges and alopecia patches.”
+              “{{ section.settings.doctor_quote }}”
             </div>
             <div style="background: #F3E6EC; border-top: 1px solid #ECDCE2; padding: 12px 20px; display: flex; align-items: center; gap: 14px;">
-              <img src="{{ 'doctor-elaine-matthews.png' | asset_url }}" alt="Dr. Elaine Matthews" width="48" height="48" style="width: 48px; height: 48px; border-radius: 10px; object-fit: cover; border: 1.5px solid #FFFFFF; box-shadow: 0 2px 6px rgba(43, 27, 36, 0.12); flex-shrink: 0;" loading="lazy">
+              {%- assign doc_img = 'doctor-elaine-matthews.png' | asset_url -%}
+              {%- if section.settings.doctor_avatar != blank -%}
+                {%- assign doc_img = section.settings.doctor_avatar | image_url: width: 120 -%}
+              {%- endif -%}
+              <img src="{{ doc_img }}" alt="{{ section.settings.doctor_name | escape }}" width="48" height="48" style="width: 48px; height: 48px; border-radius: 10px; object-fit: cover; border: 1.5px solid #FFFFFF; box-shadow: 0 2px 6px rgba(43, 27, 36, 0.12); flex-shrink: 0;" loading="lazy">
               <div>
-                <div style="font-size: 0.94rem; font-weight: 800; color: #2B1B24; letter-spacing: -0.01em; line-height: 1.2;">Dr. Elaine Matthews</div>
+                <div style="font-size: 0.94rem; font-weight: 800; color: #2B1B24; letter-spacing: -0.01em; line-height: 1.2;">{{ section.settings.doctor_name }}</div>
                 <div style="display: flex; align-items: center; gap: 5px; margin-top: 3px; font-size: 0.78rem; font-weight: 600; color: #4A3843;">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="#00B67A" style="flex-shrink: 0;"><circle cx="12" cy="12" r="12" fill="#00B67A"/><polyline points="8 12 11 15 16 9" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <span>Hair Restoration Specialist</span>
+                  <span>{{ section.settings.doctor_role }}</span>
                 </div>
               </div>
             </div>
@@ -1258,37 +885,79 @@
 
 {% schema %}
 {
-  "name": "ZAVELYN PDP Main",
+  "name": "PDP 2.0 Main Buybox",
   "settings": [
-    {
-      "type": "checkbox",
-      "id": "countdown_enabled",
-      "label": "Enable Campaign Countdown Banner",
-      "default": false
-    },
-    {
-      "type": "text",
-      "id": "campaign_badge",
-      "label": "Campaign Badge",
-      "default": "LIMITED BOTANICAL ALLOCATION"
-    },
-    {
-      "type": "text",
-      "id": "campaign_heading",
-      "label": "Campaign Heading",
-      "default": "Save up to 45% + Free US Shipping over $69"
-    },
-    {
-      "type": "text",
-      "id": "countdown_end",
-      "label": "Countdown End (ISO / DateTime)",
-      "default": "2026-12-01T23:59:59"
-    }
+    { "type": "header", "content": "Product Copy & Positioning" },
+    { "type": "text", "id": "tp_rating", "label": "Trustpilot Rating", "default": "4.9" },
+    { "type": "text", "id": "tp_reviews", "label": "Trustpilot Review Count", "default": "28,490" },
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "✦ ACCELERATED EDGE & FOLLICLE RESTORATION • 3A–4C NATURAL COILS" },
+    { "type": "text", "id": "short_title", "label": "Display Title (leave blank for Product Title)", "default": "BotanaRoots™ Batana Hair Growth & Edge Oil" },
+    { "type": "text", "id": "spec_label", "label": "Spec Pill (optional)" },
+    { "type": "textarea", "id": "subtitle", "label": "Subtitle", "default": "Unrefined Honduran Batana for thinning edges, fragile hairlines & slow-growing crowns. A 90-second nightly ritual built for 3A–4C coils, locs & protective styles. 100% raw. Wildcrafted. Nothing added." },
+    { "type": "text", "id": "benefit_1", "label": "Benefit 1", "default": "Wake up thinning edges: Rich in natural tocotrienols and oleic acid to revive hairlines damaged by wig glue, braid tension & traction stress" },
+    { "type": "text", "id": "benefit_2", "label": "Benefit 2", "default": "Zero mineral oil or petroleum: 100% raw, unrefined Honduran Batana sinks directly into dry roots without coating strands in heavy grease" },
+    { "type": "text", "id": "benefit_3", "label": "Benefit 3", "default": "Protective style safe: Easily melts between braids, under sew-in tracks, along locs, and leave-outs for 3A–4C textures with zero flaking" },
+    { "type": "text", "id": "container_unit", "label": "Container Unit Label (Jar, Bottle, Pouch...)", "default": "Jar" },
+
+    { "type": "header", "content": "Purchase Options & Bundle Tiers" },
+    { "type": "checkbox", "id": "enable_subscription_tabs", "label": "Enable Subscribe & Save 15% Tabs", "default": true },
+    { "type": "text", "id": "tier1_title", "label": "Tier 1 Desktop Title", "default": "Buy 1 Get 1 FREE (2x 120ml Jars)" },
+    { "type": "text", "id": "tier1_title_mobile", "label": "Tier 1 Mobile Title", "default": "Buy 1 Get 1 FREE" },
+    { "type": "text", "id": "tier1_badge", "label": "Tier 1 Badge", "default": "BOGO · 2 Jars" },
+    { "type": "text", "id": "tier1_sub", "label": "Tier 1 Subtitle", "default": "60-Day Starter Routine · 2 Jars Fulfillment (1 Jar + 1 FREE)" },
+
+    { "type": "text", "id": "tier2_top_badge", "label": "Tier 2 Floating Tag", "default": "MOST POPULAR" },
+    { "type": "text", "id": "tier2_title", "label": "Tier 2 Desktop Title", "default": "Buy 2 Get 2 FREE (4x 120ml Jars)" },
+    { "type": "text", "id": "tier2_title_mobile", "label": "Tier 2 Mobile Title", "default": "Buy 2 Get 2 FREE" },
+    { "type": "text", "id": "tier2_badge", "label": "Tier 2 Badge", "default": "BOGO · 4 Jars" },
+    { "type": "text", "id": "tier2_sub", "label": "Tier 2 Subtitle", "default": "60-Day Intensive Course · 4 Jars Fulfillment (2 Jars + 2 FREE)" },
+
+    { "type": "text", "id": "tier3_top_badge", "label": "Tier 3 Floating Tag", "default": "BEST VALUE" },
+    { "type": "text", "id": "tier3_title", "label": "Tier 3 Desktop Title", "default": "Buy 4 Get 4 FREE + Extra 10% OFF (8x 120ml Jars)" },
+    { "type": "text", "id": "tier3_title_mobile", "label": "Tier 3 Mobile Title", "default": "Buy 4 Get 4 FREE" },
+    { "type": "text", "id": "tier3_badge", "label": "Tier 3 Desktop Badge", "default": "BOGO + Extra 10% · 8 Jars" },
+    { "type": "text", "id": "tier3_extra_pill", "label": "Tier 3 Mobile Extra Pill", "default": "+ EXTRA 10% OFF" },
+    { "type": "text", "id": "tier3_mobile_badge", "label": "Tier 3 Mobile Badge", "default": "BOGO · 8 Jars" },
+    { "type": "text", "id": "tier3_sub", "label": "Tier 3 Subtitle", "default": "120-Day Full Restoration · 8 Jars Fulfillment (4 Jars + 4 FREE + 10% OFF)" },
+    { "type": "text", "id": "cta_text", "label": "Add To Cart CTA Text", "default": "RECLAIM MY EDGES" },
+
+    { "type": "header", "content": "In-Buybox Upsell (Optional)" },
+    { "type": "checkbox", "id": "enable_upsell", "label": "Show Upsell Checkbox", "default": false },
+    { "type": "product", "id": "upsell_product", "label": "Upsell Product" },
+    { "type": "text", "id": "upsell_title", "label": "Upsell Title", "default": "Add BotanaRoots™ Batana Hair Growth & Edge Oil" },
+    { "type": "text", "id": "upsell_sub", "label": "Upsell Subtitle", "default": "Daily precision dropper oil for targeted follicle stimulation" },
+    { "type": "text", "id": "upsell_image_url", "label": "Upsell Image URL", "default": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/zvhc-3256807907799249-hero.jpg?v=1795584519" },
+    { "type": "text", "id": "upsell_price", "label": "Fallback Upsell Price Label", "default": "$39.99" },
+    { "type": "text", "id": "upsell_variant_id", "label": "Fallback Upsell Variant ID" },
+
+    { "type": "header", "content": "Guarantee, Accordions & Specialist Card" },
+    { "type": "text", "id": "guarantee_heading", "label": "Guarantee Heading", "default": "THE 60-DAY EDGE RECOVERY PROMISE" },
+    { "type": "textarea", "id": "guarantee_text", "label": "Guarantee Text", "default": "Give your hairline 60 days. Take a photo on Day 1 and Day 60. If you don’t see fuller, healthier edges and visible new baby hairs, simply email us at support@tryzavelyn.com with your photos for an immediate 100% refund — no questions asked. You risk nothing; your edges gain everything." },
+    { "type": "textarea", "id": "how_to_text", "label": "How to Use Text", "default": "THE 90-SECOND EDGE RITUAL: 1) Section dry or damp hair into 4 quadrants exposing edges or crown. 2) Scoop a pea-sized amount directly from the 120ml jar with clean fingertips and warm between palms for 3 seconds until melted into a golden lipid oil. 3) Gently massage melted oil into edges, temples, and scalp with circular motions for 60 seconds. 4) Smooth excess down ends and wrap under a satin bonnet overnight. Use 3–4x weekly." },
+    { "type": "textarea", "id": "safety_text", "label": "Safety Note", "default": "Patch test on inner arm 24 hours prior to first use. For external cosmetic hair and scalp conditioning only. Avoid direct contact with eyes; rinse with cool water if contact occurs. If pregnant, nursing, or managing an active scalp condition, consult your physician. Keep out of reach of children." },
+    { "type": "textarea", "id": "inci_text", "label": "Ingredients (INCI)", "default": "INCI: Elaeis Oleifera Kernel Oil (100% Pure Raw Honduran Batana Butter/Oil). 100% naturally derived. Zero mineral oil, petroleum, silicones, sulfates, fragrance, or parabens." },
+    { "type": "checkbox", "id": "show_doctor_card", "label": "Show Specialist Endorsement Card", "default": true },
+    { "type": "textarea", "id": "doctor_quote", "label": "Specialist Quote", "default": "With so many fakes flooding the market, BotanaRoots’s Oil stood out as the purest we tested. It shows proven efficacy in supporting scalp health, strengthening follicles, and promoting visibly thicker hair growth, including visible improvements along thinning edges and alopecia patches." },
+    { "type": "text", "id": "doctor_name", "label": "Specialist Name", "default": "Dr. Elaine Matthews" },
+    { "type": "text", "id": "doctor_role", "label": "Specialist Role", "default": "Hair Restoration Specialist" },
+    { "type": "image_picker", "id": "doctor_avatar", "label": "Specialist Photo (optional override)" },
+
+    { "type": "header", "content": "Campaign Countdown Banner" },
+    { "type": "checkbox", "id": "countdown_enabled", "label": "Enable Campaign Countdown Banner", "default": false },
+    { "type": "text", "id": "campaign_badge", "label": "Campaign Badge", "default": "LIMITED BOTANICAL ALLOCATION" },
+    { "type": "text", "id": "campaign_heading", "label": "Campaign Heading", "default": "Save up to 45% + Free US Shipping over $69" },
+    { "type": "text", "id": "countdown_end", "label": "Countdown End (ISO / DateTime)", "default": "2026-12-01T23:59:59" },
+
+    { "type": "header", "content": "Optional Quick Pills (leave blank to hide)" },
+    { "type": "text", "id": "pill_1", "label": "Quick Pill 1" },
+    { "type": "text", "id": "pill_2", "label": "Quick Pill 2" },
+    { "type": "text", "id": "pill_3", "label": "Quick Pill 3" },
+    { "type": "text", "id": "pill_4", "label": "Quick Pill 4" },
+    { "type": "text", "id": "pill_5", "label": "Quick Pill 5" },
+    { "type": "text", "id": "pill_6", "label": "Quick Pill 6" }
   ],
   "presets": [
-    {
-      "name": "ZAVELYN PDP Main"
-    }
+    { "name": "PDP 2.0 Main Buybox" }
   ]
 }
 {% endschema %}
