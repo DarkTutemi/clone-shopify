@@ -189,17 +189,7 @@
         </div>
         {% endif %}
 
-        <!-- Cultural Eyebrow Pill -->
-        <div class="zvhc-cultural-eyebrow" style="display: inline-flex; align-items: center; gap: 6px; font-size: 0.74rem; font-weight: 800; color: var(--zvhc-t01-accent-rose, #B0476E); letter-spacing: 0.08em; text-transform: uppercase; margin-top: 8px; margin-bottom: 4px;">
-          <span>{{ p_eyebrow | default: "✦ ACCELERATED EDGE & FOLLICLE RESTORATION • 3A–4C NATURAL COILS" }}</span>
-        </div>
-
-        <h1 class="zvhc-pdp-title">{{ p_short_title | default: product.title }}</h1>
-        {% if p_spec_label != blank and product.handle != 'zavelyn-botanaroots-organic-batana-hair-growth-oil' %}
-          <div class="zvhc-pdp-spec-pill" style="display: inline-flex; align-items: center; gap: 6px; font-size: 0.78rem; font-weight: 600; color: var(--zvhc-t01-accent-rose, #B0476E); background: #FAF0F4; border: 1px solid #F0D3DE; border-radius: 999px; padding: 4px 12px; margin-top: 6px; margin-bottom: 12px;">
-            <span>{{ p_spec_label }}</span>
-          </div>
-        {% endif %}
+        <h1 class="zvhc-pdp-title" style="margin-top: 8px;">{{ p_short_title | default: product.title }}</h1>
         
         <div class="zvhc-pdp-subtitle">
           {{ p_subtitle }}
