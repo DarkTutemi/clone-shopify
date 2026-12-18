@@ -18,7 +18,7 @@
 
     {%- liquid
       assign is_haircare_route = false
-      if request.page_type == 'index' or request.page_type == 'product'
+      if request.page_type == 'index' or request.page_type == 'product' or request.page_type == 'collection'
         assign is_haircare_route = true
       elsif template.suffix contains 'zvhc'
         assign is_haircare_route = true
@@ -30,18 +30,15 @@
         assign is_haircare_route = true
       endif
 
-      if is_haircare_route
+      if product.id == 15461545935033
         assign brand_name = 'Zavelyn Hair Care'
-        if request.page_type == 'index'
-          assign meta_title = 'Zavelyn Hair Care — Pure Raw Honduran Batana Oil & Botanical Scalp Rituals'
-        else
-          assign meta_title = page_title
-        endif
+        assign meta_title = page_title
       else
         assign brand_name = 'Zavelyn'
-        assign meta_title = page_title
-        if request.page_type == 'index' or meta_title == blank or meta_title == shop.name or meta_title == 'My Store'
-          assign meta_title = 'Zavelyn Official Store — Heavy Duty Tools & Homestead Essentials'
+        if request.page_type == 'index'
+          assign meta_title = 'Zavelyn Official Store — Innovative Home, Garage & Outdoor Essentials'
+        else
+          assign meta_title = page_title
         endif
       endif
     -%}
