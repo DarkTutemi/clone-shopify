@@ -1,0 +1,160 @@
+{% comment %}
+  ZAVELYN — Sakerplus-Style "Shop with Confidence" Section (Online Store 2.0)
+{% endcomment %}
+<section class="zav-conf-section">
+  <div class="zav-home-container">
+    <div class="zav-sec-header">
+      <h2 class="zav-sec-title">{{ section.settings.heading | default: 'Shop with Confidence' }}</h2>
+    </div>
+
+    <!-- Payment Banner Card -->
+    <div class="zav-pay-card">
+      <div class="zav-pay-title">✦ Pay with Ease — 100% Encrypted Checkout</div>
+      <div class="zav-pay-badges">
+        <span class="zav-pay-pill">VISA</span>
+        <span class="zav-pay-pill">Mastercard</span>
+        <span class="zav-pay-pill">AMEX</span>
+        <span class="zav-pay-pill">DISCOVER</span>
+        <span class="zav-pay-pill">PayPal</span>
+        <span class="zav-pay-pill">Apple Pay</span>
+        <span class="zav-pay-pill">Google Pay</span>
+        <span class="zav-pay-pill">Shop Pay</span>
+      </div>
+    </div>
+
+    <!-- 4 Trust Cards -->
+    <div class="zav-conf-grid">
+      <div class="zav-conf-card">
+        <div class="zav-conf-text">
+          <h3>Fast &amp; Free Shipping</h3>
+          <p>All eligible US orders over $69 ship free with end-to-end tracking.</p>
+        </div>
+        <div class="zav-conf-icon" aria-hidden="true">🚚</div>
+      </div>
+
+      <div class="zav-conf-card">
+        <div class="zav-conf-text">
+          <h3>Secure Payment</h3>
+          <p>Your payment is protected with bank-grade 256-bit SSL encryption.</p>
+        </div>
+        <div class="zav-conf-icon" aria-hidden="true">🛡️</div>
+      </div>
+
+      <div class="zav-conf-card">
+        <div class="zav-conf-text">
+          <h3>Customer Support</h3>
+          <p>Dedicated US support team ready to assist you 7 days a week.</p>
+        </div>
+        <div class="zav-conf-icon" aria-hidden="true">💬</div>
+      </div>
+
+      <div class="zav-conf-card">
+        <div class="zav-conf-text">
+          <h3>90-Day Guarantee</h3>
+          <p>Not satisfied? Get a hassle-free full refund within 90 days.</p>
+        </div>
+        <div class="zav-conf-icon" aria-hidden="true">✅</div>
+      </div>
+    </div>
+  </div>
+
+  <style>
+    .zav-conf-section {
+      background: #F5F5F7;
+      padding: 40px 0 56px;
+    }
+    .zav-pay-card {
+      background: #FFFFFF;
+      border: 1px solid #EAEAEA;
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+      text-align: center;
+    }
+    .zav-pay-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: #1F2937;
+      margin-bottom: 14px;
+    }
+    .zav-pay-badges {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+    }
+    .zav-pay-pill {
+      background: #F9FAFB;
+      border: 1px solid #E5E7EB;
+      color: #111827;
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 6px 14px;
+      border-radius: 8px;
+      letter-spacing: 0.02em;
+    }
+    .zav-conf-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .zav-conf-card {
+      background: #FFFFFF;
+      border: 1px solid #EAEAEA;
+      border-radius: 16px;
+      padding: 20px 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 155px;
+    }
+    .zav-conf-card h3 {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 1rem;
+      font-weight: 800;
+      color: #111827;
+      margin: 0 0 6px;
+      line-height: 1.25;
+    }
+    .zav-conf-card p {
+      font-size: 0.82rem;
+      color: #6B7280;
+      line-height: 1.45;
+      margin: 0;
+    }
+    .zav-conf-icon {
+      align-self: flex-end;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: #FEF3C7;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.35rem;
+    }
+    @media (max-width: 900px) {
+      .zav-conf-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+      }
+      .zav-conf-card {
+        padding: 15px 14px;
+        min-height: 140px;
+      }
+      .zav-conf-card h3 { font-size: 0.92rem; }
+      .zav-conf-card p { font-size: 0.78rem; }
+    }
+  </style>
+</section>
+
+{% schema %}
+{
+  "name": "Zavelyn Confidence",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Shop with Confidence" }
+  ],
+  "presets": [{ "name": "Zavelyn Confidence" }]
+}
+{% endschema %}

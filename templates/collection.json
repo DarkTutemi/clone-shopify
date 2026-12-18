@@ -1,26 +1,18 @@
 {
   "sections": {
-    "all_products": {
-      "type": "zvhc-all-products",
+    "collection_grid": {
+      "type": "zav-collection-grid",
       "settings": {}
     },
-    "before_after": {
-      "type": "zvhc-pdp-before-after",
-      "settings": {}
-    },
-    "vs_drugstore": {
-      "type": "zvhc-pdp-vs-drugstore",
-      "settings": {}
-    },
-    "faq_trust": {
-      "type": "zvhc-faq-trust",
-      "settings": {}
+    "confidence": {
+      "type": "zav-home-confidence",
+      "settings": {
+        "heading": "Shop with Confidence"
+      }
     }
   },
   "order": [
-    "all_products",
-    "before_after",
-    "vs_drugstore",
-    "faq_trust"
+    "collection_grid",
+    "confidence"
   ]
 }

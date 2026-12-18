@@ -1,36 +1,134 @@
 {
   "sections": {
     "hero": {
-      "type": "zvhc-hero",
-      "settings": {}
+      "type": "zav-home-hero",
+      "settings": {
+        "eyebrow": "TOOLS & ESSENTIALS YOU'LL KEEP USING.",
+        "heading": "FACTORY DIRECT SALE",
+        "offer_text": "UP TO 25% OFF BUNDLES",
+        "cta_label": "SHOP NOW",
+        "cta_url": "/collections/best-sellers",
+        "collection": "best-sellers"
+      }
     },
-    "marquee": {
-      "type": "zvhc-marquee",
-      "settings": {}
+    "stats": {
+      "type": "zav-home-stats",
+      "settings": {
+        "heading": "Empowering the Hands That Build"
+      }
     },
-    "all_products": {
-      "type": "zvhc-all-products",
-      "settings": {}
+    "categories": {
+      "type": "zav-home-categories",
+      "blocks": {
+        "cat_auto": {
+          "type": "category",
+          "settings": {
+            "collection": "automotive-garage",
+            "custom_title": "Automotive"
+          }
+        },
+        "cat_power": {
+          "type": "category",
+          "settings": {
+            "collection": "power-tools",
+            "custom_title": "Power Tools"
+          }
+        },
+        "cat_hand": {
+          "type": "category",
+          "settings": {
+            "collection": "hand-tools",
+            "custom_title": "Hand Tools"
+          }
+        },
+        "cat_home": {
+          "type": "category",
+          "settings": {
+            "collection": "home-improvement",
+            "custom_title": "Home Improvement"
+          }
+        },
+        "cat_garden": {
+          "type": "category",
+          "settings": {
+            "collection": "garden-tools",
+            "custom_title": "Garden & Yard"
+          }
+        },
+        "cat_outdoor": {
+          "type": "category",
+          "settings": {
+            "collection": "outdoor-winter",
+            "custom_title": "Outdoor & Winter"
+          }
+        },
+        "cat_pets": {
+          "type": "category",
+          "settings": {
+            "collection": "pets-travel",
+            "custom_title": "Pets & Travel"
+          }
+        },
+        "cat_hair": {
+          "type": "category",
+          "settings": {
+            "collection": "zvhc-all",
+            "custom_title": "Hair Care"
+          }
+        }
+      },
+      "block_order": [
+        "cat_auto",
+        "cat_power",
+        "cat_hand",
+        "cat_home",
+        "cat_garden",
+        "cat_outdoor",
+        "cat_pets",
+        "cat_hair"
+      ],
+      "settings": {
+        "heading": "Shop by Category",
+        "all_label": "All Products",
+        "all_url": "/collections/all-products"
+      }
     },
-    "before_after": {
-      "type": "zvhc-pdp-before-after",
-      "settings": {}
+    "must_have": {
+      "type": "zav-home-must-have",
+      "settings": {
+        "heading": "Must-Have Selections",
+        "tab_1_label": "Best Seller",
+        "collection_1": "best-sellers",
+        "tab_2_label": "New Arrivals",
+        "collection_2": "new-arrivals",
+        "tab_3_label": "All Products",
+        "collection_3": "all-products",
+        "products_limit": 8
+      }
     },
-    "vs_drugstore": {
-      "type": "zvhc-pdp-vs-drugstore",
-      "settings": {}
+    "spotlight": {
+      "type": "zav-home-spotlight",
+      "settings": {
+        "eyebrow": "AUTOMOTIVE & GARAGE ESSENTIALS",
+        "heading": "Built Tough for Garage & Road",
+        "description": "Emergency jump starters, remote battery kill switches, and pro-grade automotive essentials ready to dispatch in 24–48h from US warehouses.",
+        "cta_label": "Shop Automotive →",
+        "collection": "automotive-garage"
+      }
     },
-    "faq_trust": {
-      "type": "zvhc-faq-trust",
-      "settings": {}
+    "confidence": {
+      "type": "zav-home-confidence",
+      "settings": {
+        "heading": "Shop with Confidence"
+      }
     }
   },
   "order": [
     "hero",
-    "marquee",
-    "all_products",
-    "before_after",
-    "vs_drugstore",
-    "faq_trust"
+    "stats",
+    "categories",
+    "must_have",
+    "spotlight",
+    "confidence"
   ]
 }

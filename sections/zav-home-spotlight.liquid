@@ -1,0 +1,133 @@
+{% comment %}
+  ZAVELYN — Sakerplus-Style Full-Width Feature Spotlight Banner (Online Store 2.0)
+  Pulls visual dynamically from selected collection if no custom image is set.
+{% endcomment %}
+{%- assign spot_col = collections[section.settings.collection] | default: collections['automotive-garage'] -%}
+{%- assign spot_img = '' -%}
+{%- if section.settings.image != blank -%}
+  {%- assign spot_img = section.settings.image | image_url: width: 1400 -%}
+{%- elsif spot_col.products.first.featured_image != blank -%}
+  {%- assign spot_img = spot_col.products.first.featured_image | image_url: width: 1000 -%}
+{%- endif -%}
+
+<section class="zav-spot-section">
+  <div class="zav-home-container">
+    <div class="zav-spot-banner">
+      <div class="zav-spot-copy">
+        <span class="zav-spot-pill">{{ section.settings.eyebrow | default: 'FEATURED COLLECTION' }}</span>
+        <h2 class="zav-spot-title">{{ section.settings.heading | default: 'Built Tough for Garage & Road' }}</h2>
+        <p class="zav-spot-desc">{{ section.settings.description | default: 'Emergency jump starters, battery disconnect switches, and pro-grade automotive essentials ready to ship from US warehouses.' }}</p>
+        <a href="{{ spot_col.url | default: '/collections/automotive-garage' }}" class="zav-spot-btn">
+          {{ section.settings.cta_label | default: 'Explore Collection →' }}
+        </a>
+      </div>
+      {% if spot_img != '' %}
+        <div class="zav-spot-visual">
+          <img src="{{ spot_img }}" alt="{{ section.settings.heading | escape }}" loading="lazy">
+        </div>
+      {% endif %}
+    </div>
+  </div>
+
+  <style>
+    .zav-spot-section {
+      background: #F5F5F7;
+      padding: 16px 0 44px;
+    }
+    .zav-spot-banner {
+      background: linear-gradient(135deg, #18181B 0%, #27272A 60%, #1F2937 100%);
+      border-radius: 20px;
+      padding: 36px 40px;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 32px;
+      align-items: center;
+      color: #FFFFFF;
+      overflow: hidden;
+    }
+    .zav-spot-pill {
+      display: inline-block;
+      background: rgba(245, 158, 11, 0.2);
+      color: #FCD34D;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      padding: 5px 12px;
+      border-radius: 9999px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+    .zav-spot-title {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: clamp(1.5rem, 3vw, 2.3rem);
+      font-weight: 900;
+      line-height: 1.15;
+      margin: 0 0 12px;
+      color: #FFFFFF;
+    }
+    .zav-spot-desc {
+      font-size: 0.94rem;
+      line-height: 1.6;
+      color: #D4D4D8;
+      margin: 0 0 22px;
+      max-width: 480px;
+    }
+    .zav-spot-btn {
+      display: inline-flex;
+      align-items: center;
+      background: #FFFFFF;
+      color: #18181B;
+      font-size: 0.88rem;
+      font-weight: 800;
+      padding: 12px 26px;
+      border-radius: 9999px;
+      text-decoration: none;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .zav-spot-btn:hover {
+      background: #FDE7B0;
+      transform: translateY(-2px);
+    }
+    .zav-spot-visual {
+      background: #FFFFFF;
+      border-radius: 16px;
+      padding: 14px;
+      aspect-ratio: 4 / 3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .zav-spot-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+    @media (max-width: 820px) {
+      .zav-spot-banner {
+        grid-template-columns: 1fr;
+        padding: 24px 20px;
+        gap: 20px;
+      }
+      .zav-spot-visual {
+        order: -1;
+        aspect-ratio: 16 / 10;
+      }
+    }
+  </style>
+</section>
+
+{% schema %}
+{
+  "name": "Zavelyn Feature Banner",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "FEATURED COLLECTION" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Built Tough for Garage & Road" },
+    { "type": "textarea", "id": "description", "label": "Description", "default": "Emergency jump starters, battery disconnect switches, and pro-grade automotive essentials ready to ship from US warehouses." },
+    { "type": "text", "id": "cta_label", "label": "Button Label", "default": "Explore Automotive →" },
+    { "type": "collection", "id": "collection", "label": "Target Collection" },
+    { "type": "image_picker", "id": "image", "label": "Custom Image (optional)" }
+  ],
+  "presets": [{ "name": "Zavelyn Feature Banner" }]
+}
+{% endschema %}

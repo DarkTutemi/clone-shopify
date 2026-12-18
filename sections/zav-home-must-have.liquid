@@ -1,0 +1,333 @@
+{% comment %}
+  ZAVELYN — Sakerplus-Style "Must-Have Selections" Tabbed Collection Grid (Online Store 2.0)
+  100% Collection-Driven: Best Sellers / New Arrivals / All Products tabs auto-populate from Shopify Collections.
+{% endcomment %}
+{%- assign col1 = collections[section.settings.collection_1] | default: collections['best-sellers'] -%}
+{%- assign col2 = collections[section.settings.collection_2] | default: collections['new-arrivals'] -%}
+{%- assign col3 = collections[section.settings.collection_3] | default: collections['all-products'] -%}
+{%- assign limit_num = section.settings.products_limit | default: 8 -%}
+
+<section class="zav-mh-section" id="zav-mh-{{ section.id }}">
+  <div class="zav-home-container">
+    <div class="zav-sec-header">
+      <h2 class="zav-sec-title">{{ section.settings.heading | default: 'Must-Have Selections' }}</h2>
+    </div>
+
+    <!-- Tabs -->
+    <div class="zav-mh-tabs" role="tablist">
+      <button type="button" class="zav-mh-tab active" data-tab="tab1" role="tab" aria-selected="true">
+        {{ section.settings.tab_1_label | default: 'Best Seller' }}
+      </button>
+      <button type="button" class="zav-mh-tab" data-tab="tab2" role="tab" aria-selected="false">
+        {{ section.settings.tab_2_label | default: 'New Arrivals' }}
+      </button>
+      <button type="button" class="zav-mh-tab" data-tab="tab3" role="tab" aria-selected="false">
+        {{ section.settings.tab_3_label | default: 'All Products' }}
+      </button>
+    </div>
+
+    <!-- Tab 1: Best Sellers -->
+    <div class="zav-mh-panel active" data-panel="tab1">
+      <div class="zav-prod-grid">
+        {% for prod in col1.products limit: limit_num %}
+          {%- assign disc = 0 -%}
+          {%- if prod.compare_at_price > prod.price -%}
+            {%- assign diff = prod.compare_at_price | minus: prod.price -%}
+            {%- assign disc = diff | times: 100 | divided_by: prod.compare_at_price -%}
+          {%- endif -%}
+          <a href="{{ prod.url }}" class="zav-prod-card">
+            <div class="zav-prod-media">
+              {% if disc > 0 %}
+                <span class="zav-prod-badge">SAVE {{ disc }}%</span>
+              {% endif %}
+              {% if prod.featured_image %}
+                <img src="{{ prod.featured_image | image_url: width: 600 }}" alt="{{ prod.title | escape }}" loading="lazy">
+              {% endif %}
+            </div>
+            <div class="zav-prod-body">
+              <div class="zav-prod-stars">★★★★★ <span>4.8</span></div>
+              <h3 class="zav-prod-title">{{ prod.title }}</h3>
+              <div class="zav-prod-prices">
+                <span class="zav-prod-price">{{ prod.price | money }}</span>
+                {% if prod.compare_at_price > prod.price %}
+                  <span class="zav-prod-compare">{{ prod.compare_at_price | money }}</span>
+                {% endif %}
+              </div>
+            </div>
+          </a>
+        {% endfor %}
+      </div>
+      <div class="zav-mh-more">
+        <a href="{{ col1.url | default: '/collections/best-sellers' }}" class="zav-mh-more-btn">View All Best Sellers →</a>
+      </div>
+    </div>
+
+    <!-- Tab 2: New Arrivals -->
+    <div class="zav-mh-panel" data-panel="tab2">
+      <div class="zav-prod-grid">
+        {% for prod in col2.products limit: limit_num %}
+          {%- assign disc = 0 -%}
+          {%- if prod.compare_at_price > prod.price -%}
+            {%- assign diff = prod.compare_at_price | minus: prod.price -%}
+            {%- assign disc = diff | times: 100 | divided_by: prod.compare_at_price -%}
+          {%- endif -%}
+          <a href="{{ prod.url }}" class="zav-prod-card">
+            <div class="zav-prod-media">
+              {% if disc > 0 %}
+                <span class="zav-prod-badge">SAVE {{ disc }}%</span>
+              {% endif %}
+              {% if prod.featured_image %}
+                <img src="{{ prod.featured_image | image_url: width: 600 }}" alt="{{ prod.title | escape }}" loading="lazy">
+              {% endif %}
+            </div>
+            <div class="zav-prod-body">
+              <div class="zav-prod-stars">★★★★★ <span>4.8</span></div>
+              <h3 class="zav-prod-title">{{ prod.title }}</h3>
+              <div class="zav-prod-prices">
+                <span class="zav-prod-price">{{ prod.price | money }}</span>
+                {% if prod.compare_at_price > prod.price %}
+                  <span class="zav-prod-compare">{{ prod.compare_at_price | money }}</span>
+                {% endif %}
+              </div>
+            </div>
+          </a>
+        {% endfor %}
+      </div>
+      <div class="zav-mh-more">
+        <a href="{{ col2.url | default: '/collections/new-arrivals' }}" class="zav-mh-more-btn">View All New Arrivals →</a>
+      </div>
+    </div>
+
+    <!-- Tab 3: All Products -->
+    <div class="zav-mh-panel" data-panel="tab3">
+      <div class="zav-prod-grid">
+        {% for prod in col3.products limit: 12 %}
+          {%- assign disc = 0 -%}
+          {%- if prod.compare_at_price > prod.price -%}
+            {%- assign diff = prod.compare_at_price | minus: prod.price -%}
+            {%- assign disc = diff | times: 100 | divided_by: prod.compare_at_price -%}
+          {%- endif -%}
+          <a href="{{ prod.url }}" class="zav-prod-card">
+            <div class="zav-prod-media">
+              {% if disc > 0 %}
+                <span class="zav-prod-badge">SAVE {{ disc }}%</span>
+              {% endif %}
+              {% if prod.featured_image %}
+                <img src="{{ prod.featured_image | image_url: width: 600 }}" alt="{{ prod.title | escape }}" loading="lazy">
+              {% endif %}
+            </div>
+            <div class="zav-prod-body">
+              <div class="zav-prod-stars">★★★★★ <span>4.8</span></div>
+              <h3 class="zav-prod-title">{{ prod.title }}</h3>
+              <div class="zav-prod-prices">
+                <span class="zav-prod-price">{{ prod.price | money }}</span>
+                {% if prod.compare_at_price > prod.price %}
+                  <span class="zav-prod-compare">{{ prod.compare_at_price | money }}</span>
+                {% endif %}
+              </div>
+            </div>
+          </a>
+        {% endfor %}
+      </div>
+      <div class="zav-mh-more">
+        <a href="{{ col3.url | default: '/collections/all-products' }}" class="zav-mh-more-btn">Shop All {{ col3.products_count | default: 31 }} Products →</a>
+      </div>
+    </div>
+  </div>
+
+  <style>
+    .zav-mh-section {
+      background: #FFFFFF;
+      padding: 44px 0 52px;
+    }
+    .zav-mh-tabs {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      border-bottom: 1px solid #E5E7EB;
+      margin-bottom: 24px;
+    }
+    .zav-mh-tab {
+      background: none;
+      border: none;
+      border-bottom: 2.5px solid transparent;
+      padding: 0 2px 10px;
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: #6B7280;
+      cursor: pointer;
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+    .zav-mh-tab.active,
+    .zav-mh-tab:hover {
+      color: #111827;
+    }
+    .zav-mh-tab.active {
+      border-bottom-color: #DC2626;
+    }
+    .zav-mh-panel { display: none; }
+    .zav-mh-panel.active { display: block; }
+    .zav-prod-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .zav-prod-card {
+      background: #FFFFFF;
+      border: 1px solid #ECECEC;
+      border-radius: 14px;
+      overflow: hidden;
+      text-decoration: none;
+      color: #111827;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .zav-prod-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+    }
+    .zav-prod-media {
+      position: relative;
+      aspect-ratio: 1 / 1;
+      background: #FAFAFA;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+      overflow: hidden;
+    }
+    .zav-prod-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+    .zav-prod-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: #DC2626;
+      color: #FFFFFF;
+      font-size: 0.68rem;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 6px;
+      letter-spacing: 0.04em;
+    }
+    .zav-prod-body {
+      padding: 12px 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+    }
+    .zav-prod-stars {
+      color: #F59E0B;
+      font-size: 0.78rem;
+      letter-spacing: 1px;
+    }
+    .zav-prod-stars span {
+      color: #6B7280;
+      font-weight: 600;
+      letter-spacing: 0;
+      margin-left: 3px;
+    }
+    .zav-prod-title {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 0.9rem;
+      font-weight: 700;
+      line-height: 1.35;
+      color: #111827;
+      margin: 0;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      flex: 1;
+    }
+    .zav-prod-prices {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      margin-top: 4px;
+    }
+    .zav-prod-price {
+      font-size: 1rem;
+      font-weight: 800;
+      color: #111827;
+    }
+    .zav-prod-compare {
+      font-size: 0.8rem;
+      color: #9CA3AF;
+      text-decoration: line-through;
+    }
+    .zav-mh-more {
+      text-align: center;
+      margin-top: 28px;
+    }
+    .zav-mh-more-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 28px;
+      border-radius: 9999px;
+      border: 1.5px solid #18181B;
+      color: #18181B;
+      font-size: 0.88rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .zav-mh-more-btn:hover {
+      background: #18181B;
+      color: #FFFFFF;
+    }
+    @media (max-width: 960px) {
+      .zav-prod-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+      .zav-prod-body { padding: 10px 10px 12px; }
+      .zav-prod-title { font-size: 0.82rem; }
+      .zav-prod-price { font-size: 0.92rem; }
+    }
+  </style>
+
+  <script>
+    (function() {
+      var root = document.getElementById('zav-mh-{{ section.id }}');
+      if (!root) return;
+      var tabs = root.querySelectorAll('.zav-mh-tab');
+      var panels = root.querySelectorAll('.zav-mh-panel');
+      tabs.forEach(function(tab) {
+        tab.addEventListener('click', function() {
+          var target = tab.getAttribute('data-tab');
+          tabs.forEach(function(t) { t.classList.remove('active'); t.setAttribute('aria-selected', 'false'); });
+          panels.forEach(function(p) { p.classList.remove('active'); });
+          tab.classList.add('active');
+          tab.setAttribute('aria-selected', 'true');
+          var activePanel = root.querySelector('.zav-mh-panel[data-panel="' + target + '"]');
+          if (activePanel) activePanel.classList.add('active');
+        });
+      });
+    })();
+  </script>
+</section>
+
+{% schema %}
+{
+  "name": "Zavelyn Must-Have Tabs",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Must-Have Selections" },
+    { "type": "text", "id": "tab_1_label", "label": "Tab 1 Label", "default": "Best Seller" },
+    { "type": "collection", "id": "collection_1", "label": "Tab 1 Collection" },
+    { "type": "text", "id": "tab_2_label", "label": "Tab 2 Label", "default": "New Arrivals" },
+    { "type": "collection", "id": "collection_2", "label": "Tab 2 Collection" },
+    { "type": "text", "id": "tab_3_label", "label": "Tab 3 Label", "default": "All Products" },
+    { "type": "collection", "id": "collection_3", "label": "Tab 3 Collection" },
+    { "type": "range", "id": "products_limit", "label": "Products per tab", "min": 4, "max": 16, "step": 4, "default": 8 }
+  ],
+  "presets": [{ "name": "Zavelyn Must-Have Tabs" }]
+}
+{% endschema %}

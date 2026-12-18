@@ -12,39 +12,36 @@
     <div class="zvhc-t01-header-inner">
       
       <!-- Brand Logo (Left) -->
-      <a href="/" class="zvhc-t01-logo" aria-label="Zavelyn Hair Care — Homepage">
+      <a href="/" class="zvhc-t01-logo" aria-label="Zavelyn — Homepage">
         <span class="zvhc-t01-logo-title">{{ section.settings.logo_title | default: 'ZAVELYN' }}</span>
-        <span class="zvhc-t01-logo-sub">{{ section.settings.logo_sub | default: 'HAIR CARE' }}</span>
+        {% if product.id == 15461545935033 %}
+          <span class="zvhc-t01-logo-sub">{{ section.settings.logo_sub | default: 'HAIR CARE' }}</span>
+        {% endif %}
       </a>
 
-      <!-- Desktop Center Navigation (Center - Luxury Streamlined) -->
+      <!-- Desktop Center Navigation -->
       <nav class="zvhc-t01-nav" id="zvhcDesktopNav" aria-label="Primary Navigation">
-        <!-- Shop All Curls & Edges -->
-        <a href="/collections/zvhc-all" class="zvhc-t01-nav-link">
-          <span>Shop All</span>
-        </a>
-
-        <!-- Growth Bundles (High AOV Hook) -->
-        <a href="/collections/zvhc-all#bundles" class="zvhc-t01-nav-link" style="position: relative;">
-          <span>Growth Bundles</span>
-          <span style="font-size: 0.62rem; font-weight: 800; background: var(--zvhc-t01-accent-rose, #B0476E); color: #FFF; padding: 2px 6px; border-radius: 999px; letter-spacing: 0.05em; margin-left: 4px; text-transform: uppercase;">Popular</span>
-        </a>
-
-        <!-- The Batana Ritual -->
-        <a href="/pages/our-story#ritual" class="zvhc-t01-nav-link">
-          <span>The Batana Ritual</span>
-        </a>
-
-        <!-- Real Results (3-8 Week Edge Transformation) -->
-        <a href="/pages/our-story#results" class="zvhc-t01-nav-link">
-          <span>Real Results</span>
-        </a>
-
-        <!-- Our Story -->
-        <a href="/pages/our-story" class="zvhc-t01-nav-link">Our Story</a>
-
-        <!-- Track Order -->
-        <a href="/pages/track-order" class="zvhc-t01-nav-link">Track Order</a>
+        {% if product.id == 15461545935033 %}
+          <a href="/collections/zvhc-all" class="zvhc-t01-nav-link"><span>Shop All</span></a>
+          <a href="/collections/zvhc-all#bundles" class="zvhc-t01-nav-link" style="position: relative;">
+            <span>Growth Bundles</span>
+            <span style="font-size: 0.62rem; font-weight: 800; background: var(--zvhc-t01-accent-rose, #B0476E); color: #FFF; padding: 2px 6px; border-radius: 999px; letter-spacing: 0.05em; margin-left: 4px; text-transform: uppercase;">Popular</span>
+          </a>
+          <a href="/pages/our-story#ritual" class="zvhc-t01-nav-link"><span>The Batana Ritual</span></a>
+          <a href="/pages/our-story#results" class="zvhc-t01-nav-link"><span>Real Results</span></a>
+          <a href="/pages/our-story" class="zvhc-t01-nav-link">Our Story</a>
+          <a href="/pages/track-order" class="zvhc-t01-nav-link">Track Order</a>
+        {% else %}
+          <a href="/collections/all-products" class="zvhc-t01-nav-link"><span>Shop</span></a>
+          <a href="/collections/best-sellers" class="zvhc-t01-nav-link" style="position: relative;">
+            <span>Best Sellers</span>
+            <span style="font-size: 0.62rem; font-weight: 800; background: #DC2626; color: #FFF; padding: 2px 6px; border-radius: 999px; letter-spacing: 0.05em; margin-left: 4px; text-transform: uppercase;">Hot</span>
+          </a>
+          <a href="/collections/automotive-garage" class="zvhc-t01-nav-link"><span>Automotive</span></a>
+          <a href="/collections/power-tools" class="zvhc-t01-nav-link"><span>Power Tools</span></a>
+          <a href="/collections/home-improvement" class="zvhc-t01-nav-link"><span>Home &amp; Yard</span></a>
+          <a href="/pages/track-order" class="zvhc-t01-nav-link">Track Order</a>
+        {% endif %}
       </nav>
 
       <!-- Desktop & Mobile Right Actions (Right) -->
@@ -111,7 +108,7 @@
           type="search" 
           name="q" 
           id="zvhcSearchInput" 
-          placeholder="Search Batana oil, fibers, curl cream..." 
+          placeholder="{% if product.id == 15461545935033 %}Search Batana oil, fibers, curl cream...{% else %}Search automotive, tools, home essentials...{% endif %}" 
           class="zvhc-search-input"
           autocomplete="off"
         >
@@ -132,7 +129,9 @@
     <div class="zvhc-drawer-header">
       <div class="zvhc-t01-logo">
         <span class="zvhc-t01-logo-title" style="font-size: 1.35rem;">ZAVELYN</span>
-        <span class="zvhc-t01-logo-sub">HAIR CARE</span>
+        {% if product.id == 15461545935033 %}
+          <span class="zvhc-t01-logo-sub">HAIR CARE</span>
+        {% endif %}
       </div>
       <button 
         type="button" 
@@ -151,45 +150,37 @@
     <div class="zvhc-drawer-search">
       <form action="/search" method="get" class="zvhc-drawer-search-form" role="search">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-        <input type="search" name="q" placeholder="Search hair rituals..." class="zvhc-drawer-search-input">
+        <input type="search" name="q" placeholder="{% if product.id == 15461545935033 %}Search hair rituals...{% else %}Search products...{% endif %}" class="zvhc-drawer-search-input">
       </form>
     </div>
 
-    <!-- Drawer Nav List (Luxury Streamlined) -->
+    <!-- Drawer Nav List -->
     <nav class="zvhc-drawer-nav" aria-label="Mobile Navigation List">
-      <a href="/collections/zvhc-all" class="zvhc-drawer-link" onclick="toggleZvhcMobileDrawer(false)" style="color: #FFFFFF !important;">
-        <span style="color: #FFFFFF !important; font-weight: 700;">Shop All Curls &amp; Edges</span>
-      </a>
-
-      <a href="/collections/zvhc-all#bundles" class="zvhc-drawer-link" onclick="toggleZvhcMobileDrawer(false)" style="color: #FFFFFF !important; display: flex; justify-content: space-between; align-items: center;">
-        <span style="color: #FFFFFF !important; font-weight: 700;">Growth Bundles</span>
-        <span style="font-size: 0.65rem; font-weight: 800; background: var(--zvhc-t01-accent-rose, #B0476E); color: #FFF; padding: 2px 8px; border-radius: 999px; text-transform: uppercase;">Save 45%</span>
-      </a>
-
-      <a href="/pages/our-story#ritual" class="zvhc-drawer-link" onclick="toggleZvhcMobileDrawer(false)" style="color: #FFFFFF !important;">
-        <span style="color: #FFFFFF !important; font-weight: 700;">The Batana Ritual</span>
-      </a>
-
-      <a href="/pages/our-story#results" class="zvhc-drawer-link" onclick="toggleZvhcMobileDrawer(false)" style="color: #FFFFFF !important;">
-        <span style="color: #FFFFFF !important; font-weight: 700;">Real Results (3–8 Weeks)</span>
-      </a>
-
-      <a href="/pages/our-story" class="zvhc-drawer-link" onclick="toggleZvhcMobileDrawer(false)" style="color: #FFFFFF !important;">
-        <span style="color: #FFFFFF !important; font-weight: 700;">Our Story</span>
-      </a>
-      <a href="/pages/track-order" class="zvhc-drawer-link" onclick="toggleZvhcMobileDrawer(false)" style="color: #FFFFFF !important;">
-        <span style="color: #FFFFFF !important; font-weight: 700;">Track Order</span>
-      </a>
-      <a href="{{ section.settings.contact_url | default: '/#faq' }}" class="zvhc-drawer-link" onclick="toggleZvhcMobileDrawer(false)" style="color: #FFFFFF !important;">
-        <span style="color: #FFFFFF !important; font-weight: 700;">Contact &amp; FAQ</span>
-      </a>
+      {% if product.id == 15461545935033 %}
+        <a href="/collections/zvhc-all" class="zvhc-drawer-link" onclick="toggleZvhcMobileDrawer(false)" style="color: #FFFFFF !important;"><span style="color: #FFFFFF !important; font-weight: 700;">Shop All Curls &amp; Edges</span></a>
+        <a href="/collections/zvhc-all#bundles" class="zvhc-drawer-link" onclick="toggleZvhcMobileDrawer(false)" style="color: #FFFFFF !important; display: flex; justify-content: space-between; align-items: center;"><span style="color: #FFFFFF !important; font-weight: 700;">Growth Bundles</span><span style="font-size: 0.65rem; font-weight: 800; background: var(--zvhc-t01-accent-rose, #B0476E); color: #FFF; padding: 2px 8px; border-radius: 999px; text-transform: uppercase;">Save 45%</span></a>
+        <a href="/pages/our-story#ritual" class="zvhc-drawer-link" onclick="toggleZvhcMobileDrawer(false)" style="color: #FFFFFF !important;"><span style="color: #FFFFFF !important; font-weight: 700;">The Batana Ritual</span></a>
+        <a href="/pages/our-story#results" class="zvhc-drawer-link" onclick="toggleZvhcMobileDrawer(false)" style="color: #FFFFFF !important;"><span style="color: #FFFFFF !important; font-weight: 700;">Real Results (3–8 Weeks)</span></a>
+        <a href="/pages/our-story" class="zvhc-drawer-link" onclick="toggleZvhcMobileDrawer(false)" style="color: #FFFFFF !important;"><span style="color: #FFFFFF !important; font-weight: 700;">Our Story</span></a>
+        <a href="/pages/track-order" class="zvhc-drawer-link" onclick="toggleZvhcMobileDrawer(false)" style="color: #FFFFFF !important;"><span style="color: #FFFFFF !important; font-weight: 700;">Track Order</span></a>
+      {% else %}
+        <a href="/collections/all-products" class="zvhc-drawer-link" onclick="toggleZvhcMobileDrawer(false)" style="color: #FFFFFF !important;"><span style="color: #FFFFFF !important; font-weight: 700;">Shop All Products</span></a>
+        <a href="/collections/best-sellers" class="zvhc-drawer-link" onclick="toggleZvhcMobileDrawer(false)" style="color: #FFFFFF !important; display: flex; justify-content: space-between; align-items: center;"><span style="color: #FFFFFF !important; font-weight: 700;">Best Sellers</span><span style="font-size: 0.65rem; font-weight: 800; background: #DC2626; color: #FFF; padding: 2px 8px; border-radius: 999px; text-transform: uppercase;">Hot</span></a>
+        <a href="/collections/automotive-garage" class="zvhc-drawer-link" onclick="toggleZvhcMobileDrawer(false)" style="color: #FFFFFF !important;"><span style="color: #FFFFFF !important; font-weight: 700;">Automotive</span></a>
+        <a href="/collections/power-tools" class="zvhc-drawer-link" onclick="toggleZvhcMobileDrawer(false)" style="color: #FFFFFF !important;"><span style="color: #FFFFFF !important; font-weight: 700;">Power Tools</span></a>
+        <a href="/collections/hand-tools" class="zvhc-drawer-link" onclick="toggleZvhcMobileDrawer(false)" style="color: #FFFFFF !important;"><span style="color: #FFFFFF !important; font-weight: 700;">Hand Tools</span></a>
+        <a href="/collections/home-improvement" class="zvhc-drawer-link" onclick="toggleZvhcMobileDrawer(false)" style="color: #FFFFFF !important;"><span style="color: #FFFFFF !important; font-weight: 700;">Home Improvement</span></a>
+        <a href="/collections/garden-tools" class="zvhc-drawer-link" onclick="toggleZvhcMobileDrawer(false)" style="color: #FFFFFF !important;"><span style="color: #FFFFFF !important; font-weight: 700;">Garden &amp; Yard</span></a>
+        <a href="/collections/outdoor-winter" class="zvhc-drawer-link" onclick="toggleZvhcMobileDrawer(false)" style="color: #FFFFFF !important;"><span style="color: #FFFFFF !important; font-weight: 700;">Outdoor &amp; Winter</span></a>
+        <a href="/pages/track-order" class="zvhc-drawer-link" onclick="toggleZvhcMobileDrawer(false)" style="color: #FFFFFF !important;"><span style="color: #FFFFFF !important; font-weight: 700;">Track Order</span></a>
+      {% endif %}
     </nav>
 
     <!-- Drawer Bottom Strip -->
     <div class="zvhc-drawer-footer">
       <div class="zvhc-drawer-trust-pill" style="flex-direction: column; align-items: flex-start; gap: 4px;">
-        <span style="color: #FFF; font-weight: 700;">👑 Formulated for 3A–4C Coils &amp; Edges</span>
-        <span>🌿 100% Raw Honduran Batana • 🇺🇸 Tracked US Delivery</span>
+        <span style="color: #FFF; font-weight: 700;">🚚 Free Standard US Shipping on Orders $69+</span>
+        <span>🛡️ 90-Day Satisfaction Guarantee • 🇺🇸 Tracked US Delivery</span>
       </div>
       <div style="font-size: 0.8rem; color: rgba(255,255,255,0.5); line-height: 1.5; margin-top: 10px;">
         Questions? Email <a href="mailto:support@tryzavelyn.com" style="color: var(--zvhc-t01-accent-rose, #B0476E); text-decoration: none;">support@tryzavelyn.com</a>

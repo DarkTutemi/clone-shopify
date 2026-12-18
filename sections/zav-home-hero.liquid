@@ -1,0 +1,214 @@
+{% comment %}
+  ZAVELYN — Sakerplus-Style Dynamic Homepage Hero Banner (Online Store 2.0)
+  Pulls spotlight products dynamically from selected collection.
+{% endcomment %}
+{%- assign hero_col = collections[section.settings.collection] | default: collections['best-sellers'] -%}
+
+<section class="zav-hero" id="zav-hero-{{ section.id }}">
+  <div class="zav-hero-bg">
+    <div class="zav-hero-inner">
+      <div class="zav-hero-pill">{{ section.settings.eyebrow | default: "TOOLS & ESSENTIALS YOU'LL KEEP USING." }}</div>
+      <h1 class="zav-hero-title">{{ section.settings.heading | default: 'FACTORY DIRECT SALE' }}</h1>
+      <div class="zav-hero-offer">{{ section.settings.offer_text | default: 'UP TO 25% OFF BUNDLES' }}</div>
+      <div class="zav-hero-divider" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+      <a href="{{ section.settings.cta_url | default: '/collections/best-sellers' }}" class="zav-hero-cta">
+        {{ section.settings.cta_label | default: 'SHOP NOW' }}
+      </a>
+
+      {% if hero_col and hero_col.products.size > 0 %}
+        <div class="zav-hero-showcase">
+          {% for prod in hero_col.products limit: 2 %}
+            <a href="{{ prod.url }}" class="zav-hero-card">
+              <div class="zav-hero-card-media">
+                {% if prod.featured_image %}
+                  <img
+                    src="{{ prod.featured_image | image_url: width: 640 }}"
+                    alt="{{ prod.title | escape }}"
+                    loading="eager"
+                  >
+                {% endif %}
+              </div>
+              <div class="zav-hero-card-cap">
+                <span class="zav-hero-card-name">{{ prod.title | remove: 'Zavelyn ' | truncate: 38 }}</span>
+                <span class="zav-hero-card-price">{{ prod.price | money }}</span>
+              </div>
+            </a>
+          {% endfor %}
+        </div>
+      {% endif %}
+    </div>
+  </div>
+
+  <style>
+    .zav-hero {
+      width: 100%;
+      background: #0F231B;
+    }
+    .zav-hero-bg {
+      background:
+        radial-gradient(circle at 18% 20%, rgba(217, 164, 65, 0.22), transparent 45%),
+        radial-gradient(circle at 82% 24%, rgba(34, 92, 66, 0.45), transparent 50%),
+        linear-gradient(160deg, #0E2A1F 0%, #091A13 55%, #122820 100%);
+      padding: 44px 16px 48px;
+      text-align: center;
+      color: #FFFFFF;
+    }
+    .zav-hero-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .zav-hero-pill {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #F4F7F5;
+      font-size: clamp(0.72rem, 1.8vw, 0.92rem);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 7px 20px;
+      border-radius: 9999px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+    .zav-hero-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(2rem, 5.2vw, 3.6rem);
+      font-weight: 800;
+      color: #F6E2B3;
+      letter-spacing: 0.03em;
+      line-height: 1.08;
+      margin: 0 0 8px;
+      text-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+    }
+    .zav-hero-offer {
+      font-size: clamp(1.35rem, 3.8vw, 2.35rem);
+      font-weight: 900;
+      color: #FFFFFF;
+      letter-spacing: 0.04em;
+      line-height: 1.15;
+      margin-bottom: 14px;
+    }
+    .zav-hero-divider {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      width: min(320px, 75%);
+      margin-bottom: 22px;
+      color: #E2BE72;
+      font-size: 0.78rem;
+    }
+    .zav-hero-divider span {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(226, 190, 114, 0.75), transparent);
+    }
+    .zav-hero-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(180deg, #FDE7B0 0%, #E7B963 100%);
+      color: #1A140A;
+      font-size: clamp(0.92rem, 2vw, 1.05rem);
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      padding: 13px 44px;
+      border-radius: 9999px;
+      text-decoration: none;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      margin-bottom: 30px;
+    }
+    .zav-hero-cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4);
+    }
+    .zav-hero-showcase {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      width: 100%;
+      max-width: 780px;
+    }
+    .zav-hero-card {
+      background: #FFFFFF;
+      border: 2px solid rgba(246, 226, 179, 0.55);
+      border-radius: 16px;
+      overflow: hidden;
+      text-decoration: none;
+      color: #1A1A1A;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+      transition: transform 0.2s ease;
+    }
+    .zav-hero-card:hover {
+      transform: translateY(-3px);
+    }
+    .zav-hero-card-media {
+      aspect-ratio: 4 / 3;
+      background: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px;
+      overflow: hidden;
+    }
+    .zav-hero-card-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+    .zav-hero-card-cap {
+      background: #FAF8F5;
+      border-top: 1px solid #EFEAE2;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      text-align: left;
+    }
+    .zav-hero-card-name {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #1F1F1F;
+      line-height: 1.25;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .zav-hero-card-price {
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: #B45309;
+      flex-shrink: 0;
+    }
+    @media (max-width: 600px) {
+      .zav-hero-bg { padding: 30px 14px 34px; }
+      .zav-hero-cta { padding: 11px 34px; margin-bottom: 22px; }
+      .zav-hero-showcase { gap: 10px; }
+      .zav-hero-card-cap { padding: 8px 9px; flex-direction: column; align-items: flex-start; gap: 2px; }
+      .zav-hero-card-name { font-size: 0.72rem; width: 100%; }
+      .zav-hero-card-price { font-size: 0.78rem; }
+    }
+  </style>
+</section>
+
+{% schema %}
+{
+  "name": "Zavelyn Home Hero",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Top Pill Text", "default": "TOOLS & ESSENTIALS YOU'LL KEEP USING." },
+    { "type": "text", "id": "heading", "label": "Main Headline", "default": "FACTORY DIRECT SALE" },
+    { "type": "text", "id": "offer_text", "label": "Offer Line", "default": "UP TO 25% OFF BUNDLES" },
+    { "type": "text", "id": "cta_label", "label": "Button Label", "default": "SHOP NOW" },
+    { "type": "text", "id": "cta_url", "label": "Button URL", "default": "/collections/best-sellers" },
+    { "type": "collection", "id": "collection", "label": "Spotlight Products Collection" }
+  ],
+  "presets": [{ "name": "Zavelyn Home Hero" }]
+}
+{% endschema %}
