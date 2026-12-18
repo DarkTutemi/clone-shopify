@@ -79,19 +79,19 @@
           </div>
         </div>
 
-        <!-- Col 3: Key Clinical & User Milestones -->
+        <!-- Col 3: Key Milestones (2.0 Schema-Driven) -->
         <div style="border-left: 1px solid #F0E3E8; padding-left: 24px; display: flex; flex-direction: column; gap: 12px;" class="col-milestones">
           <div style="display: flex; align-items: flex-start; gap: 10px;">
             <span style="color: #2E7D32; font-weight: 800; font-size: 1rem;">✓</span>
-            <div style="font-size: 0.85rem; color: #2B1B24;"><strong style="color: #6B1D3A;">98%</strong> observed visible baby hairs along temples</div>
+            <div style="font-size: 0.85rem; color: #2B1B24;">{{ section.settings.milestone_1 | default: '<strong style="color: #6B1D3A;">98%</strong> observed visible baby hairs along temples' }}</div>
           </div>
           <div style="display: flex; align-items: flex-start; gap: 10px;">
             <span style="color: #2E7D32; font-weight: 800; font-size: 1rem;">✓</span>
-            <div style="font-size: 0.85rem; color: #2B1B24;"><strong style="color: #6B1D3A;">96%</strong> reported reduced breakage on wash days</div>
+            <div style="font-size: 0.85rem; color: #2B1B24;">{{ section.settings.milestone_2 | default: '<strong style="color: #6B1D3A;">96%</strong> reported reduced breakage on wash days' }}</div>
           </div>
           <div style="display: flex; align-items: flex-start; gap: 10px;">
             <span style="color: #2E7D32; font-weight: 800; font-size: 1rem;">✓</span>
-            <div style="font-size: 0.85rem; color: #2B1B24;"><strong style="color: #6B1D3A;">100%</strong> raw, unrefined single-origin botanicals</div>
+            <div style="font-size: 0.85rem; color: #2B1B24;">{{ section.settings.milestone_3 | default: '<strong style="color: #6B1D3A;">100%</strong> raw, unrefined single-origin botanicals' }}</div>
           </div>
         </div>
 
@@ -327,6 +327,9 @@
     { "type": "textarea", "id": "subtitle", "label": "Subtitle", "default": "See what 28,490+ women experienced after replacing drugstore petroleum oils with pure, single-origin Honduran Batana." },
     { "type": "text", "id": "score", "label": "Average Rating Score", "default": "4.9" },
     { "type": "text", "id": "total_reviews", "label": "Total Review Count Label", "default": "28,490" },
+    { "type": "html", "id": "milestone_1", "label": "Milestone 1" },
+    { "type": "html", "id": "milestone_2", "label": "Milestone 2" },
+    { "type": "html", "id": "milestone_3", "label": "Milestone 3" },
     { "type": "html", "id": "custom_reviews_json", "label": "Custom Reviews JSON Array (optional)" }
   ],
   "presets": [
