@@ -12,38 +12,72 @@
       
       <!-- Column 1: Brand -->
       <div class="zvhc-footer-col zvhc-footer-brand">
-        <a href="/" class="zvhc-t01-logo" style="margin-bottom: 14px;" aria-label="Zavelyn Hair Care — Homepage">
+        <a href="/" class="zvhc-t01-logo" style="margin-bottom: 14px;" aria-label="Zavelyn — Homepage">
           <span class="zvhc-t01-logo-title" style="color: #FFFFFF; font-size: 1.6rem;">ZAVELYN</span>
-          <span class="zvhc-t01-logo-sub">HAIR CARE</span>
+          {% if product.id == 15461545935033 %}
+            <span class="zvhc-t01-logo-sub">HAIR CARE</span>
+          {% endif %}
         </a>
-        <p class="zvhc-footer-brand-desc">
-          Pure botanical scalp and strand therapy. Formulated with unrefined Honduran Batana and cold-pressed bio-lipids to restore resilient, radiant hair.
-        </p>
+        {% if product.id == 15461545935033 %}
+          <p class="zvhc-footer-brand-desc">
+            Pure botanical scalp and strand therapy. Formulated with unrefined Honduran Batana and cold-pressed bio-lipids to restore resilient, radiant hair.
+          </p>
+        {% else %}
+          <p class="zvhc-footer-brand-desc">
+            Innovative, heavy-duty tools and everyday essentials built for US homes, garages, and outdoor projects. Dispatched fast with full tracking.
+          </p>
+        {% endif %}
         <div class="zvhc-footer-contact-info">
           ✉️ <a href="mailto:support@tryzavelyn.com" class="zvhc-footer-mail-link">support@tryzavelyn.com</a>
         </div>
       </div>
 
-      <!-- Column 2: Explore -->
-      <div class="zvhc-footer-col">
-        <h4 class="zvhc-footer-col-title">EXPLORE</h4>
-        <ul class="zvhc-footer-links">
-          <li><a href="/collections/zvhc-all">Shop All (8 Essentials)</a></li>
-          <li><a href="/collections/zvhc-batana">Batana Care</a></li>
-          <li><a href="/collections/zvhc-curl">Curl &amp; Coily Care</a></li>
-          <li><a href="/collections/zvhc-coverage">Hair Coverage</a></li>
-        </ul>
-      </div>
+      {% if product.id == 15461545935033 %}
+        <!-- Column 2: Explore (BotanaRoots Golden Master) -->
+        <div class="zvhc-footer-col">
+          <h4 class="zvhc-footer-col-title">EXPLORE</h4>
+          <ul class="zvhc-footer-links">
+            <li><a href="/collections/zvhc-all">Shop All Hair Care</a></li>
+            <li><a href="/collections/zvhc-batana">Batana Care</a></li>
+            <li><a href="/collections/best-sellers">Best Sellers</a></li>
+            <li><a href="/collections/all-products">All Products</a></li>
+          </ul>
+        </div>
 
-      <!-- Column 3: About -->
-      <div class="zvhc-footer-col">
-        <h4 class="zvhc-footer-col-title">ABOUT</h4>
-        <ul class="zvhc-footer-links">
-          <li><a href="/pages/our-story">Our Story</a></li>
-          <li><a href="{{ section.settings.contact_url | default: '/#faq' }}">Contact</a></li>
-          <li><a href="/#faq">FAQ</a></li>
-        </ul>
-      </div>
+        <!-- Column 3: About -->
+        <div class="zvhc-footer-col">
+          <h4 class="zvhc-footer-col-title">ABOUT</h4>
+          <ul class="zvhc-footer-links">
+            <li><a href="/pages/our-story">Our Story</a></li>
+            <li><a href="mailto:support@tryzavelyn.com">Contact</a></li>
+            <li><a href="/#faq">FAQ</a></li>
+          </ul>
+        </div>
+      {% else %}
+        <!-- Column 2: Shop -->
+        <div class="zvhc-footer-col">
+          <h4 class="zvhc-footer-col-title">SHOP</h4>
+          <ul class="zvhc-footer-links">
+            <li><a href="/collections/all-products">All Products</a></li>
+            <li><a href="/collections/best-sellers">Best Sellers</a></li>
+            <li><a href="/collections/new-arrivals">New Arrivals</a></li>
+            <li><a href="/collections/automotive-garage">Automotive</a></li>
+            <li><a href="/collections/power-tools">Power Tools</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Categories -->
+        <div class="zvhc-footer-col">
+          <h4 class="zvhc-footer-col-title">CATEGORIES</h4>
+          <ul class="zvhc-footer-links">
+            <li><a href="/collections/hand-tools">Hand Tools</a></li>
+            <li><a href="/collections/home-improvement">Home Improvement</a></li>
+            <li><a href="/collections/garden-tools">Garden &amp; Yard</a></li>
+            <li><a href="/collections/outdoor-winter">Outdoor &amp; Winter</a></li>
+            <li><a href="/collections/pets-travel">Pets &amp; Travel</a></li>
+          </ul>
+        </div>
+      {% endif %}
 
       <!-- Column 4: Customer Care -->
       <div class="zvhc-footer-col">
@@ -61,14 +95,25 @@
 
     <!-- Bottom Strip -->
     <div class="zvhc-footer-bottom">
-      <div>&copy; {{ 'now' | date: '%Y' }} Zavelyn Hair Care. All rights reserved.</div>
-      <div class="zvhc-footer-trust-tags">
-        <span>🌿 100% Clean Botanical Formulas</span>
-        <span class="zvhc-bullet">•</span>
-        <span>🛡️ 90-Day Satisfaction Guarantee</span>
-        <span class="zvhc-bullet">•</span>
-        <span>🔒 256-Bit SSL Encrypted Checkout</span>
-      </div>
+      {% if product.id == 15461545935033 %}
+        <div>&copy; {{ 'now' | date: '%Y' }} Zavelyn Hair Care. All rights reserved.</div>
+        <div class="zvhc-footer-trust-tags">
+          <span>🌿 100% Clean Botanical Formulas</span>
+          <span class="zvhc-bullet">•</span>
+          <span>🛡️ 90-Day Satisfaction Guarantee</span>
+          <span class="zvhc-bullet">•</span>
+          <span>🔒 256-Bit SSL Encrypted Checkout</span>
+        </div>
+      {% else %}
+        <div>&copy; {{ 'now' | date: '%Y' }} Zavelyn. All rights reserved.</div>
+        <div class="zvhc-footer-trust-tags">
+          <span>🚚 Free US Shipping $69+</span>
+          <span class="zvhc-bullet">•</span>
+          <span>🛡️ 90-Day Satisfaction Guarantee</span>
+          <span class="zvhc-bullet">•</span>
+          <span>🔒 256-Bit SSL Encrypted Checkout</span>
+        </div>
+      {% endif %}
     </div>
   </div>
 </footer>
@@ -104,18 +149,18 @@
 .zvhc-footer-brand-desc {
   font-size: 0.88rem;
   line-height: 1.6;
-  color: rgba(255, 255, 255, 0.7);
+  color: rgba(255, 255, 255, 0.78) !important;
   margin: 0 0 16px;
   max-width: 340px;
 }
 
 .zvhc-footer-contact-info {
   font-size: 0.85rem;
-  color: rgba(255, 255, 255, 0.65);
+  color: rgba(255, 255, 255, 0.78);
 }
 
 .zvhc-footer-mail-link {
-  color: var(--zvhc-t01-accent-rose, #B0476E);
+  color: #FFFFFF !important;
   text-decoration: none;
   font-weight: 600;
   transition: color 0.2s;
