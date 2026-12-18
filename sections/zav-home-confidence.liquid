@@ -10,15 +10,13 @@
     <!-- Payment Banner Card -->
     <div class="zav-pay-card">
       <div class="zav-pay-title">✦ Pay with Ease — 100% Encrypted Checkout</div>
-      <div class="zav-pay-badges">
-        <span class="zav-pay-pill">VISA</span>
-        <span class="zav-pay-pill">Mastercard</span>
-        <span class="zav-pay-pill">AMEX</span>
-        <span class="zav-pay-pill">DISCOVER</span>
-        <span class="zav-pay-pill">PayPal</span>
-        <span class="zav-pay-pill">Apple Pay</span>
-        <span class="zav-pay-pill">Google Pay</span>
-        <span class="zav-pay-pill">Shop Pay</span>
+      <div class="zav-pay-badges" aria-label="Accepted Payment Methods">
+        {%- assign pay_types = 'visa,master,american_express,discover,paypal,apple_pay,google_pay,shopify_pay' | split: ',' -%}
+        {%- for type in pay_types -%}
+          <span class="zav-pay-icon-wrap">
+            {{ type | payment_type_svg_tag: class: 'zav-pay-svg' }}
+          </span>
+        {%- endfor -%}
       </div>
     </div>
 
@@ -81,17 +79,25 @@
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 8px;
+      align-items: center;
+      gap: 10px;
     }
-    .zav-pay-pill {
-      background: #F9FAFB;
-      border: 1px solid #E5E7EB;
-      color: #111827;
-      font-size: 0.78rem;
-      font-weight: 800;
-      padding: 6px 14px;
-      border-radius: 8px;
-      letter-spacing: 0.02em;
+    .zav-pay-icon-wrap {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 6px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+      transition: transform 0.15s ease;
+    }
+    .zav-pay-icon-wrap:hover {
+      transform: translateY(-2px);
+    }
+    .zav-pay-svg {
+      height: 32px;
+      width: auto;
+      display: block;
     }
     .zav-conf-grid {
       display: grid;
