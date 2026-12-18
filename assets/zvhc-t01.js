@@ -402,7 +402,7 @@
         if (isSubscription) {
           ctaSub.textContent = 'BILLED & DELIVERED MONTHLY · CANCEL OR PAUSE ANYTIME';
         } else {
-          ctaSub.textContent = window.ZVHC_GUARANTEE_LABEL || (isBotanaRoots ? '60-DAY EDGE RECOVERY PROMISE' : '30-DAY SATISFACTION GUARANTEE');
+          ctaSub.textContent = window.ZVHC_GUARANTEE_LABEL || (isBotanaRoots ? '60-DAY EDGE RECOVERY PROMISE' : '90-DAY SATISFACTION GUARANTEE');
         }
       }
     } else {

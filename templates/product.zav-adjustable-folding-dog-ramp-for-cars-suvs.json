@@ -11,7 +11,7 @@
         "subtitle": "Worried about your dog jumping from your car? The Zavelyn Dog Ramp protects their precious joints AND saves your back. ❤️ This lightweight, foldable ramp has a non-slip surface for safety and confidence..",
         "benefit_1": "Engineered for real-world auto + pet jobs — saves time and avoids costly service calls",
         "benefit_2": "Heavy-duty, quality-inspected construction designed for long-term durability and fast everyday setup",
-        "benefit_3": "Dispatched fast from US fulfillment hubs with Free Standard US Shipping on orders $69+ & 30-Day Guarantee",
+        "benefit_3": "Dispatched fast from US fulfillment hubs with Free Standard US Shipping on orders $69+ & 90-Day Guarantee",
         "container_unit": "Unit",
         "enable_subscription_tabs": false,
         "tier1_title": "1 Unit (Standard Pack)",
@@ -35,15 +35,15 @@
         "show_haircare_trust_row": false,
         "trust_1": "HEAVY-DUTY QUALITY",
         "trust_2": "TRACKED US DELIVERY",
-        "trust_3": "30-DAY GUARANTEE",
-        "guarantee_heading": "30-DAY SATISFACTION GUARANTEE",
-        "guarantee_text": "Try the Zavelyn Adjustable Folding Dog Ramp for Cars & SUVs risk-free for 30 days. If it does not perform as expected, email support@tryzavelyn.com with your order number for a hassle-free refund.",
+        "trust_3": "90-DAY GUARANTEE",
+        "guarantee_heading": "90-DAY SATISFACTION GUARANTEE",
+        "guarantee_text": "Try the Zavelyn Adjustable Folding Dog Ramp for Cars & SUVs risk-free for 90 days. If it does not perform as expected, email support@tryzavelyn.com with your order number for a hassle-free refund.",
         "acc_1_title": "How to Use & Quick Setup",
         "how_to_text": "Unbox your Zavelyn Adjustable Folding Dog Ramp for Cars & SUVs, inspect all included accessories, and follow the quick-start guide included in the package. Designed for fast, intuitive operation right out of the box.",
         "safety_text": "Use strictly as intended. Store in a dry, cool place away from children when not in use. Inspect before each operation.",
         "acc_2_title": "Specifications & What’s Included",
         "inci_text": "Package Includes: Zavelyn Adjustable Folding Dog Ramp for Cars & SUVs + standard factory accessories & user manual. Quality-inspected prior to US dispatch. Category: Auto + Pet.",
-        "acc_3_title": "30-Day Satisfaction Guarantee & Easy Returns",
+        "acc_3_title": "90-Day Satisfaction Guarantee & Easy Returns",
         "show_doctor_card": false,
         "countdown_enabled": false,
         "campaign_badge": "ZAVELYN DIRECT VALUE",
@@ -130,7 +130,7 @@
           "type": "row",
           "settings": {
             "label": "SUPPORT & GUARANTEE",
-            "brand_text": "30-Day Satisfaction Guarantee + US Tracked Delivery",
+            "brand_text": "90-Day Satisfaction Guarantee + US Tracked Delivery",
             "competitor_text": "No warranty or unresponsive overseas sellers"
           }
         }
@@ -279,8 +279,8 @@
         "faq_4": {
           "type": "faq",
           "settings": {
-            "question": "What is your 30-Day Satisfaction Guarantee?",
-            "answer": "We stand behind every Zavelyn product. If you are not satisfied within 30 days of receiving your order, email <strong>support@tryzavelyn.com</strong> with your order number and our team will take care of your return or refund."
+            "question": "What is your 90-Day Satisfaction Guarantee?",
+            "answer": "We stand behind every Zavelyn product. If you are not satisfied within 90 days of receiving your order, email <strong>support@tryzavelyn.com</strong> with your order number and our team will take care of your return or refund."
           }
         }
       },
@@ -293,7 +293,7 @@
       "settings": {
         "eyebrow": "FREQUENTLY ASKED QUESTIONS",
         "title": "Everything You Need To Know",
-        "subtitle": "Clear answers on setup, multi-pack savings, Free US Shipping over $69, and our 30-Day Guarantee.",
+        "subtitle": "Clear answers on setup, multi-pack savings, Free US Shipping over $69, and our 90-Day Guarantee.",
         "show_insight_card": false
       }
     },
@@ -328,8 +328,8 @@
           "type": "feature",
           "settings": {
             "icon": "💰",
-            "title": "30-Day Guarantee",
-            "desc": "Risk-free 30-day return policy for complete peace of mind."
+            "title": "90-Day Guarantee",
+            "desc": "Risk-free 90-day return policy for complete peace of mind."
           }
         }
       },
