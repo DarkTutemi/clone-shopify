@@ -82,37 +82,30 @@
         {% endif %}
       {% endfor %}
 
-      {% if cart_has_balm %}
-        {% assign drawer_upsell_vid = 68580229415097 %}
-        {% assign drawer_upsell_title = 'Root-Lift Styling Powder (10g)' %}
-        {% assign drawer_upsell_sub = 'Instant root volume & oil absorption · $19.99' %}
-        {% assign drawer_upsell_price = '$19.99' %}
-      {% else %}
-        {% assign drawer_upsell_vid = 68580229677241 %}
-        {% assign drawer_upsell_title = 'Raw Batana Scalp & Cuticle Balm (20g)' %}
-        {% assign drawer_upsell_sub = 'Pocket-sized unrefined butter for dry edges · $19.99' %}
-        {% assign drawer_upsell_price = '$19.99' %}
-      {% endif %}
-
-      <div class="zvhc-drawer-upsell">
-        <div style="font-size: 0.76rem; font-weight: 700; color: var(--zvhc-copper, #935B47); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 6px;">
-          RECOMMENDED COMPLEMENT
-        </div>
-        <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px;">
-          <div>
-            <div style="font-weight: 700; font-size: 0.88rem; color: var(--zvhc-espresso, #2B1B24);">{{ drawer_upsell_title }}</div>
-            <div style="font-size: 0.78rem; color: var(--zvhc-muted, #705B64);">{{ drawer_upsell_sub }}</div>
+      {%- assign drawer_upsell_prod = section.settings.upsell_product -%}
+      {%- if drawer_upsell_prod != blank -%}
+        {%- assign drawer_upsell_vid = drawer_upsell_prod.selected_or_first_available_variant.id -%}
+        {%- assign drawer_upsell_price = drawer_upsell_prod.selected_or_first_available_variant.price | money -%}
+        <div class="zvhc-drawer-upsell">
+          <div style="font-size: 0.76rem; font-weight: 700; color: var(--zvhc-copper, #935B47); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 6px;">
+            RECOMMENDED COMPLEMENT
           </div>
-          <button type="button" class="zvhc-upsell-add-btn" onclick="zvhcAddUpsell({{ drawer_upsell_vid }})">
-            + Add {{ drawer_upsell_price }}
-          </button>
+          <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px;">
+            <div>
+              <div style="font-weight: 700; font-size: 0.88rem; color: var(--zvhc-espresso, #2B1B24);">{{ drawer_upsell_prod.title }}</div>
+              <div style="font-size: 0.78rem; color: var(--zvhc-muted, #705B64);">{{ drawer_upsell_price }}</div>
+            </div>
+            <button type="button" class="zvhc-upsell-add-btn" onclick="zvhcAddUpsell({{ drawer_upsell_vid }})">
+              + Add {{ drawer_upsell_price }}
+            </button>
+          </div>
         </div>
-      </div>
+      {%- endif -%}
 
     {% else %}
       <div class="zvhc-cart-empty">
         <p>Your hair care ritual bag is empty.</p>
-        <a href="/products/zvhc-batana-hair-growth-oil" class="zvhc-btn zvhc-btn-primary" style="margin-top: 16px;">
+        <a href="/products/zavelyn-botanaroots-organic-batana-hair-growth-oil" class="zvhc-btn zvhc-btn-primary" style="margin-top: 16px;">
           DISCOVER BATANA ROUTINE
         </a>
       </div>
