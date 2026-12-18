@@ -69,11 +69,11 @@
             "custom_title": "Pets & Travel"
           }
         },
-        "cat_hair": {
+        "cat_new": {
           "type": "category",
           "settings": {
-            "collection": "zvhc-all",
-            "custom_title": "Hair Care"
+            "collection": "new-arrivals",
+            "custom_title": "New Arrivals"
           }
         }
       },
@@ -85,7 +85,7 @@
         "cat_garden",
         "cat_outdoor",
         "cat_pets",
-        "cat_hair"
+        "cat_new"
       ],
       "settings": {
         "heading": "Shop by Category",
