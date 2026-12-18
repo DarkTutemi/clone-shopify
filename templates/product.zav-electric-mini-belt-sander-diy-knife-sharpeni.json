@@ -1,0 +1,360 @@
+{
+  "sections": {
+    "main": {
+      "type": "zvhc-pdp-main",
+      "settings": {
+        "tp_rating": "4.8",
+        "tp_reviews": "1,240",
+        "eyebrow": "✦ ZAVELYN TOOLS / DIY ESSENTIALS • BUILT FOR US HOMES & GARAGES",
+        "short_title": "Zavelyn Electric Mini Belt Sander (DIY & Knife Sharpening)",
+        "spec_label": "Tools / DIY · Heavy-Duty Edition",
+        "subtitle": "FEATURES Versatile Multi-Tool : With both a grinding wheel and a cloth buffing wheel, this mini belt sander transforms into a compact bench grinder, making it perfect for small-scale projects and craft.",
+        "benefit_1": "Engineered for real-world tools / diy jobs — saves time and avoids costly service calls",
+        "benefit_2": "Heavy-duty, quality-inspected construction designed for long-term durability and fast everyday setup",
+        "benefit_3": "Dispatched fast from US fulfillment hubs with Free Standard US Shipping on orders $69+ & 30-Day Guarantee",
+        "container_unit": "Unit",
+        "enable_subscription_tabs": false,
+        "tier1_title": "1 Unit (Standard Pack)",
+        "tier1_title_mobile": "1 Unit",
+        "tier1_badge": "Standard",
+        "tier1_sub": "1× Electric Mini Belt Sander (DIY & Knife Sharpening) · Complete Ready-to-Use Pack",
+        "tier2_top_badge": "MOST POPULAR",
+        "tier2_title": "2 Units (Save 15%)",
+        "tier2_title_mobile": "2 Units · Save 15%",
+        "tier2_badge": "Save 15%",
+        "tier2_sub": "2× Electric Mini Belt Sander (DIY & Knife Sharpening) · Keep one at home & one in your vehicle or gift a second",
+        "tier3_top_badge": "BEST VALUE",
+        "tier3_title": "3 Units (Save 25%)",
+        "tier3_title_mobile": "3 Units · Save 25%",
+        "tier3_badge": "Save 25%",
+        "tier3_extra_pill": "SAVE 25%",
+        "tier3_mobile_badge": "3 Units",
+        "tier3_sub": "3× Electric Mini Belt Sander (DIY & Knife Sharpening) · Maximum Family & Workshop Value Bundle",
+        "cta_text": "ADD TO CART",
+        "enable_upsell": false,
+        "show_haircare_trust_row": false,
+        "trust_1": "HEAVY-DUTY QUALITY",
+        "trust_2": "TRACKED US DELIVERY",
+        "trust_3": "30-DAY GUARANTEE",
+        "guarantee_heading": "30-DAY SATISFACTION GUARANTEE",
+        "guarantee_text": "Try the Zavelyn Electric Mini Belt Sander (DIY & Knife Sharpening) risk-free for 30 days. If it does not perform as expected, email support@tryzavelyn.com with your order number for a hassle-free refund.",
+        "acc_1_title": "How to Use & Quick Setup",
+        "how_to_text": "Unbox your Zavelyn Electric Mini Belt Sander (DIY & Knife Sharpening), inspect all included accessories, and follow the quick-start guide included in the package. Designed for fast, intuitive operation right out of the box.",
+        "safety_text": "Use strictly as intended. Store in a dry, cool place away from children when not in use. Inspect before each operation.",
+        "acc_2_title": "Specifications & What’s Included",
+        "inci_text": "Package Includes: Zavelyn Electric Mini Belt Sander (DIY & Knife Sharpening) + standard factory accessories & user manual. Quality-inspected prior to US dispatch. Category: Tools / DIY.",
+        "acc_3_title": "30-Day Satisfaction Guarantee & Easy Returns",
+        "show_doctor_card": false,
+        "countdown_enabled": false,
+        "campaign_badge": "ZAVELYN DIRECT VALUE",
+        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69"
+      }
+    },
+    "before_after": {
+      "type": "zvhc-pdp-before-after",
+      "blocks": {
+        "phase_1": {
+          "type": "phase",
+          "settings": {
+            "badge": "STEP 01",
+            "time": "OUT OF THE BOX",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/10012.webp?v=1797616567",
+            "title": "Zero-Hassle Setup",
+            "desc": "Open the box and get ready in under a minute. The Electric Mini Belt Sander (DIY & Knife Sharpening) is engineered so you can start working immediately without complicated assembly or specialty tools.",
+            "milestone": "Ready to use in seconds"
+          }
+        },
+        "phase_2": {
+          "type": "phase",
+          "settings": {
+            "badge": "STEP 02",
+            "time": "IN ACTION",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/10010.webp?v=1797616567",
+            "title": "Fast, Reliable Performance",
+            "desc": "Built to handle tough tools / diy tasks smoothly and safely — saving you hours of manual effort and avoiding expensive technician or shop bills.",
+            "milestone": "Pro-grade results at home"
+          }
+        },
+        "phase_3": {
+          "type": "phase",
+          "settings": {
+            "badge": "STEP 03",
+            "time": "LONG-TERM VALUE",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/10003_676a8a36-c19b-46d2-b744-66a5174cda8e.webp?v=1797616567",
+            "title": "Compact Storage & Repeat Durability",
+            "desc": "When the job is done, pack it away neatly in your trunk, garage, or utility closet. Rugged materials keep it ready for the next season or emergency.",
+            "milestone": "Built for years of use"
+          }
+        }
+      },
+      "block_order": [
+        "phase_1",
+        "phase_2",
+        "phase_3"
+      ],
+      "settings": {
+        "eyebrow": "✦ DESIGNED FOR REAL TOOLS / DIY JOBS",
+        "title": "Why Homeowners & Drivers Upgrade To Zavelyn Electric Mini Belt Sander (DIY & Knife Sharpening)",
+        "subtitle": "Engineered for practical speed, durability, and zero-guesswork reliability.",
+        "cta_label": "SELECT MY PACK →"
+      }
+    },
+    "vs_drugstore": {
+      "type": "zvhc-pdp-vs-drugstore",
+      "blocks": {
+        "row_1": {
+          "type": "row",
+          "settings": {
+            "label": "BUILD QUALITY",
+            "brand_text": "Heavy-duty, quality-inspected Zavelyn hardware",
+            "competitor_text": "Thin generic plastics that crack under load"
+          }
+        },
+        "row_2": {
+          "type": "row",
+          "settings": {
+            "label": "SETUP & EASE OF USE",
+            "brand_text": "Intuitive out-of-the-box design for solo use",
+            "competitor_text": "Bulky, awkward setup requiring extra tools"
+          }
+        },
+        "row_3": {
+          "type": "row",
+          "settings": {
+            "label": "COST SAVINGS",
+            "brand_text": "Pays for itself on the very first DIY job",
+            "competitor_text": "Repeated $100+ shop or service fees"
+          }
+        },
+        "row_4": {
+          "type": "row",
+          "settings": {
+            "label": "SUPPORT & GUARANTEE",
+            "brand_text": "30-Day Satisfaction Guarantee + US Tracked Delivery",
+            "competitor_text": "No warranty or unresponsive overseas sellers"
+          }
+        }
+      },
+      "block_order": [
+        "row_1",
+        "row_2",
+        "row_3",
+        "row_4"
+      ],
+      "settings": {
+        "eyebrow": "✦ THE ZAVELYN DIFFERENCE",
+        "title": "Zavelyn Electric Mini Belt Sander (DIY & Knife Sharpening) vs. Generic Alternatives",
+        "subtitle": "Stop wasting money on flimsy gadgets that fail the moment you actually need them.",
+        "col1_label": "KEY FACTOR",
+        "brand_title": "ZAVELYN OFFICIAL",
+        "brand_sub": "Quality-inspected & guaranteed",
+        "competitor_title": "GENERIC ALTERNATIVES",
+        "competitor_sub": "Unverified cheap knockoffs",
+        "cta_label": "UPGRADE TO ZAVELYN →"
+      }
+    },
+    "how_it_works": {
+      "type": "zvhc-pdp-how-it-works",
+      "blocks": {
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "step_num": "01",
+            "phase_badge": "UNBOX & PREP",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/10001_2c564e6d-0795-49b0-abab-918de9196e58.webp?v=1797616567",
+            "title": "Inspect & Position",
+            "desc": "Remove the Electric Mini Belt Sander (DIY & Knife Sharpening) from its protective packaging and confirm all parts are seated securely before starting.",
+            "pro_tip": "Keep the compact kit in your garage, trunk, or utility bag so it is always within reach."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "step_num": "02",
+            "phase_badge": "CONNECT / SET",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/10012.webp?v=1797616567",
+            "title": "Lock Into Place",
+            "desc": "Attach or position the unit cleanly onto your target surface or workspace following the included guide.",
+            "pro_tip": "Takes less than 60 seconds with zero complicated tools required."
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "step_num": "03",
+            "phase_badge": "OPERATE",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/10010.webp?v=1797616567",
+            "title": "Get The Job Done Fast",
+            "desc": "Activate or apply steady, controlled motion — letting the Electric Mini Belt Sander (DIY & Knife Sharpening) handle the heavy lifting cleanly and efficiently.",
+            "pro_tip": "Engineered for comfortable single-person operation."
+          }
+        },
+        "step_4": {
+          "type": "step",
+          "settings": {
+            "step_num": "04",
+            "phase_badge": "STORE CLEAN",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/10003_676a8a36-c19b-46d2-b744-66a5174cda8e.webp?v=1797616567",
+            "title": "Wipe Down & Store",
+            "desc": "After finishing, wipe off any dust or debris and store neatly in its compact footprint until next time.",
+            "pro_tip": "Order the 2-Pack or 3-Pack to keep one in each vehicle or gift to family."
+          }
+        }
+      },
+      "block_order": [
+        "step_1",
+        "step_2",
+        "step_3",
+        "step_4"
+      ],
+      "settings": {
+        "eyebrow": "✦ SIMPLE 4-STEP OPERATION",
+        "title": "How To Use The Zavelyn Electric Mini Belt Sander (DIY & Knife Sharpening)",
+        "subtitle": "Built so anyone can achieve clean, reliable results on the very first try."
+      }
+    },
+    "harvest_origin": {
+      "type": "zvhc-pdp-harvest-origin",
+      "blocks": {
+        "pillar_1": {
+          "type": "pillar",
+          "settings": {
+            "icon": "🛡️",
+            "title": "Quality-Inspected Materials",
+            "desc": "Every unit is inspected for structural durability, clean finish, and reliable function before leaving our fulfillment center."
+          }
+        },
+        "pillar_2": {
+          "type": "pillar",
+          "settings": {
+            "icon": "⚡",
+            "title": "Practical Everyday Engineering",
+            "desc": "Designed around real US homeowner, garage, and road-trip needs — no gimmicks, just dependable utility."
+          }
+        },
+        "pillar_3": {
+          "type": "pillar",
+          "settings": {
+            "icon": "📦",
+            "title": "Protected Packaging & Fast US Delivery",
+            "desc": "Packed in protective transit cartons with full carrier tracking and Free Standard US Shipping on eligible orders $69+."
+          }
+        }
+      },
+      "block_order": [
+        "pillar_1",
+        "pillar_2",
+        "pillar_3"
+      ],
+      "settings": {
+        "eyebrow": "ZAVELYN QUALITY STANDARD",
+        "title": "Built To Last. Backed By Real Support.",
+        "subtitle": "Every Zavelyn product is selected for practical performance and backed by our responsive US customer care team."
+      }
+    },
+    "faq": {
+      "type": "zvhc-pdp-faq",
+      "blocks": {
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "What comes included with the Zavelyn Electric Mini Belt Sander (DIY & Knife Sharpening)?",
+            "answer": "Each 1-Unit order includes the complete <strong>Zavelyn Electric Mini Belt Sander (DIY & Knife Sharpening)</strong> along with its standard factory accessories and quick-start user instructions. Multi-pack orders (2-Unit and 3-Unit) include full sets for every unit ordered."
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "Is this easy to set up and use by myself?",
+            "answer": "Yes. It is specifically designed for straightforward, single-person operation out of the box without needing professional installation or extra specialty tools."
+          }
+        },
+        "faq_3": {
+          "type": "faq",
+          "settings": {
+            "question": "How does shipping work, and how do I qualify for Free US Shipping?",
+            "answer": "<strong>Free Standard US Shipping</strong> is automatically applied at checkout for all eligible US orders with a subtotal of <strong>$69 USD and above</strong>. Orders are processed and dispatched within 24–48 business hours with full tracking emailed upon shipment."
+          }
+        },
+        "faq_4": {
+          "type": "faq",
+          "settings": {
+            "question": "What is your 30-Day Satisfaction Guarantee?",
+            "answer": "We stand behind every Zavelyn product. If you are not satisfied within 30 days of receiving your order, email <strong>support@tryzavelyn.com</strong> with your order number and our team will take care of your return or refund."
+          }
+        }
+      },
+      "block_order": [
+        "faq_1",
+        "faq_2",
+        "faq_3",
+        "faq_4"
+      ],
+      "settings": {
+        "eyebrow": "FREQUENTLY ASKED QUESTIONS",
+        "title": "Everything You Need To Know",
+        "subtitle": "Clear answers on setup, multi-pack savings, Free US Shipping over $69, and our 30-Day Guarantee.",
+        "show_insight_card": false
+      }
+    },
+    "delivery_guarantee": {
+      "type": "zvhc-pdp-delivery-guarantee",
+      "blocks": {
+        "feat_1": {
+          "type": "feature",
+          "settings": {
+            "icon": "⏱",
+            "title": "24–48h Dispatch",
+            "desc": "Rapid order processing from regional US fulfillment hubs."
+          }
+        },
+        "feat_2": {
+          "type": "feature",
+          "settings": {
+            "icon": "📦",
+            "title": "Insured Transit",
+            "desc": "Full protection against lost, stolen, or damaged parcels."
+          }
+        },
+        "feat_3": {
+          "type": "feature",
+          "settings": {
+            "icon": "🔍",
+            "title": "Tracking Updates",
+            "desc": "Instant carrier tracking notifications via SMS and email."
+          }
+        },
+        "feat_4": {
+          "type": "feature",
+          "settings": {
+            "icon": "💰",
+            "title": "30-Day Guarantee",
+            "desc": "Risk-free 30-day return policy for complete peace of mind."
+          }
+        }
+      },
+      "block_order": [
+        "feat_1",
+        "feat_2",
+        "feat_3",
+        "feat_4"
+      ],
+      "settings": {
+        "image_1_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/5555.webp?v=1792856415",
+        "image_2_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/44444.webp?v=1792856415",
+        "eyebrow": "🚚 FAST & INSURED TRACKED US DELIVERY",
+        "title": "Doorstep Delivery Guarantee<br>&amp; Real-Time Tracking",
+        "description": "Every Zavelyn order is packed in protective shipping cartons, inspected for quality, and dispatched within 24–48 business hours with full USPS, FedEx, or UPS tracking."
+      }
+    }
+  },
+  "order": [
+    "main",
+    "before_after",
+    "vs_drugstore",
+    "how_it_works",
+    "harvest_origin",
+    "faq",
+    "delivery_guarantee"
+  ]
+}

@@ -234,7 +234,7 @@
       var tierMatches = false;
       if (lowerTierVal.startsWith('buy ' + tier + ' ') || lowerTierVal.startsWith('buy ' + tier + '(') || lowerTierVal === ('buy ' + tier)) {
         tierMatches = true;
-      } else if (lowerTierVal.startsWith(tier + 'x ') || lowerTierVal.startsWith(tier + 'x(') || lowerTierVal.startsWith(tier + ' jar') || lowerTierVal.startsWith(tier + ' bottle') || lowerTierVal.startsWith(tier + ' pouch') || lowerTierVal.startsWith(tier + ' compact') || lowerTierVal.startsWith(tier + ' tin') || lowerTierVal.startsWith(tier + ' unit')) {
+      } else if (lowerTierVal.startsWith(tier + 'x ') || lowerTierVal.startsWith(tier + 'x(') || lowerTierVal.startsWith(tier + ' jar') || lowerTierVal.startsWith(tier + ' bottle') || lowerTierVal.startsWith(tier + ' pouch') || lowerTierVal.startsWith(tier + ' compact') || lowerTierVal.startsWith(tier + ' tin') || lowerTierVal.startsWith(tier + ' unit') || lowerTierVal.startsWith(tier + ' kit') || lowerTierVal.startsWith(tier + ' pair')) {
         tierMatches = true;
       } else if (lowerTierVal.indexOf('(' + tier + 'x') !== -1 && !lowerTierVal.startsWith('buy 3') && !lowerTierVal.startsWith('buy 2')) {
         tierMatches = true;

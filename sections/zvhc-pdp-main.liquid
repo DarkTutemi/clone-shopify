@@ -169,8 +169,8 @@
           <span class="zvhc-tp-count"><strong>{{ tp_reviews }}</strong> reviews</span>
         </a>
 
-        <!-- Authentic Trust Badges Row (Black Haircare Standard) -->
-        {% unless product.handle == 'zavelyn-botanaroots-organic-batana-hair-growth-oil' %}
+        <!-- Authentic Trust Badges Row (Optional 2.0 Toggle) -->
+        {% if section.settings.show_haircare_trust_row %}
         <div class="zvhc-authentic-trust-row" role="region" aria-label="Customer Trust & Formulation Guarantee">
           <div class="zvhc-trust-badge-pill">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
@@ -187,7 +187,7 @@
             <span>TRACKED US DELIVERY</span>
           </div>
         </div>
-        {% endunless %}
+        {% endif %}
 
         <!-- Cultural Eyebrow Pill -->
         <div class="zvhc-cultural-eyebrow" style="display: inline-flex; align-items: center; gap: 6px; font-size: 0.74rem; font-weight: 800; color: var(--zvhc-t01-accent-rose, #B0476E); letter-spacing: 0.08em; text-transform: uppercase; margin-top: 8px; margin-bottom: 4px;">
@@ -752,15 +752,15 @@
         <div class="zvhc-trust-strip">
           <div class="zvhc-trust-item">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
-            <span>100% CLEAN BOTANICAL</span>
+            <span>{{ section.settings.trust_1 | default: '100% CLEAN BOTANICAL' }}</span>
           </div>
           <div class="zvhc-trust-item">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
-            <span>TRACKED US DELIVERY</span>
+            <span>{{ section.settings.trust_2 | default: 'TRACKED US DELIVERY' }}</span>
           </div>
           <div class="zvhc-trust-item">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-            <span>30-DAY GUARANTEE</span>
+            <span>{{ section.settings.trust_3 | default: '30-DAY GUARANTEE' }}</span>
           </div>
         </div>
 
@@ -793,34 +793,35 @@
         <div class="zvhc-accordion-group">
           <details class="zvhc-accordion-item">
             <summary>
-              <span>{% if product.handle contains 'batana' and product.handle contains 'oil' %}The 60-Second Edge Ritual &amp; Application{% else %}How to Use &amp; Application{% endif %}</span>
+              <span>{{ section.settings.acc_1_title | default: 'The 60-Second Edge Ritual & Application' }}</span>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
             </summary>
             <div class="zvhc-accordion-content">
               {{ p_how_to }}
-              <br><br>
-              <strong>Safety &amp; Application Note:</strong> {{ p_safety }}
+              {% if p_safety != blank %}
+                <br><br>
+                <strong>Safety &amp; Usage Note:</strong> {{ p_safety }}
+              {% endif %}
             </div>
           </details>
 
           <details class="zvhc-accordion-item">
             <summary>
-              <span>{% if product.handle == 'zavelyn-botanaroots-organic-batana-hair-growth-oil' %}100% Raw Honduran Botanical Profile (INCI){% elsif product.handle contains 'batana' %}Botanical Formulation &amp; Full Ingredients (INCI){% else %}Full Ingredients &amp; Formulation Profile (INCI){% endif %}</span>
+              <span>{{ section.settings.acc_2_title | default: '100% Raw Honduran Botanical Profile (INCI)' }}</span>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
             </summary>
             <div class="zvhc-accordion-content">
-              <strong>Verified Formula:</strong><br>
               {{ p_inci }}
             </div>
           </details>
 
           <details class="zvhc-accordion-item">
             <summary>
-              <span>{% if product.handle == 'zavelyn-botanaroots-organic-batana-hair-growth-oil' %}The 60-Day Edge Recovery Guarantee &amp; Easy Returns{% else %}Satisfaction Guarantee &amp; 30-Day Easy Returns{% endif %}</span>
+              <span>{{ section.settings.acc_3_title | default: 'The 60-Day Edge Recovery Guarantee & Easy Returns' }}</span>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
             </summary>
             <div class="zvhc-accordion-content">
-              {{ p_guarantee | default: 'We stand firmly behind the cosmetic quality of our botanical formulations. If you are not completely satisfied with your hair care experience within 30 days of delivery, simply contact our customer care team at support@tryzavelyn.com with your order number for a full refund.' }}
+              {{ p_guarantee | default: 'We stand firmly behind the quality of every Zavelyn product. If you are not completely satisfied within 30 days of delivery, simply contact our support team at support@tryzavelyn.com with your order number for a full refund.' }}
             </div>
           </details>
         </div>
@@ -931,6 +932,13 @@
     { "type": "text", "id": "upsell_variant_id", "label": "Fallback Upsell Variant ID" },
 
     { "type": "header", "content": "Guarantee, Accordions & Specialist Card" },
+    { "type": "checkbox", "id": "show_haircare_trust_row", "label": "Show Haircare Trust Row", "default": false },
+    { "type": "text", "id": "trust_1", "label": "Trust Strip Item 1", "default": "100% CLEAN BOTANICAL" },
+    { "type": "text", "id": "trust_2", "label": "Trust Strip Item 2", "default": "TRACKED US DELIVERY" },
+    { "type": "text", "id": "trust_3", "label": "Trust Strip Item 3", "default": "30-DAY GUARANTEE" },
+    { "type": "text", "id": "acc_1_title", "label": "Accordion 1 Title", "default": "The 60-Second Edge Ritual & Application" },
+    { "type": "text", "id": "acc_2_title", "label": "Accordion 2 Title", "default": "100% Raw Honduran Botanical Profile (INCI)" },
+    { "type": "text", "id": "acc_3_title", "label": "Accordion 3 Title", "default": "The 60-Day Edge Recovery Guarantee & Easy Returns" },
     { "type": "text", "id": "guarantee_heading", "label": "Guarantee Heading", "default": "THE 60-DAY EDGE RECOVERY PROMISE" },
     { "type": "textarea", "id": "guarantee_text", "label": "Guarantee Text", "default": "Give your hairline 60 days. Take a photo on Day 1 and Day 60. If you don’t see fuller, healthier edges and visible new baby hairs, simply email us at support@tryzavelyn.com with your photos for an immediate 100% refund — no questions asked. You risk nothing; your edges gain everything." },
     { "type": "textarea", "id": "how_to_text", "label": "How to Use Text", "default": "THE 90-SECOND EDGE RITUAL: 1) Section dry or damp hair into 4 quadrants exposing edges or crown. 2) Scoop a pea-sized amount directly from the 120ml jar with clean fingertips and warm between palms for 3 seconds until melted into a golden lipid oil. 3) Gently massage melted oil into edges, temples, and scalp with circular motions for 60 seconds. 4) Smooth excess down ends and wrap under a satin bonnet overnight. Use 3–4x weekly." },
