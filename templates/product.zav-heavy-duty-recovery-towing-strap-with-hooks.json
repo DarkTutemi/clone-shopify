@@ -47,7 +47,13 @@
         "show_doctor_card": false,
         "countdown_enabled": false,
         "campaign_badge": "ZAVELYN DIRECT VALUE",
-        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69"
+        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69",
+        "show_featured_review": true,
+        "featured_review_quote": "Pulled my neighbor’s Jeep out of a snowy ditch two days after this arrived. Zero fraying, hooks latched clean to the tow points, and the stitching feels legitimately heavy-duty. Stays under my back seat year-round now.",
+        "featured_review_author": "Cody B.",
+        "featured_review_initials": "CB",
+        "featured_review_location": "Denver, CO",
+        "featured_review_badge": "Verified Buyer · 4x4 Recovery"
       }
     },
     "before_after": {

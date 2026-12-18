@@ -47,7 +47,13 @@
         "show_doctor_card": false,
         "countdown_enabled": false,
         "campaign_badge": "ZAVELYN DIRECT VALUE",
-        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69"
+        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69",
+        "show_featured_review": true,
+        "featured_review_quote": "Popped 60 aluminum rivets fixing my aluminum boat bench and gutter downspouts without cramping my forearm once. Hooks right onto my 20V drill and pulls mandrels clean every single squeeze.",
+        "featured_review_author": "Wayne D.",
+        "featured_review_initials": "WD",
+        "featured_review_location": "Jacksonville, FL",
+        "featured_review_badge": "Verified Buyer · Metal & Gutter DIY"
       }
     },
     "before_after": {

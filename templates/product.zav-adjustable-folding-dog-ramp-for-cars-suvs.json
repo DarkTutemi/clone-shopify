@@ -47,7 +47,13 @@
         "show_doctor_card": false,
         "countdown_enabled": false,
         "campaign_badge": "ZAVELYN DIRECT VALUE",
-        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69"
+        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69",
+        "show_featured_review": true,
+        "featured_review_quote": "Our 11-year-old Golden Retriever weighs 82 lbs and couldn’t jump into the back of my Tahoe anymore without yelping. Took two treats for him to trust the grip surface and now he walks right up with zero wobble. Folds flat behind the third row.",
+        "featured_review_author": "Karen T.",
+        "featured_review_initials": "KT",
+        "featured_review_location": "Charlotte, NC",
+        "featured_review_badge": "Verified Buyer · Senior Dog Owner"
       }
     },
     "before_after": {

@@ -47,7 +47,13 @@
         "show_doctor_card": false,
         "countdown_enabled": false,
         "campaign_badge": "ZAVELYN DIRECT VALUE",
-        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69"
+        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69",
+        "show_featured_review": true,
+        "featured_review_quote": "The tire shop wanted $75 just to reset my TPMS light after I swapped back to my summer wheels. Held this next to each valve stem in order and the horn chirped four times—dash light gone in less than a minute.",
+        "featured_review_author": "Brian S.",
+        "featured_review_initials": "BS",
+        "featured_review_location": "Minneapolis, MN",
+        "featured_review_badge": "Verified Buyer · Silverado Owner"
       }
     },
     "before_after": {

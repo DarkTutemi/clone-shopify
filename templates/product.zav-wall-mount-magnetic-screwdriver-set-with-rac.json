@@ -47,7 +47,13 @@
         "show_doctor_card": false,
         "countdown_enabled": false,
         "campaign_badge": "ZAVELYN DIRECT VALUE",
-        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69"
+        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69",
+        "show_featured_review": true,
+        "featured_review_quote": "Mounted the rack right above my bench and cleared an entire jammed junk drawer. The magnetized tips actually hold screws straight when reaching behind cabinet hinges, and every driver clicks right back into its slot.",
+        "featured_review_author": "Chris B.",
+        "featured_review_initials": "CB",
+        "featured_review_location": "St. Louis, MO",
+        "featured_review_badge": "Verified Buyer · Workshop Setup"
       }
     },
     "before_after": {

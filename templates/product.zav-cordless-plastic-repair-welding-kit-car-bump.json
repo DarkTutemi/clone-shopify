@@ -47,7 +47,13 @@
         "show_doctor_card": false,
         "countdown_enabled": false,
         "campaign_badge": "ZAVELYN DIRECT VALUE",
-        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69"
+        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69",
+        "show_featured_review": true,
+        "featured_review_quote": "Backed into a low concrete post and split my rear bumper cover six inches. Body shop quoted $680 for a replacement. Heated up five wave staples from the back side with this cordless welder and the crack is rock solid—paid for itself ten times over.",
+        "featured_review_author": "Trevor W.",
+        "featured_review_initials": "TW",
+        "featured_review_location": "Phoenix, AZ",
+        "featured_review_badge": "Verified Buyer · Bumper Repair"
       }
     },
     "before_after": {

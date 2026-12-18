@@ -47,7 +47,13 @@
         "show_doctor_card": false,
         "countdown_enabled": false,
         "campaign_badge": "ZAVELYN DIRECT VALUE",
-        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69"
+        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69",
+        "show_featured_review": true,
+        "featured_review_quote": "Sticks straight to the underside of my hood and lights up the entire engine bay without casting shadows. Dropped it twice onto concrete while doing brakes and it didn’t even flicker. Way brighter than my old shop trouble light.",
+        "featured_review_author": "Mike J.",
+        "featured_review_initials": "MJ",
+        "featured_review_location": "Indianapolis, IN",
+        "featured_review_badge": "Verified Buyer · Garage Work"
       }
     },
     "before_after": {

@@ -47,7 +47,13 @@
         "show_doctor_card": false,
         "countdown_enabled": false,
         "campaign_badge": "ZAVELYN DIRECT VALUE",
-        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69"
+        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69",
+        "show_featured_review": true,
+        "featured_review_quote": "No more dragging safety chains across the asphalt or hunting for where the 7-pin plug fell off the tongue. Bolted onto my boat trailer jack in two minutes and keeps both chains and the harness completely off the ground.",
+        "featured_review_author": "Scott N.",
+        "featured_review_initials": "SN",
+        "featured_review_location": "Tampa, FL",
+        "featured_review_badge": "Verified Buyer · Boat & Utility Trailer"
       }
     },
     "before_after": {

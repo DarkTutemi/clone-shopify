@@ -47,7 +47,13 @@
         "show_doctor_card": false,
         "countdown_enabled": false,
         "campaign_badge": "ZAVELYN DIRECT VALUE",
-        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69"
+        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69",
+        "show_featured_review": true,
+        "featured_review_quote": "Honestly thought our mattress was clean because we wash sheets every week, and then I saw the gray dust and pet dander sitting in the clear cup after one pass. My husband’s morning sneezing dropped noticeably by the third night.",
+        "featured_review_author": "Melissa P.",
+        "featured_review_initials": "MP",
+        "featured_review_location": "Atlanta, GA",
+        "featured_review_badge": "Verified Buyer · Allergy Relief"
       }
     },
     "before_after": {

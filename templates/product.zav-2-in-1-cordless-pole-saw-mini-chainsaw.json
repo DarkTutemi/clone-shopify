@@ -47,7 +47,13 @@
         "show_doctor_card": false,
         "countdown_enabled": false,
         "campaign_badge": "ZAVELYN DIRECT VALUE",
-        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69"
+        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69",
+        "show_featured_review": true,
+        "featured_review_quote": "Cleared four dead oak limbs hanging over my driveway without once pulling out an extension ladder. The pole locks solid at full reach and detaching the mini chainsaw to buck the branches on the ground took half an hour instead of a whole Saturday.",
+        "featured_review_author": "Greg H.",
+        "featured_review_initials": "GH",
+        "featured_review_location": "Raleigh, NC",
+        "featured_review_badge": "Verified Buyer · Yard Maintenance"
       }
     },
     "before_after": {

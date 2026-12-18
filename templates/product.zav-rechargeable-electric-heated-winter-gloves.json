@@ -47,7 +47,13 @@
         "show_doctor_card": false,
         "countdown_enabled": false,
         "campaign_badge": "ZAVELYN DIRECT VALUE",
-        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69"
+        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69",
+        "show_featured_review": true,
+        "featured_review_quote": "Shoveled a 6-inch snowstorm in 14-degree wind and my fingertips never went numb once on medium heat. Battery easily lasted two hours outside and I can still grip a shovel handle or steering wheel without feeling like I’m wearing oven mitts.",
+        "featured_review_author": "Eric V.",
+        "featured_review_initials": "EV",
+        "featured_review_location": "Buffalo, NY",
+        "featured_review_badge": "Verified Buyer · Winter Snow Care"
       }
     },
     "before_after": {

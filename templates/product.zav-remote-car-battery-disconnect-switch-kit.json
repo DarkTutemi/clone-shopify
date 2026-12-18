@@ -47,7 +47,13 @@
         "show_doctor_card": false,
         "countdown_enabled": false,
         "campaign_badge": "ZAVELYN DIRECT VALUE",
-        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69"
+        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69",
+        "show_featured_review": true,
+        "featured_review_quote": "Installed this on my weekend F-150 that used to drain the battery every time it sat for two weeks. Took 10 minutes on the negative terminal, the voltage readout is super crisp, and clicking the key fob gives me real peace of mind against theft too.",
+        "featured_review_author": "Carlos M.",
+        "featured_review_initials": "CM",
+        "featured_review_location": "Dallas, TX",
+        "featured_review_badge": "Verified Buyer · Truck & Classic Car"
       }
     },
     "before_after": {

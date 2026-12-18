@@ -47,7 +47,13 @@
         "show_doctor_card": false,
         "countdown_enabled": false,
         "campaign_badge": "ZAVELYN DIRECT VALUE",
-        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69"
+        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69",
+        "show_featured_review": true,
+        "featured_review_quote": "Bought a 2-pack for my 78-year-old mom’s tiled shower since we didn’t want to crack her tile drilling anchors. Locked both levers down on clean flat tile and it held my full 195 lb pull without budging a millimeter.",
+        "featured_review_author": "Lisa W.",
+        "featured_review_initials": "LW",
+        "featured_review_location": "Sarasota, FL",
+        "featured_review_badge": "Verified Buyer · Senior Bath Safety"
       }
     },
     "before_after": {

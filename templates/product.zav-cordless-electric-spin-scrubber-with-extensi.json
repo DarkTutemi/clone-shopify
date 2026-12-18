@@ -47,7 +47,13 @@
         "show_doctor_card": false,
         "countdown_enabled": false,
         "campaign_badge": "ZAVELYN DIRECT VALUE",
-        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69"
+        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69",
+        "show_featured_review": true,
+        "featured_review_quote": "My bad knees made scrubbing the master shower grout miserable. With the extension pole locked in I cleaned the whole tub, tile walls, and glass door standing straight up—cut a 45-minute chore down to 12 minutes.",
+        "featured_review_author": "Diane M.",
+        "featured_review_initials": "DM",
+        "featured_review_location": "Richmond, VA",
+        "featured_review_badge": "Verified Buyer · Bathroom Cleaning"
       }
     },
     "before_after": {

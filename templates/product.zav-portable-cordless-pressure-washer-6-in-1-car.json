@@ -47,7 +47,13 @@
         "show_doctor_card": false,
         "countdown_enabled": false,
         "campaign_badge": "ZAVELYN DIRECT VALUE",
-        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69"
+        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69",
+        "show_featured_review": true,
+        "featured_review_quote": "Dropped the intake hose into a 5-gallon bucket and washed both cars plus our patio chairs without dragging a heavy gas washer out of the shed. The 6-in-1 nozzle switches cleanly from foam rinse to a tight fan spray for wheel wells.",
+        "featured_review_author": "Kevin C.",
+        "featured_review_initials": "KC",
+        "featured_review_location": "Austin, TX",
+        "featured_review_badge": "Verified Buyer · Weekend Car Wash"
       }
     },
     "before_after": {

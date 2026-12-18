@@ -47,7 +47,13 @@
         "show_doctor_card": false,
         "countdown_enabled": false,
         "campaign_badge": "ZAVELYN DIRECT VALUE",
-        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69"
+        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69",
+        "show_featured_review": true,
+        "featured_review_quote": "Cleaning the sloped inside of my windshield used to leave streaks no matter how much I contorted my wrist. This glides right across both sides at once and cleared off a winter’s worth of haze in two minutes.",
+        "featured_review_author": "Rachel G.",
+        "featured_review_initials": "RG",
+        "featured_review_location": "Seattle, WA",
+        "featured_review_badge": "Verified Buyer · Auto Detailing"
       }
     },
     "before_after": {

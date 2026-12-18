@@ -47,7 +47,13 @@
         "show_doctor_card": false,
         "countdown_enabled": false,
         "campaign_badge": "ZAVELYN DIRECT VALUE",
-        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69"
+        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69",
+        "show_featured_review": true,
+        "featured_review_quote": "Snapped an old brass shower arm flush inside the wall elbow and thought I was calling a $300 plumber. Chucked this into my cordless drill in reverse, bit right into the broken threads, and backed it out in five seconds.",
+        "featured_review_author": "Jeff K.",
+        "featured_review_initials": "JK",
+        "featured_review_location": "Cleveland, OH",
+        "featured_review_badge": "Verified Buyer · Plumbing Repair"
       }
     },
     "before_after": {

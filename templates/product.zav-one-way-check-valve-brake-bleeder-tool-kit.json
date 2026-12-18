@@ -47,7 +47,13 @@
         "show_doctor_card": false,
         "countdown_enabled": false,
         "campaign_badge": "ZAVELYN DIRECT VALUE",
-        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69"
+        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69",
+        "show_featured_review": true,
+        "featured_review_quote": "Bled all four calipers on my Honda by myself in the driveway—no yelling at my wife to pump and hold the pedal. The one-way check valve stops air from sucking back in and the clear line makes bubbles easy to spot.",
+        "featured_review_author": "Anthony P.",
+        "featured_review_initials": "AP",
+        "featured_review_location": "Sacramento, CA",
+        "featured_review_badge": "Verified Buyer · Solo Brake Job"
       }
     },
     "before_after": {

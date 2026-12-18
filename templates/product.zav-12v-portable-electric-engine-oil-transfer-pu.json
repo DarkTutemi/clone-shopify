@@ -47,7 +47,13 @@
         "show_doctor_card": false,
         "countdown_enabled": false,
         "campaign_badge": "ZAVELYN DIRECT VALUE",
-        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69"
+        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69",
+        "show_featured_review": true,
+        "featured_review_quote": "Changed the oil on my Camry and my riding mower in 15 minutes without crawling under either one or messing with a stripped drain plug. Clipped straight to the car battery, dropped the tube down the dipstick, and pulled out almost 5 quarts clean.",
+        "featured_review_author": "Dave R.",
+        "featured_review_initials": "DR",
+        "featured_review_location": "Pittsburgh, PA",
+        "featured_review_badge": "Verified Buyer · DIY Home Mechanic"
       }
     },
     "before_after": {

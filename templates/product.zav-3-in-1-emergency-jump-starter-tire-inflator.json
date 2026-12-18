@@ -47,7 +47,13 @@
         "show_doctor_card": false,
         "countdown_enabled": false,
         "campaign_badge": "ZAVELYN DIRECT VALUE",
-        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69"
+        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69",
+        "show_featured_review": true,
+        "featured_review_quote": "My wife’s SUV battery died in a grocery store parking lot in 20-degree weather last week. Hooked this up and it cranked right over on the first try, then topped off a low rear tire from 24 to 35 PSI in under three minutes. Best thing sitting in our trunk.",
+        "featured_review_author": "Mark D.",
+        "featured_review_initials": "MD",
+        "featured_review_location": "Columbus, OH",
+        "featured_review_badge": "Verified Buyer · 2021 Ford Explorer"
       }
     },
     "before_after": {

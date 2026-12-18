@@ -47,7 +47,13 @@
         "show_doctor_card": false,
         "countdown_enabled": false,
         "campaign_badge": "ZAVELYN DIRECT VALUE",
-        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69"
+        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69",
+        "show_featured_review": true,
+        "featured_review_quote": "Took two of these to my son’s Friday night football game in November—plugged into a regular phone power bank and my lower back stayed warm for all four quarters on freezing metal bleachers. Also great in my older work truck.",
+        "featured_review_author": "Amanda K.",
+        "featured_review_initials": "AK",
+        "featured_review_location": "Grand Rapids, MI",
+        "featured_review_badge": "Verified Buyer · Bleachers & Commute"
       }
     },
     "before_after": {

@@ -47,7 +47,13 @@
         "show_doctor_card": false,
         "countdown_enabled": false,
         "campaign_badge": "ZAVELYN DIRECT VALUE",
-        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69"
+        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69",
+        "show_featured_review": true,
+        "featured_review_quote": "Put a razor edge back on six dull kitchen knives and two pocket knives in ten minutes flat. Variable speed dial is smooth and the small footprint sits right on the corner of my workbench without taking over the table.",
+        "featured_review_author": "Steve A.",
+        "featured_review_initials": "SA",
+        "featured_review_location": "Portland, OR",
+        "featured_review_badge": "Verified Buyer · Woodworking & Knives"
       }
     },
     "before_after": {

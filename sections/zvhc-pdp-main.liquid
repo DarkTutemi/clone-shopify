@@ -827,6 +827,35 @@
             </div>
           </div>
         {% endif %}
+
+        <!-- Featured Product Review Card (2.0 Schema-Driven) -->
+        {% if section.settings.show_featured_review and section.settings.featured_review_quote != blank %}
+          <div class="zvhc-featured-review-card" style="margin-top: 20px; background: #FAF6F8; border: 1px solid #ECDCE2; border-radius: 14px; overflow: hidden; box-shadow: 0 2px 10px rgba(43, 27, 36, 0.04);">
+            <div style="padding: 18px 20px 16px;">
+              <div style="color: #F5A623; font-size: 0.95rem; letter-spacing: 2px; margin-bottom: 8px;" aria-label="5 out of 5 stars">★★★★★</div>
+              <div style="font-size: 0.88rem; line-height: 1.6; color: #2B1B24; letter-spacing: -0.01em;">
+                “{{ section.settings.featured_review_quote }}”
+              </div>
+            </div>
+            <div style="background: #F3E6EC; border-top: 1px solid #ECDCE2; padding: 12px 20px; display: flex; align-items: center; gap: 12px;">
+              <div style="width: 40px; height: 40px; border-radius: 50%; background: #6B1D3A; color: #FFFFFF; font-size: 0.82rem; font-weight: 800; display: flex; align-items: center; justify-content: center; flex-shrink: 0; border: 2px solid #FFFFFF; box-shadow: 0 2px 6px rgba(43, 27, 36, 0.12);">
+                {{ section.settings.featured_review_initials | default: 'US' }}
+              </div>
+              <div>
+                <div style="font-size: 0.92rem; font-weight: 800; color: #2B1B24; letter-spacing: -0.01em; line-height: 1.2;">
+                  {{ section.settings.featured_review_author }}
+                  {% if section.settings.featured_review_location != blank %}
+                    <span style="font-size: 0.78rem; font-weight: 500; color: #6B5862;"> · {{ section.settings.featured_review_location }}</span>
+                  {% endif %}
+                </div>
+                <div style="display: flex; align-items: center; gap: 5px; margin-top: 3px; font-size: 0.76rem; font-weight: 600; color: #4A3843;">
+                  <svg width="14" height="14" viewBox="0 0 24 24" style="flex-shrink: 0;"><circle cx="12" cy="12" r="12" fill="#00B67A"/><polyline points="8 12 11 15 16 9" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>{{ section.settings.featured_review_badge | default: 'Verified Customer' }}</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        {% endif %}
       </div>
     </div>
   </div>
@@ -928,6 +957,12 @@
     { "type": "text", "id": "doctor_name", "label": "Specialist Name", "default": "Dr. Elaine Matthews" },
     { "type": "text", "id": "doctor_role", "label": "Specialist Role", "default": "Hair Restoration Specialist" },
     { "type": "image_picker", "id": "doctor_avatar", "label": "Specialist Photo (optional override)" },
+    { "type": "checkbox", "id": "show_featured_review", "label": "Show Featured Customer Review Card", "default": false },
+    { "type": "textarea", "id": "featured_review_quote", "label": "Featured Review Quote" },
+    { "type": "text", "id": "featured_review_author", "label": "Reviewer Name" },
+    { "type": "text", "id": "featured_review_initials", "label": "Reviewer Initials (e.g. M.R.)" },
+    { "type": "text", "id": "featured_review_location", "label": "Reviewer City/State" },
+    { "type": "text", "id": "featured_review_badge", "label": "Reviewer Tag / Badge", "default": "Verified Customer" },
 
     { "type": "header", "content": "Campaign Countdown Banner" },
     { "type": "checkbox", "id": "countdown_enabled", "label": "Enable Campaign Countdown Banner", "default": false },
