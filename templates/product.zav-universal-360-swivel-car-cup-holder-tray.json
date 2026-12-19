@@ -4,7 +4,7 @@
       "type": "zav-clx-buybox",
       "settings": {
         "eyebrow": "360° SWIVEL CAR TRAY · EXPANDABLE LOCKING BASE + PHONE SLOT",
-        "rating_text": "4.8/5 · 3,100+ Verified Commuters & Road Trippers",
+        "rating_text": "4.8\/5 · 3,100+ Verified Commuters & Road Trippers",
         "title": "Zavelyn Universal 360° Swivel Car Cup Holder Tray",
         "submeta": "Adjustable Swivel Arm · Extra Drink Holder · Universal Cup Holder Fit",
         "intro": "Turn any car cup holder into a stable personal table for road-trip meals, lunch breaks in the truck, or hands-free phone viewing. Features a twist-to-lock expandable base, 360° swivel arm, built-in phone slot, and extra drink holder.",
@@ -21,11 +21,11 @@
         "t1_desc": "1× Universal 360° Swivel Car Cup Holder Tray (With Extra Drink Holder)",
         "t2_name": "Buy 2 Swivel Trays",
         "t2_tag": "EXTRA 15% OFF",
-        "t2_desc": "2× Trays ($32.29/ea) · Front & backseat road-trip setup",
+        "t2_desc": "2× Trays ($32.29\/ea) · Front & backseat road-trip setup",
         "t3_name": "Buy 3 Swivel Trays",
         "t3_tag": "EXTRA 25% OFF · FREE SHIP",
-        "t3_desc": "3× Trays ($28.49/ea) · Full Family Vehicle Pack + Free US Shipping",
-        "quote_img_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/d191e211-7209-46ba-299e-1ba68cd60900.jpg?v=1797708269",
+        "t3_desc": "3× Trays ($28.49\/ea) · Full Family Vehicle Pack + Free US Shipping",
+        "quote_img_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/d191e211-7209-46ba-299e-1ba68cd60900.jpg?v=1797708269",
         "quote_text": "I eat lunch in my work truck almost every day. The twist-lock base doesn’t wobble at all, my phone sits right in the slot for YouTube, and I still get a cup holder for my coffee.",
         "quote_author": "Marcus D. · Field Technician",
         "acc_1_title": "Universal Fit & 10-Second Setup",
@@ -92,28 +92,28 @@
         "v1": {
           "type": "card",
           "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/2bb8570a-1cf2-4f87-e295-7fecb9954500.jpg?v=1797708269",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w600_1e3ea5c2-9163-4ae3-8a5b-e72f395c49b1.avif?v=1797711435",
             "caption": "360° swivel arm swings to driver or passenger"
           }
         },
         "v2": {
           "type": "card",
           "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/9565c05c-94e7-418f-c937-efc9510bc500.png?v=1797708269",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w600_ecbba73f-1701-4df3-b2b3-bfbb0ac74601.avif?v=1797711432",
             "caption": "Twist-to-lock base grips tight with zero wobble"
           }
         },
         "v3": {
           "type": "card",
           "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/3964d953-727a-44a5-f595-4f70fff7de00.png?v=1797708269",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w1000_cee4b706-95a4-4a54-bb92-a622be7a9fc3.avif?v=1797711519",
             "caption": "Built-in phone slot + extra drink holder"
           }
         },
         "v4": {
           "type": "card",
           "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/daa77d63-4f4d-40f6-7ca4-2263efa4b100.png?v=1797708269",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w500_b55ebda2-ea7f-48b6-bc97-67ce175b1d12.avif?v=1797711565",
             "caption": "Raised rim keeps food & keys from sliding"
           }
         }
@@ -136,7 +136,7 @@
           "type": "feature",
           "settings": {
             "num": "FEATURE 01",
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/9565c05c-94e7-418f-c937-efc9510bc500.png?v=1797708269",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w1000_ac3c5d3e-fd28-4619-ae92-675b55ad62d3.avif?v=1797711772",
             "title": "360° Articulating Swivel Arm",
             "desc": "Position the tray right in front of you during parked lunch breaks, swing it over to the passenger side, or pivot it neatly aside while driving."
           }
@@ -145,7 +145,7 @@
           "type": "feature",
           "settings": {
             "num": "FEATURE 02",
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/3964d953-727a-44a5-f595-4f70fff7de00.png?v=1797708269",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/3964d953-727a-44a5-f595-4f70fff7de00.png?v=1797708269",
             "title": "Rock-Solid Twist-to-Expand Base",
             "desc": "Rubberized expanding pads adapt cleanly to most round car, SUV, pickup, and RV cup holders without rattling or tipping."
           }
@@ -154,7 +154,7 @@
           "type": "feature",
           "settings": {
             "num": "FEATURE 03",
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/daa77d63-4f4d-40f6-7ca4-2263efa4b100.png?v=1797708269",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/Screenshot_2026-12-20_032343.png?v=1797711835",
             "title": "Built-In Phone Stand & Extra Drink Holder",
             "desc": "Keep your drink, meal box, dipping sauces, keys, and smartphone all in one tidy spot without losing your console cup holder."
           }
@@ -163,7 +163,7 @@
           "type": "feature",
           "settings": {
             "num": "FEATURE 04",
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/424fe5cc-6e22-41a6-b231-2ed8f433ea00.png?v=1797708269",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/424fe5cc-6e22-41a6-b231-2ed8f433ea00.png?v=1797708269",
             "title": "Wipe-Clean Matte Surface with Raised Edge",
             "desc": "Textured anti-slip mat and raised perimeter lip catch crumbs and prevent items from sliding—wipes spotless in seconds."
           }
@@ -184,14 +184,14 @@
     "reviews": {
       "type": "zav-clx-reviews",
       "settings": {
-        "eyebrow": "4.8/5 · VERIFIED CUSTOMER REVIEWS",
+        "eyebrow": "4.8\/5 · VERIFIED CUSTOMER REVIEWS",
         "heading": "What Customers Say About The Universal 360° Swivel Car Cup Holder Tray",
         "subtitle": "Real feedback from verified US Zavelyn buyers.",
         "score": "4.9",
         "count_label": "15 Verified Reviews",
         "cta_label": "Shop Above",
         "filter_tags": "Lunch Breaks,Road Trips,Stability,Easy Install",
-        "reviews_json": "[{\"rating\":5,\"name\":\"Marcus D.\",\"variant\":\"1 Unit\",\"tag\":\"Lunch Breaks\",\"date\":\"2 days ago\",\"title\":\"Best upgrade for eating lunch in my work truck\",\"text\":\"I eat lunch in my work truck almost every day. The twist-lock base doesn’t wobble at all, my phone sits right in the slot for YouTube, and I still get a cup holder for my coffee.\"},{\"rating\":5,\"name\":\"Stephanie K.\",\"variant\":\"2 Units\",\"tag\":\"Road Trips\",\"date\":\"4 days ago\",\"title\":\"Saved our 9-hour family drive to Florida\",\"text\":\"Put one in the front console and one in the rear armrest cup holder for the kids. Zero spilled fries or drinks the entire trip.\"},{\"rating\":5,\"name\":\"David L.\",\"variant\":\"1 Unit\",\"tag\":\"Stability\",\"date\":\"5 days ago\",\"title\":\"Twist-lock base fits tight in my Camry\",\"text\":\"Was worried it would feel wobbly like cheap clip-on trays, but twisting the base locks it down super firm.\"},{\"rating\":5,\"name\":\"Jessica R.\",\"variant\":\"1 Unit\",\"tag\":\"Easy Install\",\"date\":\"1 week ago\",\"title\":\"Installed in 10 seconds with zero tools\",\"text\":\"Dropped it in, twisted to tighten, done. Love that I can swing it out of the way toward the passenger seat when driving.\"},{\"rating\":5,\"name\":\"Ryan T.\",\"variant\":\"1 Unit\",\"tag\":\"Lunch Breaks\",\"date\":\"1 week ago\",\"title\":\"Phone slot holds my iPhone upright cleanly\",\"text\":\"Great angle for watching shows while charging my EV at superchargers.\"},{\"rating\":5,\"name\":\"Ashley M.\",\"variant\":\"3 Units\",\"tag\":\"Road Trips\",\"date\":\"2 weeks ago\",\"title\":\"Bought 3 for our minivan — everyone gets a tray\",\"text\":\"Grabbed the 3-pack for 25% off and free shipping. Fits the front and second-row cup holders cleanly.\"},{\"rating\":4,\"name\":\"Kevin B.\",\"variant\":\"1 Unit\",\"tag\":\"Stability\",\"date\":\"2 weeks ago\",\"title\":\"Very handy, best for round cup holders\",\"text\":\"Locks rock solid in standard round cup holders. Just make sure your console cup holder isn’t recessed under a sliding lid.\"},{\"rating\":4,\"name\":\"Lauren P.\",\"variant\":\"2 Units\",\"tag\":\"Easy Install\",\"date\":\"2 weeks ago\",\"title\":\"Extra drink holder is a smart touch\",\"text\":\"Glad it includes the side cup holder so I don’t give up my coffee spot.\"},{\"rating\":5,\"name\":\"Carlos H.\",\"variant\":\"1 Unit\",\"tag\":\"Lunch Breaks\",\"date\":\"3 weeks ago\",\"title\":\"No more balancing takeout containers on my knees\",\"text\":\"Raised edge keeps sauces and napkins from sliding off. Wipes clean with a wet wipe.\"},{\"rating\":5,\"name\":\"Megan W.\",\"variant\":\"1 Unit\",\"tag\":\"Road Trips\",\"date\":\"3 weeks ago\",\"title\":\"Awesome for road-trip snacks and crafts for kids\",\"text\":\"Keeps snacks, juice boxes, and crayons off the floorboards.\"},{\"rating\":5,\"name\":\"Brian G.\",\"variant\":\"1 Unit\",\"tag\":\"Stability\",\"date\":\"3 weeks ago\",\"title\":\"Solid matte plastic, looks clean in my SUV\",\"text\":\"Matches my black interior nicely and feels well engineered.\"},{\"rating\":5,\"name\":\"Rachel S.\",\"variant\":\"2 Units\",\"tag\":\"Lunch Breaks\",\"date\":\"4 weeks ago\",\"title\":\"EV charging essential\",\"text\":\"Makes 25-minute charging stops feel like a mini desk.\"},{\"rating\":5,\"name\":\"Tom C.\",\"variant\":\"1 Unit\",\"tag\":\"Easy Install\",\"date\":\"4 weeks ago\",\"title\":\"Swivels smoothly and stays where you put it\",\"text\":\"Tightened the tension joint slightly and it holds heavy takeout meals effortlessly.\"},{\"rating\":4,\"name\":\"Emily N.\",\"variant\":\"1 Unit\",\"tag\":\"Road Trips\",\"date\":\"1 month ago\",\"title\":\"Great gift for delivery drivers\",\"text\":\"Got this for my brother who drives Uber/DoorDash—he uses it every single shift.\"},{\"rating\":3,\"name\":\"Greg V.\",\"variant\":\"1 Unit\",\"tag\":\"Easy Install\",\"date\":\"1 month ago\",\"title\":\"USPS took 6 days, tray itself is super useful\",\"text\":\"Arrived a couple days past estimate, but setup took seconds and it works great in my F-150.\"}]"
+        "reviews_json": "[{\"rating\":5,\"name\":\"Marcus D.\",\"variant\":\"1 Unit\",\"tag\":\"Lunch Breaks\",\"date\":\"2 days ago\",\"title\":\"Best upgrade for eating lunch in my work truck\",\"text\":\"I eat lunch in my work truck almost every day. The twist-lock base doesn’t wobble at all, my phone sits right in the slot for YouTube, and I still get a cup holder for my coffee.\",\"photo\":\"https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w300_568f55b9-8cd8-4199-b177-d72af671bf41.avif?v=1797711926\"},{\"rating\":5,\"name\":\"Stephanie K.\",\"variant\":\"2 Units\",\"tag\":\"Road Trips\",\"date\":\"4 days ago\",\"title\":\"Saved our 9-hour family drive to Florida\",\"text\":\"Put one in the front console and one in the rear armrest cup holder for the kids. Zero spilled fries or drinks the entire trip.\",\"photo\":\"https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w300_7ac1b576-fef0-440b-9f6f-70a50533155d.avif?v=1797711923\"},{\"rating\":5,\"name\":\"David L.\",\"variant\":\"1 Unit\",\"tag\":\"Stability\",\"date\":\"5 days ago\",\"title\":\"Twist-lock base fits tight in my Camry\",\"text\":\"Was worried it would feel wobbly like cheap clip-on trays, but twisting the base locks it down super firm.\",\"photo\":\"https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w300_30332703-5fb8-4105-bab1-8f96cafc8be5.avif?v=1797711921\"},{\"rating\":5,\"name\":\"Jessica R.\",\"variant\":\"1 Unit\",\"tag\":\"Easy Install\",\"date\":\"1 week ago\",\"title\":\"Installed in 10 seconds with zero tools\",\"text\":\"Dropped it in, twisted to tighten, done. Love that I can swing it out of the way toward the passenger seat when driving.\",\"photo\":\"https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w300.avif?v=1797711920\"},{\"rating\":5,\"name\":\"Ryan T.\",\"variant\":\"1 Unit\",\"tag\":\"Lunch Breaks\",\"date\":\"1 week ago\",\"title\":\"Phone slot holds my iPhone upright cleanly\",\"text\":\"Great angle for watching shows while charging my EV at superchargers.\"},{\"rating\":5,\"name\":\"Ashley M.\",\"variant\":\"3 Units\",\"tag\":\"Road Trips\",\"date\":\"2 weeks ago\",\"title\":\"Bought 3 for our minivan — everyone gets a tray\",\"text\":\"Grabbed the 3-pack for 25% off and free shipping. Fits the front and second-row cup holders cleanly.\"},{\"rating\":4,\"name\":\"Kevin B.\",\"variant\":\"1 Unit\",\"tag\":\"Stability\",\"date\":\"2 weeks ago\",\"title\":\"Very handy, best for round cup holders\",\"text\":\"Locks rock solid in standard round cup holders. Just make sure your console cup holder isn’t recessed under a sliding lid.\"},{\"rating\":4,\"name\":\"Lauren P.\",\"variant\":\"2 Units\",\"tag\":\"Easy Install\",\"date\":\"2 weeks ago\",\"title\":\"Extra drink holder is a smart touch\",\"text\":\"Glad it includes the side cup holder so I don’t give up my coffee spot.\"},{\"rating\":5,\"name\":\"Carlos H.\",\"variant\":\"1 Unit\",\"tag\":\"Lunch Breaks\",\"date\":\"3 weeks ago\",\"title\":\"No more balancing takeout containers on my knees\",\"text\":\"Raised edge keeps sauces and napkins from sliding off. Wipes clean with a wet wipe.\"},{\"rating\":5,\"name\":\"Megan W.\",\"variant\":\"1 Unit\",\"tag\":\"Road Trips\",\"date\":\"3 weeks ago\",\"title\":\"Awesome for road-trip snacks and crafts for kids\",\"text\":\"Keeps snacks, juice boxes, and crayons off the floorboards.\"},{\"rating\":5,\"name\":\"Brian G.\",\"variant\":\"1 Unit\",\"tag\":\"Stability\",\"date\":\"3 weeks ago\",\"title\":\"Solid matte plastic, looks clean in my SUV\",\"text\":\"Matches my black interior nicely and feels well engineered.\"},{\"rating\":5,\"name\":\"Rachel S.\",\"variant\":\"2 Units\",\"tag\":\"Lunch Breaks\",\"date\":\"4 weeks ago\",\"title\":\"EV charging essential\",\"text\":\"Makes 25-minute charging stops feel like a mini desk.\"},{\"rating\":5,\"name\":\"Tom C.\",\"variant\":\"1 Unit\",\"tag\":\"Easy Install\",\"date\":\"4 weeks ago\",\"title\":\"Swivels smoothly and stays where you put it\",\"text\":\"Tightened the tension joint slightly and it holds heavy takeout meals effortlessly.\"},{\"rating\":4,\"name\":\"Emily N.\",\"variant\":\"1 Unit\",\"tag\":\"Road Trips\",\"date\":\"1 month ago\",\"title\":\"Great gift for delivery drivers\",\"text\":\"Got this for my brother who drives Uber\/DoorDash—he uses it every single shift.\"},{\"rating\":3,\"name\":\"Greg V.\",\"variant\":\"1 Unit\",\"tag\":\"Easy Install\",\"date\":\"1 month ago\",\"title\":\"USPS took 6 days, tray itself is super useful\",\"text\":\"Arrived a couple days past estimate, but setup took seconds and it works great in my F-150.\"}]"
       }
     },
     "faq": {
@@ -256,7 +256,7 @@
     "final_cta": {
       "type": "zav-clx-final-cta",
       "settings": {
-        "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/d191e211-7209-46ba-299e-1ba68cd60900.jpg?v=1797708269",
+        "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w1000.gif?v=1797711617",
         "heading": "Upgrade Every Road Trip & Parked Lunch Break",
         "bullet_1": "360° Swivel Articulating Arm + Twist-Lock Anti-Slip Base",
         "bullet_2": "Includes Extra Drink Holder & Built-In Smartphone Slot",
