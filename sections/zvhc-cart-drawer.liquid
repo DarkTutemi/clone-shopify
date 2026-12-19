@@ -53,15 +53,17 @@
               {% unless item.product.has_only_default_variant %}
                 <div class="zvhc-cart-item-variant">{{ item.variant.title }}</div>
               {% endunless %}
-              {% if item.properties.size > 0 %}
+              {%- assign prop_count = item.properties | size -%}
+              {%- if prop_count > 0 -%}
                 <div class="zvhc-cart-item-props" style="font-size: 0.74rem; color: #5A4651; margin-top: 4px; display: flex; flex-direction: column; gap: 2px;">
-                  {% for p in item.properties %}
-                    {% unless p.last == blank or p.first contains '_' %}
+                  {%- for p in item.properties -%}
+                    {%- assign first_char = p.first | slice: 0 -%}
+                    {%- if p.last != blank and first_char != '_' -%}
                       <div><strong>{{ p.first }}:</strong> {{ p.last }}</div>
-                    {% endunless %}
-                  {% endfor %}
+                    {%- endif -%}
+                  {%- endfor -%}
                 </div>
-              {% endif %}
+              {%- endif -%}
 
               <div class="zvhc-cart-item-bottom">
                 <div class="zvhc-qty-controls">
