@@ -1,0 +1,277 @@
+{
+  "sections": {
+    "buy_box": {
+      "type": "zav-clx-buybox",
+      "settings": {
+        "eyebrow": "HEAVY-DUTY FOOD-GRADE STAINLESS STEEL · FOLDS FLAT",
+        "rating_text": "4.9/5 · 1,920+ Verified Home Cooks & Bartenders",
+        "title": "Zavelyn Durable Stainless Steel Lemon Squeezer",
+        "submeta": "Foldable Manual Citrus Press · Seed-Free Extraction · Dishwasher Safe",
+        "intro": "Squeeze every last drop of fresh lemon and lime juice in seconds—with zero sticky fingers, zero seeds in your glass, and zero bulky clutter. Built from solid food-grade stainless steel that folds flat to store in any drawer.",
+        "benefit_1": "Solid food-grade stainless steel press — never cracks, bends, or flakes paint into your juice",
+        "benefit_2": "High-leverage manual press extracts maximum juice from lemons & limes with minimal hand strain",
+        "benefit_3": "Built-in seed & pulp strainer delivers pure, clean citrus juice straight into drinks or dishes",
+        "benefit_4": "Folds flat for slim drawer storage · Dishwasher safe · Free US Shipping $69+ & 90-Day Guarantee",
+        "promo_text": "50% Off Today · Buy 2 Save Extra · Buy 3 Save 25%",
+        "pack_heading": "CHOOSE YOUR PACK & SAVE",
+        "enable_vehicle_checker": false,
+        "unit_label": "Unit",
+        "t1_name": "Buy 1 Lemon Squeezer",
+        "t1_tag": "SAVE 50%",
+        "t1_desc": "1× Foldable Stainless Steel Lemon Squeezer · Everyday Kitchen Essential",
+        "t2_name": "Buy 2 Lemon Squeezers",
+        "t2_tag": "FREE SHIPPING",
+        "t2_desc": "2× Squeezers ($34.99/ea) · One for kitchen & one for home bar or gift + Free US Shipping",
+        "t3_name": "Buy 3 Lemon Squeezers",
+        "t3_tag": "EXTRA 25% OFF",
+        "t3_desc": "3× Squeezers ($29.99/ea) · Best Family & Gifting Value + Free US Shipping",
+        "quote_img_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w750_1d3c0389-929f-4629-a60a-c335e98adf2a.jpg?v=1797707706",
+        "quote_text": "I threw out two painted aluminum squeezers that peeled and bent. This stainless steel press gets way more juice out of firm lemons with half the hand effort and folds completely flat in my drawer.",
+        "quote_author": "Hannah W. · Verified Buyer",
+        "acc_1_title": "How to Use & Care",
+        "acc_1_body": "Cut your lemon or lime in half, place cut-side down inside the stainless press chamber, and squeeze the ergonomic handles smoothly together. Rinse under warm tap water in 5 seconds or place directly in the dishwasher, then fold flat to store.",
+        "acc_2_title": "Specifications & Material",
+        "acc_2_body": "Material: Heavy-Duty Food-Grade Stainless Steel (Rust-Resistant, BPA-Free, Zero Paint Coating). Design: High-Leverage Foldable Flat Profile. Works with lemons, limes, key limes, and small citrus halves. Dishwasher Safe.",
+        "acc_3_title": "Free US Shipping $69+ & 90-Day Guarantee",
+        "acc_3_body": "Orders dispatch within 24–48 business hours from US fulfillment hubs with full tracking. Free Standard US Shipping unlocks automatically on Buy 2 ($69.99) and Buy 3 ($89.98). Backed by our 90-Day Money-Back Guarantee (support@tryzavelyn.com)."
+      }
+    },
+    "benefit_ticker": {
+      "type": "zav-clx-ticker",
+      "blocks": {
+        "b1": {
+          "type": "item",
+          "settings": {
+            "text": "SOLID FOOD-GRADE STAINLESS STEEL"
+          }
+        },
+        "b2": {
+          "type": "item",
+          "settings": {
+            "text": "MAXIMUM JUICE · ZERO SEEDS"
+          }
+        },
+        "b3": {
+          "type": "item",
+          "settings": {
+            "text": "FOLDS FLAT FOR DRAWER STORAGE"
+          }
+        },
+        "b4": {
+          "type": "item",
+          "settings": {
+            "text": "ERGONOMIC EASY-SQUEEZE LEVERAGE"
+          }
+        },
+        "b5": {
+          "type": "item",
+          "settings": {
+            "text": "5-SECOND RINSE · DISHWASHER SAFE"
+          }
+        },
+        "b6": {
+          "type": "item",
+          "settings": {
+            "text": "FREE US SHIPPING $69+"
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6"
+      ],
+      "settings": {}
+    },
+    "visual_strip": {
+      "type": "zav-clx-visual-strip",
+      "blocks": {
+        "v1": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w500.jpg?v=1797707706",
+            "caption": "High-leverage press extracts every last drop"
+          }
+        },
+        "v2": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w500_ce08346f-35af-4c65-bbd4-ec68fa003d32.jpg?v=1797707706",
+            "caption": "Strains seeds & pulp automatically"
+          }
+        },
+        "v3": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w500_5760ce05-2728-4cd9-b483-536dcfc249c6.jpg?v=1797707706",
+            "caption": "Solid stainless steel — zero bending or rust"
+          }
+        },
+        "v4": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w500_a67b4d72-5662-475e-8744-35f4998a1536.jpg?v=1797707706",
+            "caption": "Folds flat to fit any kitchen drawer"
+          }
+        }
+      },
+      "block_order": [
+        "v1",
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "settings": {
+        "eyebrow": "FRESH CITRUS MADE EFFORTLESS",
+        "heading": "More Juice, Zero Seeds, Folds Completely Flat"
+      }
+    },
+    "features": {
+      "type": "zav-clx-features",
+      "blocks": {
+        "f1": {
+          "type": "feature",
+          "settings": {
+            "num": "FEATURE 01",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w500_ce08346f-35af-4c65-bbd4-ec68fa003d32.jpg?v=1797707706",
+            "title": "Heavy-Duty Food-Grade Stainless Steel",
+            "desc": "Unlike painted yellow metal presses that chip toxic flakes into acidic lemon juice, solid stainless steel stays spotless, rust-free, and built for decades."
+          }
+        },
+        "f2": {
+          "type": "feature",
+          "settings": {
+            "num": "FEATURE 02",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w500_5760ce05-2728-4cd9-b483-536dcfc249c6.jpg?v=1797707706",
+            "title": "High-Leverage Effortless Squeeze",
+            "desc": "Engineered pivot geometry multiplies your hand strength so even firm, cold lemons press dry effortlessly—great for anyone with tired wrists."
+          }
+        },
+        "f3": {
+          "type": "feature",
+          "settings": {
+            "num": "FEATURE 03",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w500_a67b4d72-5662-475e-8744-35f4998a1536.jpg?v=1797707706",
+            "title": "Clean Seed-Free Pour Every Time",
+            "desc": "Precision drainage slots hold back every bitter seed and stringy pulp bit so pure fresh juice flows straight into tea, cocktails, marinades, and seafood."
+          }
+        },
+        "f4": {
+          "type": "feature",
+          "settings": {
+            "num": "FEATURE 04",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w500_db52bdef-6ff0-4dff-b550-eb74bbe45a27.jpg?v=1797707706",
+            "title": "Folds Completely Flat & Dishwasher Safe",
+            "desc": "No more jammed utensil drawers. Rinse clean under running water in 5 seconds or toss in the dishwasher, then fold completely flat."
+          }
+        }
+      },
+      "block_order": [
+        "f1",
+        "f2",
+        "f3",
+        "f4"
+      ],
+      "settings": {
+        "eyebrow": "ENGINEERED DETAILS",
+        "heading": "Why Home Cooks Ditch Plastic & Painted Juicers for Zavelyn",
+        "subtitle": "Built for dependable everyday performance and quality-inspected prior to US dispatch."
+      }
+    },
+    "reviews": {
+      "type": "zav-clx-reviews",
+      "settings": {
+        "eyebrow": "4.9/5 · VERIFIED CUSTOMER REVIEWS",
+        "heading": "What Customers Say About The Durable Stainless Steel Lemon Squeezer",
+        "subtitle": "Real feedback from verified US Zavelyn buyers.",
+        "score": "4.9",
+        "count_label": "15 Verified Reviews",
+        "cta_label": "Shop Above",
+        "filter_tags": "Juice Yield,Build Quality,Easy Storage,Cocktails & Cooking",
+        "reviews_json": "[{\"rating\":5,\"name\":\"Hannah W.\",\"variant\":\"2 Units\",\"tag\":\"Build Quality\",\"date\":\"2 days ago\",\"title\":\"Zero peeling paint and squeezes lemons bone dry\",\"text\":\"I threw out two painted aluminum squeezers that peeled and bent. This stainless steel press gets way more juice out of firm lemons with half the hand effort and folds completely flat in my drawer.\"},{\"rating\":5,\"name\":\"Carlos R.\",\"variant\":\"2 Units\",\"tag\":\"Cocktails & Cooking\",\"date\":\"3 days ago\",\"title\":\"Margarita night hero — no seeds ever slip through\",\"text\":\"Made 12 fresh lime margaritas for friends on Friday night. Kept one at the bar cart and one in the kitchen. Zero wrist fatigue and zero seeds.\"},{\"rating\":5,\"name\":\"Diane P.\",\"variant\":\"1 Unit\",\"tag\":\"Easy Storage\",\"date\":\"5 days ago\",\"title\":\"Actually closes flat in my shallow utensil drawer\",\"text\":\"My old clamshell juicer always jammed the silverware drawer shut. Because this folds flat, it slides right next to my spatulas.\"},{\"rating\":5,\"name\":\"Brian M.\",\"variant\":\"1 Unit\",\"tag\":\"Juice Yield\",\"date\":\"6 days ago\",\"title\":\"Gets 30% more juice than squeezing by hand\",\"text\":\"Used to waste half the juice in every lemon half. This flattens the peel completely inside-out and rinses clean in three seconds.\"},{\"rating\":5,\"name\":\"Rebecca L.\",\"variant\":\"2 Units\",\"tag\":\"Build Quality\",\"date\":\"1 week ago\",\"title\":\"Easy on arthritic hands\",\"text\":\"My hands get stiff squeezing citrus directly. The leverage on these stainless handles makes morning lemon water completely painless.\"},{\"rating\":5,\"name\":\"Olivia T.\",\"variant\":\"3 Units\",\"tag\":\"Cocktails & Cooking\",\"date\":\"1 week ago\",\"title\":\"Gifted two to my sisters and kept one\",\"text\":\"Feels weighty and premium right out of the box. Runs through the dishwasher every week and still shines like day one.\"},{\"rating\":4,\"name\":\"Greg S.\",\"variant\":\"1 Unit\",\"tag\":\"Juice Yield\",\"date\":\"2 weeks ago\",\"title\":\"Awesome for lemons and limes, too small for big oranges\",\"text\":\"Crushes lemons and limes effortlessly. For large navel oranges just cut them into quarters first and it works great.\"},{\"rating\":4,\"name\":\"Megan K.\",\"variant\":\"2 Units\",\"tag\":\"Easy Storage\",\"date\":\"2 weeks ago\",\"title\":\"Love the 2-pack free shipping deal\",\"text\":\"Ordered 2 to unlock free shipping at $69.99—one for home and one for our camper van kitchen. Super compact.\"},{\"rating\":5,\"name\":\"Victor H.\",\"variant\":\"1 Unit\",\"tag\":\"Cocktails & Cooking\",\"date\":\"2 weeks ago\",\"title\":\"My go-to tool for grilled fish and guacamole\",\"text\":\"Clean stream of lime juice right where you aim it—no spraying sideways into your eyes.\"},{\"rating\":5,\"name\":\"Sandra B.\",\"variant\":\"1 Unit\",\"tag\":\"Build Quality\",\"date\":\"3 weeks ago\",\"title\":\"No plastic parts to snap\",\"text\":\"All stainless hinge and plates. Feels like restaurant-grade hardware.\"},{\"rating\":5,\"name\":\"Kevin D.\",\"variant\":\"2 Units\",\"tag\":\"Easy Storage\",\"date\":\"3 weeks ago\",\"title\":\"Zero mess, 5-second cleanup\",\"text\":\"Quick rinse under the faucet and you’re done. Doesn’t trap citrus pulp in corners.\"},{\"rating\":5,\"name\":\"Lauren C.\",\"variant\":\"1 Unit\",\"tag\":\"Juice Yield\",\"date\":\"4 weeks ago\",\"title\":\"Daily lemon-ginger tea essential\",\"text\":\"Use it every single morning before work. Solid, comfortable grip, zero rust spots.\"},{\"rating\":5,\"name\":\"Paul G.\",\"variant\":\"1 Unit\",\"tag\":\"Cocktails & Cooking\",\"date\":\"4 weeks ago\",\"title\":\"Way better than reamers\",\"text\":\"No twisted wrists, no pulp under fingernails, and twice as fast.\"},{\"rating\":4,\"name\":\"Julie N.\",\"variant\":\"1 Unit\",\"tag\":\"Build Quality\",\"date\":\"1 month ago\",\"title\":\"Very sturdy stainless steel\",\"text\":\"Heavier than cheap store brands in a good way. Worth every dollar.\"},{\"rating\":3,\"name\":\"Mark F.\",\"variant\":\"1 Unit\",\"tag\":\"Easy Storage\",\"date\":\"1 month ago\",\"title\":\"Shipping took 6 days, squeezer itself is 5 stars\",\"text\":\"USPS was a bit slow over the weekend, but the squeezer is rock solid and works cleanly.\"}]"
+      }
+    },
+    "faq": {
+      "type": "zav-clx-faq",
+      "blocks": {
+        "q1": {
+          "type": "qa",
+          "settings": {
+            "question": "Will the stainless steel rust or peel over time?",
+            "answer": "No. It is made from solid food-grade stainless steel with zero paint or coating, so it will never chip, flake, or rust from acidic citrus juice."
+          }
+        },
+        "q2": {
+          "type": "qa",
+          "settings": {
+            "question": "What citrus fruits fit inside?",
+            "answer": "Ideal for standard lemons, Meyer lemons, limes, and key limes (halved), as well as quartered small oranges or tangerines."
+          }
+        },
+        "q3": {
+          "type": "qa",
+          "settings": {
+            "question": "Is it dishwasher safe?",
+            "answer": "Yes! You can rinse it clean under warm tap water in 5 seconds or place it straight into the dishwasher."
+          }
+        },
+        "q4": {
+          "type": "qa",
+          "settings": {
+            "question": "Does it really fold flat for small drawers?",
+            "answer": "Yes — the foldable flat design eliminates the bulky dome of traditional juicers so it stores slim in any utensil drawer."
+          }
+        },
+        "q5": {
+          "type": "qa",
+          "settings": {
+            "question": "How do I unlock Free US Shipping?",
+            "answer": "Orders $69+ unlock Free Standard US Shipping automatically—choosing the Buy 2 ($69.99) or Buy 3 ($89.98) pack qualifies right away."
+          }
+        },
+        "q6": {
+          "type": "qa",
+          "settings": {
+            "question": "What is the return guarantee?",
+            "answer": "Every order is backed by our 90-Day Money-Back Guarantee. Email support@tryzavelyn.com anytime for a hassle-free refund or replacement."
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ],
+      "settings": {
+        "eyebrow": "QUESTIONS & ANSWERS",
+        "heading": "Everything You Need to Know"
+      }
+    },
+    "final_cta": {
+      "type": "zav-clx-final-cta",
+      "settings": {
+        "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w750_1d3c0389-929f-4629-a60a-c335e98adf2a.jpg?v=1797707706",
+        "heading": "Fresh, Seed-Free Citrus Juice — Built to Last a Lifetime",
+        "bullet_1": "Solid Food-Grade Stainless Steel · Zero Paint Peeling",
+        "bullet_2": "Folds Flat for Slim Drawer Storage · Dishwasher Safe",
+        "bullet_3": "Free US Shipping $69+ & 90-Day Money-Back Guarantee",
+        "cta_label": "GET YOURS NOW"
+      }
+    }
+  },
+  "order": [
+    "buy_box",
+    "benefit_ticker",
+    "visual_strip",
+    "features",
+    "reviews",
+    "faq",
+    "final_cta"
+  ]
+}

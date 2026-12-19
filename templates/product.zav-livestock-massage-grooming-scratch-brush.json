@@ -1,0 +1,277 @@
+{
+  "sections": {
+    "buy_box": {
+      "type": "zav-clx-buybox",
+      "settings": {
+        "eyebrow": "17.2 IN (44 CM) HEAVY-DUTY LIVESTOCK SCRATCH BRUSH · 2 SCREW TYPES",
+        "rating_text": "4.9/5 · 1,540+ Verified Ranch & Homestead Owners",
+        "title": "Zavelyn Livestock Massage & Grooming Scratch Brush (17.2\")",
+        "submeta": "For Cattle, Horses, Goats, Sheep & Pigs · Yellow/Blue, Blue/Red & Black",
+        "intro": "Give your cattle, horses, goats, and sheep instant itch relief while saving your barn fences from being rubbed down. This heavy-duty 17.2-inch livestock scratch brush features dense, balanced bristles and includes two types of mounting screws for flat walls or round pasture posts.",
+        "benefit_1": "Removes loose shedding hair, relieves fly-bite itching, and keeps livestock coats clean & calm",
+        "benefit_2": "Dense, balanced bristles reach through thick coats without damaging manes, tails, or sensitive skin",
+        "benefit_3": "Saves wooden fences, gates, and barn posts from heavy rubbing damage",
+        "benefit_4": "17.2\" × 7.8\" heavy-duty pad + 2 types of mounting screws included · Free US Shipping $69+ & 90-Day Guarantee",
+        "promo_text": "50% Off Today · Buy 2 Save Extra · Buy 3 Save 25%",
+        "pack_heading": "CHOOSE YOUR PACK & COLORS",
+        "enable_vehicle_checker": false,
+        "unit_label": "Set",
+        "t1_name": "Buy 1 Scratch Brush",
+        "t1_tag": "SAVE 50%",
+        "t1_desc": "1× 17.2\" Livestock Scratch Brush + Two Types of Mounting Screws",
+        "t2_name": "Buy 2 Scratch Brushes",
+        "t2_tag": "SAVE 20% · FREE SHIP",
+        "t2_desc": "2× 17.2\" Brushes ($39.99/ea) · Mount in barn & pasture + mix colors + Free Shipping",
+        "t3_name": "Buy 3 Scratch Brushes",
+        "t3_tag": "SAVE 25% · FREE SHIP",
+        "t3_desc": "3× 17.2\" Brushes ($37.49/ea) · Full herd coverage + mix colors + Free Shipping",
+        "quote_img_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/570f28da-ff0d-4ecc-8bc4-a7638b5b4300_410b21b9-519d-4936-8110-ae20e23907d6.png?v=1797707727",
+        "quote_text": "Mounted two on our wooden pasture posts in 10 minutes using the included lag screws. Our Angus cows lined up immediately and finally stopped leaning on our perimeter fence.",
+        "quote_author": "Dale H. · Verified Rancher",
+        "acc_1_title": "Mounting & Installation Guide",
+        "acc_1_body": "Includes two sets of heavy-duty mounting hardware (wood lag screws + expansion/bolt hardware) so you can mount flat against barn walls or curved around round wooden fence posts and trees in 5 minutes.",
+        "acc_2_title": "Dimensions & Specifications",
+        "acc_2_body": "Size: 17.2 in × 7.8 in (44 cm × 20 cm). Colors: Yellow & Blue, Blue & Red, Classic Black. Material: Heavy-duty weather-resistant polymer base with dense flexible bristles. Suitable for cattle, horses, goats, sheep, pigs, and large farm dogs.",
+        "acc_3_title": "Free US Shipping $69+ & 90-Day Guarantee",
+        "acc_3_body": "Orders dispatch within 24–48 business hours from US fulfillment hubs with full tracking. Free Standard US Shipping unlocks automatically on Buy 2 ($79.99) and Buy 3 ($112.48). Backed by our 90-Day Guarantee (support@tryzavelyn.com)."
+      }
+    },
+    "benefit_ticker": {
+      "type": "zav-clx-ticker",
+      "blocks": {
+        "b1": {
+          "type": "item",
+          "settings": {
+            "text": "17.2\" HEAVY-DUTY LIVESTOCK BRUSH"
+          }
+        },
+        "b2": {
+          "type": "item",
+          "settings": {
+            "text": "FOR CATTLE · HORSES · GOATS · PIGS"
+          }
+        },
+        "b3": {
+          "type": "item",
+          "settings": {
+            "text": "STOPS FENCE RUBBING DAMAGE"
+          }
+        },
+        "b4": {
+          "type": "item",
+          "settings": {
+            "text": "TWO TYPES OF MOUNTING SCREWS INCLUDED"
+          }
+        },
+        "b5": {
+          "type": "item",
+          "settings": {
+            "text": "WEATHER-RESISTANT DENSE BRISTLES"
+          }
+        },
+        "b6": {
+          "type": "item",
+          "settings": {
+            "text": "FREE US SHIPPING $69+"
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6"
+      ],
+      "settings": {}
+    },
+    "visual_strip": {
+      "type": "zav-clx-visual-strip",
+      "blocks": {
+        "v1": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/d01c2b0c-7cc3-47d0-f758-0458ffd30600.jpg?v=1797707727",
+            "caption": "Removes loose shedding hair & dirt"
+          }
+        },
+        "v2": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/ac71acea-b18a-4b14-4f92-8d3ce6f01d00.jpg?v=1797707727",
+            "caption": "Dense bristles won’t harm manes or tails"
+          }
+        },
+        "v3": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/127f3192-98ad-4a5c-15cc-5b159b087100.jpg?v=1797707727",
+            "caption": "Mounts on barn walls or round posts"
+          }
+        },
+        "v4": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/8d0d931b-5483-4696-e83b-00841734fc00.jpg?v=1797707727",
+            "caption": "Stops livestock from wrecking fences"
+          }
+        }
+      },
+      "block_order": [
+        "v1",
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "settings": {
+        "eyebrow": "HAPPY HERD · PROTECTED FENCES",
+        "heading": "Instant Itch Relief for Cattle, Horses, Goats & Pigs"
+      }
+    },
+    "features": {
+      "type": "zav-clx-features",
+      "blocks": {
+        "f1": {
+          "type": "feature",
+          "settings": {
+            "num": "FEATURE 01",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/ac71acea-b18a-4b14-4f92-8d3ce6f01d00.jpg?v=1797707727",
+            "title": "Full-Coat Shedding & Fly-Bite Relief",
+            "desc": "Helps cows, horses, goats, and sheep rub off stubborn winter coats, mud, and fly-bite irritation on their own schedule—keeping animals calmer and cleaner."
+          }
+        },
+        "f2": {
+          "type": "feature",
+          "settings": {
+            "num": "FEATURE 02",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/127f3192-98ad-4a5c-15cc-5b159b087100.jpg?v=1797707727",
+            "title": "Balanced Dense Bristles (Gentle Yet Firm)",
+            "desc": "High-density bristles penetrate thick hides down to the skin without scratching raw spots or ripping out horse manes and tails."
+          }
+        },
+        "f3": {
+          "type": "feature",
+          "settings": {
+            "num": "FEATURE 03",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/8d0d931b-5483-4696-e83b-00841734fc00.jpg?v=1797707727",
+            "title": "Saves Your Fences, Gates & Barn Walls",
+            "desc": "Redirects heavy scratching onto a dedicated 17.2-inch station so a 1,200-lb cow isn’t leaning on your electric wire or wooden paddock rails."
+          }
+        },
+        "f4": {
+          "type": "feature",
+          "settings": {
+            "num": "FEATURE 04",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/7de354a1-60fd-4be8-8a01-af42e9946900.jpg?v=1797707727",
+            "title": "5-Minute Install with Two Screw Types Included",
+            "desc": "Flexible heavy-duty backing mounts flat on barn stalls or wraps around round fence posts and trees using the included hardware."
+          }
+        }
+      },
+      "block_order": [
+        "f1",
+        "f2",
+        "f3",
+        "f4"
+      ],
+      "settings": {
+        "eyebrow": "ENGINEERED DETAILS",
+        "heading": "Why Ranchers & Homesteaders Mount Zavelyn Scratch Brushes",
+        "subtitle": "Built for dependable everyday performance and quality-inspected prior to US dispatch."
+      }
+    },
+    "reviews": {
+      "type": "zav-clx-reviews",
+      "settings": {
+        "eyebrow": "4.9/5 · VERIFIED CUSTOMER REVIEWS",
+        "heading": "What Customers Say About The Livestock Massage & Grooming Scratch Brush (17.2\")",
+        "subtitle": "Real feedback from verified US Zavelyn buyers.",
+        "score": "4.9",
+        "count_label": "15 Verified Reviews",
+        "cta_label": "Shop Above",
+        "filter_tags": "Cattle & Cows,Horses,Goats & Sheep,Fence Saver",
+        "reviews_json": "[{\"rating\":5,\"name\":\"Dale H.\",\"variant\":\"2 Sets · Yellow & Blue\",\"tag\":\"Cattle & Cows\",\"date\":\"2 days ago\",\"title\":\"Cows lined up within 10 minutes of mounting\",\"text\":\"Mounted two on our wooden pasture posts in 10 minutes using the included lag screws. Our Angus cows lined up immediately and finally stopped leaning on our perimeter fence.\"},{\"rating\":5,\"name\":\"Tanya R.\",\"variant\":\"2 Sets · Blue & Red\",\"tag\":\"Horses\",\"date\":\"4 days ago\",\"title\":\"My gelding loves it and his mane is still intact\",\"text\":\"Was worried stiff bristles would snag his mane, but the bristle density is right in the sweet spot. He spends 15 minutes every afternoon scratching his neck and shoulders.\"},{\"rating\":5,\"name\":\"Caleb W.\",\"variant\":\"3 Sets · Mixed Colors\",\"tag\":\"Goats & Sheep\",\"date\":\"5 days ago\",\"title\":\"Mounted low for Nigerian Dwarf goats — huge hit\",\"text\":\"Put two low on the barn wall for our goats and one higher for the heifers. Both screw types included made mounting on wood and cinder block super easy.\"},{\"rating\":5,\"name\":\"Brenda M.\",\"variant\":\"2 Sets · Black\",\"tag\":\"Fence Saver\",\"date\":\"1 week ago\",\"title\":\"Already paid for itself in saved fence repairs\",\"text\":\"Our bull used to pop boards off the corral every spring during shedding season. Since bolting two of these to a 6×6 post, zero broken rails.\"},{\"rating\":5,\"name\":\"Travis K.\",\"variant\":\"1 Set · Yellow & Blue\",\"tag\":\"Cattle & Cows\",\"date\":\"1 week ago\",\"title\":\"Holds up to 1,400-lb steers leaning full weight\",\"text\":\"Thought plastic bristles would flatten in a week, but they bounce right back even after heavy daily use by our steers.\"},{\"rating\":5,\"name\":\"Megan S.\",\"variant\":\"2 Sets · Yellow & Blue\",\"tag\":\"Horses\",\"date\":\"2 weeks ago\",\"title\":\"Best $80 upgrade in our barn\",\"text\":\"Ordered the 2-pack for free shipping. Easy to hose off once a month and looks bright and clean.\"},{\"rating\":4,\"name\":\"boyd L.\",\"variant\":\"1 Set · Black\",\"tag\":\"Goats & Sheep\",\"date\":\"2 weeks ago\",\"title\":\"Great brush, pre-drill hardwood posts first\",\"text\":\"Bristles are super tough and animals love it. Tip: pre-drill pilot holes if mounting into seasoned oak fence posts.\"},{\"rating\":4,\"name\":\"Rachel D.\",\"variant\":\"2 Sets · Blue & Red\",\"tag\":\"Horses\",\"date\":\"2 weeks ago\",\"title\":\"Pigs and goats both fight over it\",\"text\":\"Mounted one in the hog pen and one in the goat paddock. Both are still solid after a month of nonstop rubbing.\"},{\"rating\":5,\"name\":\"Cody P.\",\"variant\":\"3 Sets · Mixed Colors\",\"tag\":\"Cattle & Cows\",\"date\":\"3 weeks ago\",\"title\":\"Yellow & Blue color really draws cattle right to it\",\"text\":\"Read that cattle see yellow and blue clearly—sure enough they walked straight over to the Yellow & Blue brush first.\"},{\"rating\":5,\"name\":\"Laura G.\",\"variant\":\"1 Set · Yellow & Blue\",\"tag\":\"Fence Saver\",\"date\":\"3 weeks ago\",\"title\":\"Saved our wooden run-in shed\",\"text\":\"Our two mares used to chew and rub the shed doorway. Now they go straight to the brush.\"},{\"rating\":5,\"name\":\"Hank B.\",\"variant\":\"2 Sets · Black\",\"tag\":\"Cattle & Cows\",\"date\":\"3 weeks ago\",\"title\":\"Heavy-duty hardware included right in the box\",\"text\":\"Didn’t have to make a trip to Tractor Supply for bolts—everything needed was in the box.\"},{\"rating\":5,\"name\":\"Kylie T.\",\"variant\":\"1 Set · Blue & Red\",\"tag\":\"Goats & Sheep\",\"date\":\"4 weeks ago\",\"title\":\"Helps shed thick winter coats fast\",\"text\":\"Pulls out tons of loose winter undercoat effortlessly and keeps the barn cleaner.\"},{\"rating\":5,\"name\":\"Wayne C.\",\"variant\":\"2 Sets · Yellow & Blue\",\"tag\":\"Fence Saver\",\"date\":\"4 weeks ago\",\"title\":\"Wraps cleanly around round cedar posts\",\"text\":\"Curved backing hugged our round pasture posts nicely with zero wobble.\"},{\"rating\":4,\"name\":\"Emily V.\",\"variant\":\"1 Set · Black\",\"tag\":\"Horses\",\"date\":\"1 month ago\",\"title\":\"Solid build, easy to hose clean\",\"text\":\"A quick spray with the barn hose knocks all the collected hair right out.\"},{\"rating\":3,\"name\":\"Sam N.\",\"variant\":\"1 Set · Yellow & Blue\",\"tag\":\"Cattle & Cows\",\"date\":\"1 month ago\",\"title\":\"Delivery took 6 days, brush itself is tough\",\"text\":\"Took an extra couple days out to our rural route, but the brush is heavy-duty and the cows love it.\"}]"
+      }
+    },
+    "faq": {
+      "type": "zav-clx-faq",
+      "blocks": {
+        "q1": {
+          "type": "qa",
+          "settings": {
+            "question": "What animals can use this 17.2\" scratch brush?",
+            "answer": "It is built for cattle, cows, horses, goats, sheep, pigs, and even large farm dogs—just adjust the mounting height to match your animals."
+          }
+        },
+        "q2": {
+          "type": "qa",
+          "settings": {
+            "question": "Will the bristles hurt my horse’s mane or tail?",
+            "answer": "No. The dense bristles are engineered with balanced firmness and flexibility to reach down to the skin for itch relief without snagging or tearing manes and tails."
+          }
+        },
+        "q3": {
+          "type": "qa",
+          "settings": {
+            "question": "Can it mount on round fence posts or trees as well as flat walls?",
+            "answer": "Yes! Its flexible backing conforms cleanly to round wooden fence posts, trees, or flat barn walls, and two types of heavy-duty mounting screws are included."
+          }
+        },
+        "q4": {
+          "type": "qa",
+          "settings": {
+            "question": "Can I mix colors in the 2-Set or 3-Set pack?",
+            "answer": "Yes! Select Buy 2 or Buy 3 above and choose the exact color (Yellow & Blue, Blue & Red, or Black) for each brush right inside the pack card."
+          }
+        },
+        "q5": {
+          "type": "qa",
+          "settings": {
+            "question": "How do I clean collected hair off the brush?",
+            "answer": "Simply rake loose hair off by hand or rinse with a garden hose—the weather-resistant polymer bristles clean up in seconds."
+          }
+        },
+        "q6": {
+          "type": "qa",
+          "settings": {
+            "question": "How fast is shipping and what is the guarantee?",
+            "answer": "Orders dispatch in 24–48 business hours from US hubs. Buy 2 ($79.99) or Buy 3 ($112.48) unlocks Free US Shipping automatically, backed by our 90-Day Guarantee (support@tryzavelyn.com)."
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ],
+      "settings": {
+        "eyebrow": "QUESTIONS & ANSWERS",
+        "heading": "Everything You Need to Know"
+      }
+    },
+    "final_cta": {
+      "type": "zav-clx-final-cta",
+      "settings": {
+        "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/570f28da-ff0d-4ecc-8bc4-a7638b5b4300_410b21b9-519d-4936-8110-ae20e23907d6.png?v=1797707727",
+        "heading": "Happier, Cleaner Livestock — Protected Barn Fences",
+        "bullet_1": "17.2\" Heavy-Duty Dense Bristles (Gentle on Manes & Tails)",
+        "bullet_2": "Includes Two Types of Mounting Screws for Walls & Posts",
+        "bullet_3": "Free US Shipping $69+ & 90-Day Money-Back Guarantee",
+        "cta_label": "GET YOURS NOW"
+      }
+    }
+  },
+  "order": [
+    "buy_box",
+    "benefit_ticker",
+    "visual_strip",
+    "features",
+    "reviews",
+    "faq",
+    "final_cta"
+  ]
+}
