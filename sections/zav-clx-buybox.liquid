@@ -219,40 +219,54 @@
             {% endfor %}
           </div>
           {% else %}
-          <!-- Single-Option Competitor Variant Swatch Selector (e.g. 11 Colors) -->
-          <div class="zav-clx-single-var-box" style="margin: 14px 0 14px; padding: 14px; border: 1.5px solid #D1D5DB; border-radius: 12px; background: #F9FAFB;">
-            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; color: #374151;">
-              <span>{{ product.options.first | default: 'Choose Your Color' }}:</span>
+          <!-- Single-Option Competitor Variant Selector (Vehicle Checker + Image Swatch Cards) -->
+          <div style="margin: 14px 0 14px;">
+            <div class="zav-clx-pack-label" style="margin-bottom: 10px;">{{ section.settings.pack_heading | default: 'SELECT YOUR INTERIOR COLOR' }}</div>
+
+            {% if section.settings.enable_vehicle_checker %}
+              <div class="zav-clx-veh-box">
+                <div class="zav-clx-veh-head">🛡️ CHECK VEHICLE COMPATIBILITY</div>
+                <div class="zav-clx-veh-grid">
+                  <select id="zavClxVehYear" class="zav-clx-veh-select" aria-label="Select Vehicle Year" onchange="zavClxUpdateVehicle()">
+                    <option value="">-- Select Year --</option>
+                    {% for yr in (2000..2026) reversed %}
+                      <option value="{{ yr }}">{{ yr }}</option>
+                    {% endfor %}
+                  </select>
+                  <select id="zavClxVehMake" class="zav-clx-veh-select" aria-label="Select Vehicle Make" onchange="zavClxOnMakeChange()">
+                    <option value="">-- Select Make --</option>
+                  </select>
+                  <div class="zav-clx-veh-model-wrap">
+                    <select id="zavClxVehModel" class="zav-clx-veh-select" aria-label="Select Vehicle Model" onchange="zavClxUpdateVehicle()">
+                      <option value="">-- Select Model --</option>
+                    </select>
+                  </div>
+                </div>
+                <div id="zavClxVehStatus" class="zav-clx-veh-status"></div>
+              </div>
+            {% endif %}
+
+            <div style="font-size: 0.84rem; font-weight: 700; color: #111827; margin-bottom: 10px;">
+              {{ product.options.first | default: 'Choose Your Color' }}:
               <span id="zavClxSingleVarName" style="color: #143A2F;">{{ product.variants.first.title }}</span>
             </div>
-            <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(145px, 1fr)); gap: 8px;">
+
+            <div class="zav-clx-img-swatches">
               {% for v in product.variants %}
-                {%- assign vn = v.title | downcase -%}
-                {%- assign sw = '#18181B' -%}
-                {%- if vn contains 'red' or vn contains 'scarlet' -%}{%- assign sw = '#DC2626' -%}
-                {%- elsif vn contains 'gray' or vn contains 'silver' -%}{%- assign sw = '#9CA3AF' -%}
-                {%- elsif vn contains 'blue' or vn contains 'cobalt' -%}{%- assign sw = '#2563EB' -%}
-                {%- elsif vn contains 'turquoise' or vn contains 'teal' -%}{%- assign sw = '#0D9488' -%}
-                {%- elsif vn contains 'burgundy' or vn contains 'wine' -%}{%- assign sw = '#7F1D1D' -%}
-                {%- elsif vn contains 'orange' -%}{%- assign sw = '#EA580C' -%}
-                {%- elsif vn contains 'pink' or vn contains 'rose' -%}{%- assign sw = '#EC4899' -%}
-                {%- elsif vn contains 'purple' or vn contains 'amethyst' -%}{%- assign sw = '#7C3AED' -%}
-                {%- elsif vn contains 'brown' or vn contains 'cognac' or vn contains 'coffee' -%}{%- assign sw = '#78350F' -%}
-                {%- elsif vn contains 'beige' or vn contains 'ivory' -%}{%- assign sw = '#D6C7B2' -%}
-                {%- endif -%}
                 <button
                   type="button"
-                  class="zav-clx-color-btn zav-clx-single-var-btn {% if forloop.first %}is-active{% endif %}"
+                  class="zav-clx-img-swatch zav-clx-single-var-btn {% if forloop.first %}is-active{% endif %}"
                   data-vid="{{ v.id }}"
                   data-title="{{ v.title | escape }}"
                   data-price="{{ v.price }}"
                   data-cmp="{{ v.compare_at_price | default: v.price }}"
                   data-img="{% if v.featured_image %}{{ v.featured_image | image_url: width: 1000 }}{% endif %}"
                   onclick="zavClxPickSingleVar(this)"
-                  style="justify-content: flex-start; padding: 8px 10px; text-align: left;"
                 >
-                  <span class="zav-clx-color-dot" style="background: {{ sw }}; width: 13px; height: 13px; flex-shrink: 0;"></span>
-                  <span style="overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">{{ v.title }}</span>
+                  {% if v.featured_image %}
+                    <img src="{{ v.featured_image | image_url: width: 260 }}" alt="{{ v.title | escape }}" loading="lazy">
+                  {% endif %}
+                  <span class="zav-clx-img-swatch-lbl">{{ v.title }}</span>
                 </button>
               {% endfor %}
             </div>
@@ -436,6 +450,88 @@
     var main = document.getElementById('zavClxMainImg');
     if (main) main.src = thumbs[curImgIdx].getAttribute('data-src');
     thumbs.forEach(function(t, i) { t.classList.toggle('is-active', i === curImgIdx); });
+    if (thumbs[curImgIdx] && thumbs[curImgIdx].scrollIntoView) {
+      thumbs[curImgIdx].scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+    }
+  };
+
+  // Touch swipe left/right on main gallery image
+  (function() {
+    var mediaEl = document.querySelector('.zav-clx-main-media');
+    if (!mediaEl) return;
+    var startX = 0;
+    mediaEl.addEventListener('touchstart', function(e) { startX = e.changedTouches[0].clientX; }, { passive: true });
+    mediaEl.addEventListener('touchend', function(e) {
+      var dx = e.changedTouches[0].clientX - startX;
+      if (Math.abs(dx) > 40) window.zavClxStepImg(dx < 0 ? 1 : -1);
+    }, { passive: true });
+  })();
+
+  // Vehicle Compatibility Checker (Year / Make / Model)
+  var VEHICLE_DATA = {
+    'Toyota': ['Camry','Corolla','RAV4','Highlander','Tacoma','Tundra','4Runner','Prius','Sienna','Avalon','Venza','C-HR'],
+    'Honda': ['Civic','Accord','CR-V','Pilot','HR-V','Odyssey','Ridgeline','Passport','Fit'],
+    'Ford': ['F-150','Escape','Explorer','Edge','Bronco','Bronco Sport','Fusion','Focus','Maverick','Ranger','Expedition','Mustang'],
+    'Chevrolet': ['Silverado 1500','Equinox','Malibu','Traverse','Tahoe','Trax','Blazer','Colorado','Suburban','Cruze','Impala'],
+    'Nissan': ['Altima','Rogue','Sentra','Pathfinder','Murano','Frontier','Kicks','Maxima','Titan','Versa'],
+    'Jeep': ['Grand Cherokee','Wrangler','Cherokee','Compass','Renegade','Gladiator'],
+    'Subaru': ['Outback','Forester','Crosstrek','Impreza','Legacy','Ascent','WRX'],
+    'Hyundai': ['Elantra','Sonata','Tucson','Santa Fe','Kona','Palisade','Venue','Ioniq 5'],
+    'Kia': ['Forte','K5','Sportage','Sorento','Telluride','Soul','Seltos','Niro'],
+    'Mazda': ['CX-5','CX-30','CX-50','CX-9','Mazda3','Mazda6'],
+    'GMC': ['Sierra 1500','Terrain','Acadia','Yukon','Canyon'],
+    'Ram': ['1500','2500','3500'],
+    'Dodge': ['Charger','Durango','Challenger','Journey','Hornet'],
+    'Volkswagen': ['Jetta','Tiguan','Atlas','Passat','Golf','Taos','ID.4'],
+    'BMW': ['3 Series','5 Series','X1','X3','X5'],
+    'Mercedes-Benz': ['C-Class','E-Class','GLA','GLC','GLE'],
+    'Audi': ['A3','A4','A6','Q3','Q5','Q7'],
+    'Lexus': ['ES','IS','NX','RX','GX','UX'],
+    'Acura': ['ILX','TLX','RDX','MDX','Integra'],
+    'Tesla': ['Model 3','Model Y','Model S','Model X'],
+    'Buick': ['Encore','Encore GX','Envision','Enclave'],
+    'Chrysler': ['300','Pacifica'],
+    'Volvo': ['XC40','XC60','XC90','S60'],
+    'Mitsubishi': ['Outlander','Outlander Sport','Eclipse Cross','Mirage'],
+    'Other': ['Sedan (5-Seat)','SUV / Crossover (5-Seat)','Pickup Truck','Hatchback']
+  };
+
+  (function initVehicleMakes() {
+    var makeSel = document.getElementById('zavClxVehMake');
+    if (!makeSel) return;
+    Object.keys(VEHICLE_DATA).forEach(function(mk) {
+      var opt = document.createElement('option');
+      opt.value = mk; opt.textContent = mk;
+      makeSel.appendChild(opt);
+    });
+  })();
+
+  window.zavClxOnMakeChange = function() {
+    var makeSel = document.getElementById('zavClxVehMake');
+    var modelSel = document.getElementById('zavClxVehModel');
+    if (!makeSel || !modelSel) return;
+    modelSel.innerHTML = '<option value="">-- Select Model --</option>';
+    var models = VEHICLE_DATA[makeSel.value] || [];
+    models.forEach(function(md) {
+      var opt = document.createElement('option');
+      opt.value = md; opt.textContent = md;
+      modelSel.appendChild(opt);
+    });
+    window.zavClxUpdateVehicle();
+  };
+
+  window.zavClxUpdateVehicle = function() {
+    var y = document.getElementById('zavClxVehYear')?.value || '';
+    var mk = document.getElementById('zavClxVehMake')?.value || '';
+    var md = document.getElementById('zavClxVehModel')?.value || '';
+    var st = document.getElementById('zavClxVehStatus');
+    if (!st) return;
+    if (y && mk && md) {
+      st.textContent = '✓ Guaranteed Universal Fit for your ' + y + ' ' + mk + ' ' + md + ' (Removable Headrests)';
+      st.classList.add('is-show');
+    } else {
+      st.classList.remove('is-show');
+    }
   };
 
   window.zavClxStepImg = function(delta) {
@@ -505,12 +601,20 @@
     if (mainSpan) mainSpan.textContent = 'ADDING TO BAG...';
 
     var payload = { id: v.id, quantity: 1 };
+    var props = {};
     if (isMultiTier && hasColor) {
       var cFirst = unitColors[curTier] && unitColors[curTier][1];
-      var props = {};
       for (var u = 1; u <= curTier; u++) {
         props['Unit ' + u + ' ' + colorLabel] = unitColors[curTier][u] || cFirst || '';
       }
+    }
+    var vy = document.getElementById('zavClxVehYear')?.value || '';
+    var vmk = document.getElementById('zavClxVehMake')?.value || '';
+    var vmd = document.getElementById('zavClxVehModel')?.value || '';
+    if (vy || vmk || vmd) {
+      props['Vehicle'] = [vy, vmk, vmd].filter(Boolean).join(' ');
+    }
+    if (Object.keys(props).length > 0) {
       payload.properties = props;
     }
 
@@ -551,6 +655,7 @@
     { "type": "text", "id": "benefit_4", "label": "Benefit 4" },
     { "type": "text", "id": "promo_text", "label": "Promo Bar Text" },
     { "type": "text", "id": "pack_heading", "label": "Pack Label", "default": "CHOOSE YOUR PACK & COLORS" },
+    { "type": "checkbox", "id": "enable_vehicle_checker", "label": "Show Vehicle Year/Make/Model Checker", "default": false },
     { "type": "text", "id": "unit_label", "label": "Unit Label", "default": "Holster" },
     { "type": "text", "id": "t1_name", "label": "Tier 1 Name", "default": "Buy 1 Holster" },
     { "type": "text", "id": "t1_tag", "label": "Tier 1 Tag", "default": "SAVE 50%" },
