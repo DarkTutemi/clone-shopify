@@ -50,7 +50,12 @@
               src="{{ product.featured_image | image_url: width: 1000 }}"
               alt="{{ product.title | escape }}"
               loading="eager"
+              style="cursor: zoom-in;"
+              onclick="zavClxOpenZoom()"
             >
+            <button type="button" class="zav-clx-zoom-badge" onclick="zavClxOpenZoom()" aria-label="Zoom image">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </button>
             {% if product.images.size > 1 %}
               <button type="button" class="zav-clx-gal-nav zav-clx-gal-prev" onclick="zavClxStepImg(-1)" aria-label="Previous image">‹</button>
               <button type="button" class="zav-clx-gal-nav zav-clx-gal-next" onclick="zavClxStepImg(1)" aria-label="Next image">›</button>
@@ -211,7 +216,7 @@
 
           <button type="button" class="zav-clx-cta-btn" id="zavClxAtcBtn" onclick="zavClxAddToCart()">
             <span class="zav-clx-cta-main" id="zavClxCtaMain">🛍️ GET YOURS NOW · {{ p1 | money }}</span>
-            <span class="zav-clx-cta-sub">FREE US SHIPPING $69+ · 90-DAY MONEY-BACK GUARANTEE</span>
+            <span class="zav-clx-cta-sub" id="zavClxCtaSub">{% if p1 >= 6900 %}FREE US SHIPPING UNLOCKED{% else %}FREE US SHIPPING $69+{% endif %} · 90-DAY MONEY-BACK GUARANTEE</span>
           </button>
 
           <!-- Official Shopify Payment Icons -->
@@ -285,6 +290,28 @@
       </div>
     </div>
   </section>
+
+  <!-- Sticky Add-to-Cart Dock (Mobile & Desktop) -->
+  <div class="zav-clx-sticky" id="zavClxStickyBar" role="region" aria-label="Quick Add to Cart">
+    <div class="zav-clx-sticky-inner">
+      <div class="zav-clx-sticky-left">
+        <img class="zav-clx-sticky-thumb" src="{{ product.featured_image | image_url: width: 140 }}" alt="{{ product.title | escape }}">
+        <div style="min-width:0;">
+          <div class="zav-clx-sticky-title">{{ section.settings.title | default: product.title }}</div>
+          <div class="zav-clx-sticky-meta" id="zavClxStickyMeta">{{ section.settings.t1_name | default: 'Buy 1' }} · {{ p1 | money }}</div>
+        </div>
+      </div>
+      <button type="button" class="zav-clx-sticky-btn" id="zavClxStickyBtn" onclick="zavClxAddToCart()">
+        GET YOURS
+      </button>
+    </div>
+  </div>
+
+  <!-- Lightbox Zoom Modal -->
+  <div class="zav-clx-lightbox" id="zavClxLightbox" onclick="zavClxCloseZoom()">
+    <button type="button" class="zav-clx-lightbox-close" onclick="zavClxCloseZoom()" aria-label="Close zoom">×</button>
+    <img class="zav-clx-lightbox-img" id="zavClxLightboxImg" src="" alt="{{ product.title | escape }}" onclick="event.stopPropagation()">
+  </div>
 </div>
 
 <script>
@@ -328,11 +355,50 @@
     var cEl = document.getElementById('zavClxHeaderCmp');
     var sEl = document.getElementById('zavClxSavingsBar');
     var ctaEl = document.getElementById('zavClxCtaMain');
+    var subEl = document.getElementById('zavClxCtaSub');
+    var stickyMeta = document.getElementById('zavClxStickyMeta');
     if (pEl) pEl.textContent = fmtMoney(v.price);
     if (cEl && v.compare_at_price) cEl.textContent = fmtMoney(v.compare_at_price);
     var saved = Math.max(0, (v.compare_at_price || v.price) - v.price);
     if (sEl) sEl.textContent = 'You save ' + fmtMoney(saved) + ' on this order';
     if (ctaEl) ctaEl.textContent = '🛍️ GET YOURS NOW · ' + fmtMoney(v.price);
+    if (subEl) {
+      subEl.textContent = (v.price >= 6900 ? 'FREE US SHIPPING UNLOCKED' : 'FREE US SHIPPING $69+') + ' · 90-DAY MONEY-BACK GUARANTEE';
+    }
+    var activePack = document.querySelector('.zav-clx-pack[data-tier="' + curTier + '"] .zav-clx-pack-name');
+    if (stickyMeta) {
+      stickyMeta.textContent = (activePack ? activePack.textContent.trim() : ('Pack ' + curTier)) + ' · ' + fmtMoney(v.price);
+    }
+  }
+
+  window.zavClxOpenZoom = function() {
+    var main = document.getElementById('zavClxMainImg');
+    var lb = document.getElementById('zavClxLightbox');
+    var lbImg = document.getElementById('zavClxLightboxImg');
+    if (main && lb && lbImg) {
+      lbImg.src = main.src;
+      lb.classList.add('is-open');
+    }
+  };
+  window.zavClxCloseZoom = function() {
+    var lb = document.getElementById('zavClxLightbox');
+    if (lb) lb.classList.remove('is-open');
+  };
+
+  // Sticky Add-to-Cart IntersectionObserver
+  var atcBtnEl = document.getElementById('zavClxAtcBtn');
+  var stickyBarEl = document.getElementById('zavClxStickyBar');
+  if (atcBtnEl && stickyBarEl && 'IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries) {
+      entries.forEach(function(e) {
+        if (!e.isIntersecting && e.boundingClientRect.top < 0) {
+          stickyBarEl.classList.add('is-visible');
+        } else {
+          stickyBarEl.classList.remove('is-visible');
+        }
+      });
+    }, { threshold: 0 });
+    io.observe(atcBtnEl);
   }
 
   window.zavClxSetImg = function(idx) {

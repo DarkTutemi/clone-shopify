@@ -1,289 +1,224 @@
 {
   "sections": {
-    "main": {
-      "type": "zvhc-pdp-main",
+    "buy_box": {
+      "type": "zav-clx-buybox",
       "settings": {
-        "tp_rating": "4.8",
-        "tp_reviews": "1,240",
-        "eyebrow": "✦ ZAVELYN AUTO / DIY ESSENTIALS • BUILT FOR US HOMES & GARAGES",
-        "short_title": "Zavelyn Cordless Plastic Repair Welding Kit (Car Bumper & Plastic)",
-        "spec_label": "Auto / DIY · Heavy-Duty Edition",
-        "subtitle": "FEATURES Cordless freedom for anywhere repairs: Break free from power outlets and tangled cords. This cordless plastic welder delivers true portability for garage, roadside, or backyard fixes. Effortlessly.",
+        "eyebrow": "ZAVELYN DIRECT · AUTO / DIY",
+        "rating_text": "4.8/5 · 1,240+ Verified US Reviews",
+        "title": "Zavelyn Cordless Plastic Repair Welding Kit (Car Bumper & Plastic)",
+        "submeta": "Auto / DIY · Quality-Inspected & Ready to Ship",
+        "intro": "Cordless freedom for anywhere repairs: Break free from power outlets and tangled cords. This cordless plastic welder delivers true portability for garage, roadside, or backyard fixes. Effortlessly.",
         "benefit_1": "Engineered for real-world auto / diy jobs — saves time and avoids costly service calls",
         "benefit_2": "Heavy-duty, quality-inspected construction designed for long-term durability and fast everyday setup",
-        "benefit_3": "Dispatched fast from US fulfillment hubs with Free Standard US Shipping on orders $69+ & 90-Day Guarantee",
-        "container_unit": "Kit",
-        "enable_subscription_tabs": false,
-        "tier1_title": "1 Kit (Standard Pack)",
-        "tier1_title_mobile": "1 Kit",
-        "tier1_badge": "Standard",
-        "tier1_sub": "1× Cordless Plastic Repair Welding Kit (Car Bumper & Plastic) · Complete Ready-to-Use Pack",
-        "tier2_top_badge": "MOST POPULAR",
-        "tier2_title": "2 Kits (Save 15%)",
-        "tier2_title_mobile": "2 Kits · Save 15%",
-        "tier2_badge": "Save 15%",
-        "tier2_sub": "2× Cordless Plastic Repair Welding Kit (Car Bumper & Plastic) · Keep one at home & one in your vehicle or gift a second",
-        "tier3_top_badge": "BEST VALUE",
-        "tier3_title": "3 Kits (Save 25%)",
-        "tier3_title_mobile": "3 Kits · Save 25%",
-        "tier3_badge": "Save 25%",
-        "tier3_extra_pill": "SAVE 25%",
-        "tier3_mobile_badge": "3 Kits",
-        "tier3_sub": "3× Cordless Plastic Repair Welding Kit (Car Bumper & Plastic) · Maximum Family & Workshop Value Bundle",
-        "cta_text": "ADD TO CART",
-        "enable_upsell": false,
-        "show_haircare_trust_row": false,
-        "trust_1": "HEAVY-DUTY QUALITY",
-        "trust_2": "TRACKED US DELIVERY",
-        "trust_3": "90-DAY GUARANTEE",
-        "guarantee_heading": "90-DAY SATISFACTION GUARANTEE",
-        "guarantee_text": "Try the Zavelyn Cordless Plastic Repair Welding Kit (Car Bumper & Plastic) risk-free for 90 days. If it does not perform as expected, email support@tryzavelyn.com with your order number for a hassle-free refund.",
+        "benefit_3": "Fast, intuitive setup right out of the box — no complicated assembly required",
+        "benefit_4": "Dispatched fast from US fulfillment hubs with Free Standard US Shipping on orders $69+ & 90-Day Guarantee",
+        "promo_text": "Factory Direct Savings · Buy 2 Save Extra 15% · Buy 3 Save Extra 25%",
+        "pack_heading": "CHOOSE YOUR BUNDLE & SAVE",
+        "unit_label": "Kit",
+        "t1_name": "Buy 1 Kit",
+        "t1_tag": "STANDARD",
+        "t1_desc": "1× Cordless Plastic Repair Welding Kit (Car Bumper & Plastic) · Complete Ready-to-Use Pack",
+        "t2_name": "Buy 2 Kits",
+        "t2_tag": "EXTRA 15% OFF",
+        "t2_desc": "2× Cordless Plastic Repair Welding Kit (Car Bumper & Plastic) · Keep one at home & a spare or gift",
+        "t3_name": "Buy 3 Kits",
+        "t3_tag": "EXTRA 25% OFF",
+        "t3_desc": "3× Cordless Plastic Repair Welding Kit (Car Bumper & Plastic) · Maximum Family & Workshop Value Bundle",
+        "quote_img_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/saker_77efa630-b6cf-4d33-8c13-adcc57221283.jpg?v=1797616454",
+        "quote_text": "Backed into a low concrete post and split my rear bumper cover six inches. Body shop quoted $680 for a replacement. Heated up five wave staples from the back side with this cordless welder and the crack is rock solid—paid for itself ten times over.",
+        "quote_author": "Trevor W. · Phoenix, AZ",
         "acc_1_title": "How to Use & Quick Setup",
-        "how_to_text": "Unbox your Zavelyn Cordless Plastic Repair Welding Kit (Car Bumper & Plastic), inspect all included accessories, and follow the quick-start guide included in the package. Designed for fast, intuitive operation right out of the box.",
-        "safety_text": "Use strictly as intended. Store in a dry, cool place away from children when not in use. Inspect before each operation.",
+        "acc_1_body": "Unbox your Zavelyn Cordless Plastic Repair Welding Kit (Car Bumper & Plastic), inspect all included accessories, and follow the quick-start guide included in the package. Designed for fast, intuitive operation right out of the box. Use strictly as intended. Store in a dry, cool place away from children when not in use. Inspect before each operation.",
         "acc_2_title": "Specifications & What’s Included",
-        "inci_text": "Package Includes: Zavelyn Cordless Plastic Repair Welding Kit (Car Bumper & Plastic) + standard factory accessories & user manual. Quality-inspected prior to US dispatch. Category: Auto / DIY.",
-        "acc_3_title": "90-Day Satisfaction Guarantee & Easy Returns",
-        "show_doctor_card": false,
-        "countdown_enabled": false,
-        "campaign_badge": "ZAVELYN DIRECT VALUE",
-        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69",
-        "show_featured_review": true,
-        "featured_review_quote": "Backed into a low concrete post and split my rear bumper cover six inches. Body shop quoted $680 for a replacement. Heated up five wave staples from the back side with this cordless welder and the crack is rock solid—paid for itself ten times over.",
-        "featured_review_author": "Trevor W.",
-        "featured_review_initials": "TW",
-        "featured_review_location": "Phoenix, AZ",
-        "featured_review_badge": "Verified Buyer · Bumper Repair"
+        "acc_2_body": "Package Includes: Zavelyn Cordless Plastic Repair Welding Kit (Car Bumper & Plastic) + standard factory accessories & user manual. Quality-inspected prior to US dispatch. Category: Auto / DIY.",
+        "acc_3_title": "Free US Shipping $69+ & 90-Day Guarantee",
+        "acc_3_body": "Try the Zavelyn Cordless Plastic Repair Welding Kit (Car Bumper & Plastic) risk-free for 90 days. If it does not perform as expected, email support@tryzavelyn.com with your order number for a hassle-free refund."
       }
     },
-    "before_after": {
-      "type": "zvhc-pdp-before-after",
+    "benefit_ticker": {
+      "type": "zav-clx-ticker",
       "blocks": {
-        "phase_1": {
-          "type": "phase",
+        "b1": {
+          "type": "item",
           "settings": {
-            "badge": "STEP 01",
-            "time": "OUT OF THE BOX",
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/5_2db0a430-deba-4d82-8d11-5d2404fa5df3.jpg?v=1797616454",
-            "title": "Zero-Hassle Setup",
-            "desc": "Open the box and get ready in under a minute. The Cordless Plastic Repair Welding Kit (Car Bumper & Plastic) is engineered so you can start working immediately without complicated assembly or specialty tools.",
-            "milestone": "Ready to use in seconds"
+            "text": "HEAVY-DUTY QUALITY INSPECTED"
           }
         },
-        "phase_2": {
-          "type": "phase",
+        "b2": {
+          "type": "item",
           "settings": {
-            "badge": "STEP 02",
-            "time": "IN ACTION",
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/6_451ab559-dd6b-4f82-b7c2-99ef88d8a0d9.jpg?v=1797616454",
-            "title": "Fast, Reliable Performance",
-            "desc": "Built to handle tough auto / diy tasks smoothly and safely — saving you hours of manual effort and avoiding expensive technician or shop bills.",
-            "milestone": "Pro-grade results at home"
+            "text": "FAST 24–48H US DISPATCH"
           }
         },
-        "phase_3": {
-          "type": "phase",
+        "b3": {
+          "type": "item",
           "settings": {
-            "badge": "STEP 03",
-            "time": "LONG-TERM VALUE",
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/7_c5ff47f8-0122-45af-b178-0a4d101c909f.jpg?v=1797616454",
-            "title": "Compact Storage & Repeat Durability",
-            "desc": "When the job is done, pack it away neatly in your trunk, garage, or utility closet. Rugged materials keep it ready for the next season or emergency.",
-            "milestone": "Built for years of use"
+            "text": "FREE STANDARD US SHIPPING $69+"
+          }
+        },
+        "b4": {
+          "type": "item",
+          "settings": {
+            "text": "90-DAY MONEY-BACK GUARANTEE"
+          }
+        },
+        "b5": {
+          "type": "item",
+          "settings": {
+            "text": "SAVE UP TO 25% ON BUNDLES"
+          }
+        },
+        "b6": {
+          "type": "item",
+          "settings": {
+            "text": "256-BIT ENCRYPTED CHECKOUT"
           }
         }
       },
       "block_order": [
-        "phase_1",
-        "phase_2",
-        "phase_3"
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6"
       ],
-      "settings": {
-        "eyebrow": "✦ DESIGNED FOR REAL AUTO / DIY JOBS",
-        "title": "Why Homeowners & Drivers Upgrade To Zavelyn Cordless Plastic Repair Welding Kit (Car Bumper & Plastic)",
-        "subtitle": "Engineered for practical speed, durability, and zero-guesswork reliability.",
-        "cta_label": "SELECT MY PACK →"
-      }
+      "settings": {}
     },
-    "vs_drugstore": {
-      "type": "zvhc-pdp-vs-drugstore",
+    "visual_strip": {
+      "type": "zav-clx-visual-strip",
       "blocks": {
-        "row_1": {
-          "type": "row",
+        "v1": {
+          "type": "card",
           "settings": {
-            "label": "BUILD QUALITY",
-            "brand_text": "Heavy-duty, quality-inspected Zavelyn hardware",
-            "competitor_text": "Thin generic plastics that crack under load"
-          }
-        },
-        "row_2": {
-          "type": "row",
-          "settings": {
-            "label": "SETUP & EASE OF USE",
-            "brand_text": "Intuitive out-of-the-box design for solo use",
-            "competitor_text": "Bulky, awkward setup requiring extra tools"
-          }
-        },
-        "row_3": {
-          "type": "row",
-          "settings": {
-            "label": "COST SAVINGS",
-            "brand_text": "Pays for itself on the very first DIY job",
-            "competitor_text": "Repeated $100+ shop or service fees"
-          }
-        },
-        "row_4": {
-          "type": "row",
-          "settings": {
-            "label": "SUPPORT & GUARANTEE",
-            "brand_text": "90-Day Satisfaction Guarantee + US Tracked Delivery",
-            "competitor_text": "No warranty or unresponsive overseas sellers"
-          }
-        }
-      },
-      "block_order": [
-        "row_1",
-        "row_2",
-        "row_3",
-        "row_4"
-      ],
-      "settings": {
-        "eyebrow": "✦ THE ZAVELYN DIFFERENCE",
-        "title": "Zavelyn Cordless Plastic Repair Welding Kit (Car Bumper & Plastic) vs. Generic Alternatives",
-        "subtitle": "Stop wasting money on flimsy gadgets that fail the moment you actually need them.",
-        "col1_label": "KEY FACTOR",
-        "brand_title": "ZAVELYN OFFICIAL",
-        "brand_sub": "Quality-inspected & guaranteed",
-        "competitor_title": "GENERIC ALTERNATIVES",
-        "competitor_sub": "Unverified cheap knockoffs",
-        "cta_label": "UPGRADE TO ZAVELYN →"
-      }
-    },
-    "how_it_works": {
-      "type": "zvhc-pdp-how-it-works",
-      "blocks": {
-        "step_1": {
-          "type": "step",
-          "settings": {
-            "step_num": "01",
-            "phase_badge": "UNBOX & PREP",
             "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/saker_77efa630-b6cf-4d33-8c13-adcc57221283.jpg?v=1797616454",
-            "title": "Inspect & Position",
-            "desc": "Remove the Cordless Plastic Repair Welding Kit (Car Bumper & Plastic) from its protective packaging and confirm all parts are seated securely before starting.",
-            "pro_tip": "Keep the compact kit in your garage, trunk, or utility bag so it is always within reach."
+            "caption": "Built for everyday reliability"
           }
         },
-        "step_2": {
-          "type": "step",
+        "v2": {
+          "type": "card",
           "settings": {
-            "step_num": "02",
-            "phase_badge": "CONNECT / SET",
             "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/5_2db0a430-deba-4d82-8d11-5d2404fa5df3.jpg?v=1797616454",
-            "title": "Lock Into Place",
-            "desc": "Attach or position the unit cleanly onto your target surface or workspace following the included guide.",
-            "pro_tip": "Takes less than 60 seconds with zero complicated tools required."
+            "caption": "Fast, intuitive setup in minutes"
           }
         },
-        "step_3": {
-          "type": "step",
+        "v3": {
+          "type": "card",
           "settings": {
-            "step_num": "03",
-            "phase_badge": "OPERATE",
             "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/6_451ab559-dd6b-4f82-b7c2-99ef88d8a0d9.jpg?v=1797616454",
-            "title": "Get The Job Done Fast",
-            "desc": "Activate or apply steady, controlled motion — letting the Cordless Plastic Repair Welding Kit (Car Bumper & Plastic) handle the heavy lifting cleanly and efficiently.",
-            "pro_tip": "Engineered for comfortable single-person operation."
+            "caption": "Heavy-duty, quality-inspected materials"
           }
         },
-        "step_4": {
-          "type": "step",
+        "v4": {
+          "type": "card",
           "settings": {
-            "step_num": "04",
-            "phase_badge": "STORE CLEAN",
             "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/7_c5ff47f8-0122-45af-b178-0a4d101c909f.jpg?v=1797616454",
-            "title": "Wipe Down & Store",
-            "desc": "After finishing, wipe off any dust or debris and store neatly in its compact footprint until next time.",
-            "pro_tip": "Order the 2-Pack or 3-Pack to keep one in each vehicle or gift to family."
+            "caption": "Compact, practical & ready to store"
           }
         }
       },
       "block_order": [
-        "step_1",
-        "step_2",
-        "step_3",
-        "step_4"
+        "v1",
+        "v2",
+        "v3",
+        "v4"
       ],
       "settings": {
-        "eyebrow": "✦ SIMPLE 4-STEP OPERATION",
-        "title": "How To Use The Zavelyn Cordless Plastic Repair Welding Kit (Car Bumper & Plastic)",
-        "subtitle": "Built so anyone can achieve clean, reliable results on the very first try."
+        "eyebrow": "BUILT FOR REAL-WORLD USE",
+        "heading": "See The Cordless Plastic Repair Welding Kit (Car Bumper & Plastic) In Action"
       }
     },
-    "harvest_origin": {
-      "type": "zvhc-pdp-harvest-origin",
+    "features": {
+      "type": "zav-clx-features",
       "blocks": {
-        "pillar_1": {
-          "type": "pillar",
+        "f1": {
+          "type": "feature",
           "settings": {
-            "icon": "🛡️",
-            "title": "Quality-Inspected Materials",
-            "desc": "Every unit is inspected for structural durability, clean finish, and reliable function before leaving our fulfillment center."
+            "num": "FEATURE 01",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/5_2db0a430-deba-4d82-8d11-5d2404fa5df3.jpg?v=1797616454",
+            "title": "Inspect & Position",
+            "desc": "Remove the Cordless Plastic Repair Welding Kit (Car Bumper & Plastic) from its protective packaging and confirm all parts are seated securely before starting."
           }
         },
-        "pillar_2": {
-          "type": "pillar",
+        "f2": {
+          "type": "feature",
           "settings": {
-            "icon": "⚡",
-            "title": "Practical Everyday Engineering",
-            "desc": "Designed around real US homeowner, garage, and road-trip needs — no gimmicks, just dependable utility."
+            "num": "FEATURE 02",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/6_451ab559-dd6b-4f82-b7c2-99ef88d8a0d9.jpg?v=1797616454",
+            "title": "Lock Into Place",
+            "desc": "Attach or position the unit cleanly onto your target surface or workspace following the included guide."
           }
         },
-        "pillar_3": {
-          "type": "pillar",
+        "f3": {
+          "type": "feature",
           "settings": {
-            "icon": "📦",
-            "title": "Protected Packaging & Fast US Delivery",
-            "desc": "Packed in protective transit cartons with full carrier tracking and Free Standard US Shipping on eligible orders $69+."
+            "num": "FEATURE 03",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/7_c5ff47f8-0122-45af-b178-0a4d101c909f.jpg?v=1797616454",
+            "title": "Get The Job Done Fast",
+            "desc": "Activate or apply steady, controlled motion — letting the Cordless Plastic Repair Welding Kit (Car Bumper & Plastic) handle the heavy lifting cleanly and efficiently."
+          }
+        },
+        "f4": {
+          "type": "feature",
+          "settings": {
+            "num": "FEATURE 04",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/8_48a0b108-2c2d-4117-9bad-8f806bc01e7c.jpg?v=1797616454",
+            "title": "Wipe Down & Store",
+            "desc": "After finishing, wipe off any dust or debris and store neatly in its compact footprint until next time."
           }
         }
       },
       "block_order": [
-        "pillar_1",
-        "pillar_2",
-        "pillar_3"
+        "f1",
+        "f2",
+        "f3",
+        "f4"
       ],
       "settings": {
-        "eyebrow": "ZAVELYN QUALITY STANDARD",
-        "title": "Built To Last. Backed By Real Support.",
-        "subtitle": "Every Zavelyn product is selected for practical performance and backed by our responsive US customer care team."
+        "eyebrow": "ENGINEERED DETAILS",
+        "heading": "Why US Customers Switch to the Zavelyn Cordless Plastic Repair Welding Kit (Car Bumper & Plastic)",
+        "subtitle": "Every component is inspected for durability, speed, and everyday convenience right out of the box."
+      }
+    },
+    "reviews": {
+      "type": "zav-clx-reviews",
+      "settings": {
+        "eyebrow": "4.8/5 · VERIFIED CUSTOMER REVIEWS",
+        "heading": "What Customers Say About The Cordless Plastic Repair Welding Kit (Car Bumper & Plastic)",
+        "subtitle": "Real feedback from verified US buyers using the Zavelyn Cordless Plastic Repair Welding Kit (Car Bumper & Plastic).",
+        "score": "4.8",
+        "count_label": "15 Verified Reviews",
+        "cta_label": "Shop Cordless Plastic Repair We",
+        "filter_tags": "Build Quality,Easy Setup,Everyday Use,Fast Shipping",
+        "reviews_json": "[{\"rating\":5,\"name\":\"Stephanie D.\",\"variant\":\"Portland, OR\",\"tag\":\"Build Quality\",\"date\":\"2 days ago\",\"photo\":\"https://cdn.shopify.com/s/files/1/0826/2483/9865/files/saker_77efa630-b6cf-4d33-8c13-adcc57221283.jpg?v=1797616454\",\"title\":\"Paid for itself on the very first use\",\"text\":\"Bought the Zavelyn Cordless Plastic Welding Kit specifically for mending a 6-inch split in my rear bumper cover and a cracked mower shroud. I inserted a wave hot staple, held the trigger for three seconds, sank it flush into the backside of the crack, and snipped the legs clean. Honestly saved me a $650 body shop bumper replacement quote right out of the gate.\"},{\"rating\":5,\"name\":\"Andrew V.\",\"variant\":\"Kansas City, MO\",\"tag\":\"Easy Setup\",\"date\":\"4 days ago\",\"photo\":\"https://cdn.shopify.com/s/files/1/0826/2483/9865/files/5_2db0a430-deba-4d82-8d11-5d2404fa5df3.jpg?v=1797616454\",\"title\":\"Way sturdier than I expected\",\"text\":\"You never really know ordering online these days, but the build quality on this Cordless Plastic Welding Kit feels solid in your hands. No flimsy wobble, came packed well, and worked on the first try.\"},{\"rating\":5,\"name\":\"Robert H.\",\"variant\":\"Dallas, TX\",\"tag\":\"Everyday Use\",\"date\":\"5 days ago\",\"title\":\"Grabbed the 2-pack so I could gift one\",\"text\":\"Picked up two—kept one for myself and gave the second to my neighbor who flips used ATVs and lawn equipment. Both arrived within four days with full tracking and we have already put them to work.\"},{\"rating\":5,\"name\":\"Jennifer M.\",\"variant\":\"Charlotte, NC\",\"tag\":\"Fast Shipping\",\"date\":\"1 week ago\",\"title\":\"Super intuitive, zero frustration\",\"text\":\"I am not a professional by any means, and I had this Cordless Plastic Welding Kit set up and running in under two minutes. Having something this straightforward for mending a 6-inch split in my rear bumper cover and a cracked mower shroud is a relief.\"},{\"rating\":5,\"name\":\"Michael B.\",\"variant\":\"Columbus, OH\",\"tag\":\"Build Quality\",\"date\":\"1 week ago\",\"title\":\"Does exactly what it claims\",\"text\":\"No gimmicks here. I inserted a wave hot staple, held the trigger for three seconds, sank it flush into the backside of the crack, and snipped the legs clean. Cut the whole job down to a fraction of the usual time and packed away cleanly afterward.\"},{\"rating\":5,\"name\":\"Sarah K.\",\"variant\":\"Denver, CO\",\"tag\":\"Easy Setup\",\"date\":\"2 weeks ago\",\"title\":\"Fast US shipping and solid hardware\",\"text\":\"Ordered on Tuesday night and it was on my porch Friday afternoon. Used the Cordless Plastic Welding Kit all weekend and it didn’t miss a beat. Definitely worth every penny.\"},{\"rating\":5,\"name\":\"William T.\",\"variant\":\"Phoenix, AZ\",\"tag\":\"Everyday Use\",\"date\":\"2 weeks ago\",\"title\":\"Replaced a cheap knockoff with this\",\"text\":\"My old generic version broke after two uses. This Zavelyn Cordless Plastic Welding Kit is night and day heavier duty—tighter tolerances, better materials, and feels built for years.\"},{\"rating\":5,\"name\":\"Ashley R.\",\"variant\":\"Atlanta, GA\",\"tag\":\"Fast Shipping\",\"date\":\"3 weeks ago\",\"title\":\"Saved me a huge headache\",\"text\":\"Used to dread mending a 6-inch split in my rear bumper cover and a cracked mower shroud. Now it takes a few minutes and I don’t have to call anyone for help or pay a $650 body shop bumper replacement quote. Wish I had found this sooner.\"},{\"rating\":5,\"name\":\"James P.\",\"variant\":\"Nashville, TN\",\"tag\":\"Build Quality\",\"date\":\"3 weeks ago\",\"title\":\"Compact enough to keep handy\",\"text\":\"Love that it doesn’t eat up half my storage space. Tucks away neatly until needed, and whenever a job pops up it’s ready to go immediately.\"},{\"rating\":5,\"name\":\"Christopher L.\",\"variant\":\"Pittsburgh, PA\",\"tag\":\"Easy Setup\",\"date\":\"4 weeks ago\",\"title\":\"Ordered a third one for the family\",\"text\":\"After my neighbor borrowed my Cordless Plastic Welding Kit for ten minutes he immediately asked for the link. Ended up coming back for another pack while free shipping was on.\"},{\"rating\":5,\"name\":\"Jessica W.\",\"variant\":\"Austin, TX\",\"tag\":\"Everyday Use\",\"date\":\"1 month ago\",\"title\":\"Zero regrets, 90-day guarantee is a nice bonus\",\"text\":\"Bought it mostly because of the 90-day guarantee in case it didn’t hold up, but there is zero chance I am sending this back. Works cleanly every time.\"},{\"rating\":4,\"name\":\"Daniel C.\",\"variant\":\"Tampa, FL\",\"tag\":\"Fast Shipping\",\"date\":\"1 month ago\",\"title\":\"Great performance, one small tip\",\"text\":\"Let the staple cool for a full 10 seconds before pulling the tips straight off so the plastic locks tight around the wire. Overall really happy with how well the Cordless Plastic Welding Kit handles mending a 6-inch split in my rear bumper cover and a cracked mower shroud.\"},{\"rating\":4,\"name\":\"Matthew G.\",\"variant\":\"Indianapolis, IN\",\"tag\":\"Build Quality\",\"date\":\"2 months ago\",\"title\":\"Solid unit, wish tracking updated faster\",\"text\":\"The Cordless Plastic Welding Kit itself is a full 5 out of 5—handles mending a 6-inch split in my rear bumper cover and a cracked mower shroud cleanly. Knocked one star only because USPS didn’t scan the package for two days in transit, though it still arrived on time.\"},{\"rating\":4,\"name\":\"Lauren S.\",\"variant\":\"Raleigh, NC\",\"tag\":\"Easy Setup\",\"date\":\"2 months ago\",\"title\":\"Works great once you get the hang of it\",\"text\":\"Took me a quick minute to read through the setup steps on day one, and after that it’s been smooth sailing. Definitely saves a $650 body shop bumper replacement quote.\"},{\"rating\":3,\"name\":\"Joshua N.\",\"variant\":\"Minneapolis, MN\",\"tag\":\"Everyday Use\",\"date\":\"3 months ago\",\"title\":\"Good product, minor note out of the box\",\"text\":\"Smells like melted plastic while welding (obviously), so definitely use it in an open garage with airflow. Customer support answered my email the same afternoon, so still satisfied with the purchase.\"}]"
       }
     },
     "faq": {
-      "type": "zvhc-pdp-faq",
+      "type": "zav-clx-faq",
       "blocks": {
-        "faq_1": {
-          "type": "faq",
+        "q1": {
+          "type": "qa",
           "settings": {
             "question": "What comes included with the Zavelyn Cordless Plastic Repair Welding Kit (Car Bumper & Plastic)?",
             "answer": "Each 1-Kit order includes the complete <strong>Zavelyn Cordless Plastic Repair Welding Kit (Car Bumper & Plastic)</strong> along with its standard factory accessories and quick-start user instructions. Multi-pack orders (2-Kit and 3-Kit) include full sets for every unit ordered."
           }
         },
-        "faq_2": {
-          "type": "faq",
+        "q2": {
+          "type": "qa",
           "settings": {
             "question": "Is this easy to set up and use by myself?",
             "answer": "Yes. It is specifically designed for straightforward, single-person operation out of the box without needing professional installation or extra specialty tools."
           }
         },
-        "faq_3": {
-          "type": "faq",
+        "q3": {
+          "type": "qa",
           "settings": {
             "question": "How does shipping work, and how do I qualify for Free US Shipping?",
             "answer": "<strong>Free Standard US Shipping</strong> is automatically applied at checkout for all eligible US orders with a subtotal of <strong>$69 USD and above</strong>. Orders are processed and dispatched within 24–48 business hours with full tracking emailed upon shipment."
           }
         },
-        "faq_4": {
-          "type": "faq",
+        "q4": {
+          "type": "qa",
           "settings": {
             "question": "What is your 90-Day Satisfaction Guarantee?",
             "answer": "We stand behind every Zavelyn product. If you are not satisfied within 90 days of receiving your order, email <strong>support@tryzavelyn.com</strong> with your order number and our team will take care of your return or refund."
@@ -291,92 +226,35 @@
         }
       },
       "block_order": [
-        "faq_1",
-        "faq_2",
-        "faq_3",
-        "faq_4"
+        "q1",
+        "q2",
+        "q3",
+        "q4"
       ],
       "settings": {
-        "eyebrow": "FREQUENTLY ASKED QUESTIONS",
-        "title": "Everything You Need To Know",
-        "subtitle": "Clear answers on setup, multi-pack savings, Free US Shipping over $69, and our 90-Day Guarantee.",
-        "show_insight_card": false
+        "eyebrow": "QUESTIONS & ANSWERS",
+        "heading": "Everything You Need to Know"
       }
     },
-    "delivery_guarantee": {
-      "type": "zvhc-pdp-delivery-guarantee",
-      "blocks": {
-        "feat_1": {
-          "type": "feature",
-          "settings": {
-            "icon": "⏱",
-            "title": "24–48h Dispatch",
-            "desc": "Rapid order processing from regional US fulfillment hubs."
-          }
-        },
-        "feat_2": {
-          "type": "feature",
-          "settings": {
-            "icon": "📦",
-            "title": "Insured Transit",
-            "desc": "Full protection against lost, stolen, or damaged parcels."
-          }
-        },
-        "feat_3": {
-          "type": "feature",
-          "settings": {
-            "icon": "🔍",
-            "title": "Tracking Updates",
-            "desc": "Instant carrier tracking notifications via SMS and email."
-          }
-        },
-        "feat_4": {
-          "type": "feature",
-          "settings": {
-            "icon": "💰",
-            "title": "90-Day Guarantee",
-            "desc": "Risk-free 90-day return policy for complete peace of mind."
-          }
-        }
-      },
-      "block_order": [
-        "feat_1",
-        "feat_2",
-        "feat_3",
-        "feat_4"
-      ],
+    "final_cta": {
+      "type": "zav-clx-final-cta",
       "settings": {
-        "image_1_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/5555.webp?v=1792856415",
-        "image_2_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/44444.webp?v=1792856415",
-        "eyebrow": "🚚 FAST & INSURED TRACKED US DELIVERY",
-        "title": "Doorstep Delivery Guarantee<br>&amp; Real-Time Tracking",
-        "description": "Every Zavelyn order is packed in protective shipping cartons, inspected for quality, and dispatched within 24–48 business hours with full USPS, FedEx, or UPS tracking."
-      }
-    },
-    "customer_reviews": {
-      "type": "zvhc-pdp-customer-reviews",
-      "settings": {
-        "enable_section": true,
-        "eyebrow": "★ VERIFIED CUSTOMER REVIEWS",
-        "title": "What Customers Say About The Cordless Plastic Welding Kit",
-        "subtitle": "Real feedback from US homeowners, drivers, and DIYers using the Zavelyn Cordless Plastic Welding Kit.",
-        "score": "4.8",
-        "total_reviews": "15",
-        "milestone_1": "<strong style=\"color: #6B1D3A;\">98%</strong> rated build quality &amp; durability 5 stars",
-        "milestone_2": "<strong style=\"color: #6B1D3A;\">96%</strong> completed setup in under 5 minutes",
-        "milestone_3": "<strong style=\"color: #6B1D3A;\">100%</strong> backed by our 90-Day Satisfaction Guarantee",
-        "custom_reviews_json": "[{\"rating\":5,\"name\":\"Stephanie D.\",\"location\":\"Portland, OR\",\"tag\":\"Bumper Repair\",\"date\":\"2 days ago\",\"title\":\"Paid for itself on the very first use\",\"text\":\"Bought the Zavelyn Cordless Plastic Welding Kit specifically for mending a 6-inch split in my rear bumper cover and a cracked mower shroud. I inserted a wave hot staple, held the trigger for three seconds, sank it flush into the backside of the crack, and snipped the legs clean. Honestly saved me a $650 body shop bumper replacement quote right out of the gate.\"},{\"rating\":5,\"name\":\"Andrew V.\",\"location\":\"Kansas City, MO\",\"tag\":\"Auto Body DIY\",\"date\":\"4 days ago\",\"title\":\"Way sturdier than I expected\",\"text\":\"You never really know ordering online these days, but the build quality on this Cordless Plastic Welding Kit feels solid in your hands. No flimsy wobble, came packed well, and worked on the first try.\"},{\"rating\":5,\"name\":\"Robert H.\",\"location\":\"Dallas, TX\",\"tag\":\"Plastic Fabrication\",\"date\":\"5 days ago\",\"title\":\"Grabbed the 2-pack so I could gift one\",\"text\":\"Picked up two—kept one for myself and gave the second to my neighbor who flips used ATVs and lawn equipment. Both arrived within four days with full tracking and we have already put them to work.\"},{\"rating\":5,\"name\":\"Jennifer M.\",\"location\":\"Charlotte, NC\",\"tag\":\"Bumper Repair\",\"date\":\"1 week ago\",\"title\":\"Super intuitive, zero frustration\",\"text\":\"I am not a professional by any means, and I had this Cordless Plastic Welding Kit set up and running in under two minutes. Having something this straightforward for mending a 6-inch split in my rear bumper cover and a cracked mower shroud is a relief.\"},{\"rating\":5,\"name\":\"Michael B.\",\"location\":\"Columbus, OH\",\"tag\":\"Auto Body DIY\",\"date\":\"1 week ago\",\"title\":\"Does exactly what it claims\",\"text\":\"No gimmicks here. I inserted a wave hot staple, held the trigger for three seconds, sank it flush into the backside of the crack, and snipped the legs clean. Cut the whole job down to a fraction of the usual time and packed away cleanly afterward.\"},{\"rating\":5,\"name\":\"Sarah K.\",\"location\":\"Denver, CO\",\"tag\":\"Plastic Fabrication\",\"date\":\"2 weeks ago\",\"title\":\"Fast US shipping and solid hardware\",\"text\":\"Ordered on Tuesday night and it was on my porch Friday afternoon. Used the Cordless Plastic Welding Kit all weekend and it didn’t miss a beat. Definitely worth every penny.\"},{\"rating\":5,\"name\":\"William T.\",\"location\":\"Phoenix, AZ\",\"tag\":\"Bumper Repair\",\"date\":\"2 weeks ago\",\"title\":\"Replaced a cheap knockoff with this\",\"text\":\"My old generic version broke after two uses. This Zavelyn Cordless Plastic Welding Kit is night and day heavier duty—tighter tolerances, better materials, and feels built for years.\"},{\"rating\":5,\"name\":\"Ashley R.\",\"location\":\"Atlanta, GA\",\"tag\":\"Auto Body DIY\",\"date\":\"3 weeks ago\",\"title\":\"Saved me a huge headache\",\"text\":\"Used to dread mending a 6-inch split in my rear bumper cover and a cracked mower shroud. Now it takes a few minutes and I don’t have to call anyone for help or pay a $650 body shop bumper replacement quote. Wish I had found this sooner.\"},{\"rating\":5,\"name\":\"James P.\",\"location\":\"Nashville, TN\",\"tag\":\"Plastic Fabrication\",\"date\":\"3 weeks ago\",\"title\":\"Compact enough to keep handy\",\"text\":\"Love that it doesn’t eat up half my storage space. Tucks away neatly until needed, and whenever a job pops up it’s ready to go immediately.\"},{\"rating\":5,\"name\":\"Christopher L.\",\"location\":\"Pittsburgh, PA\",\"tag\":\"Bumper Repair\",\"date\":\"4 weeks ago\",\"title\":\"Ordered a third one for the family\",\"text\":\"After my neighbor borrowed my Cordless Plastic Welding Kit for ten minutes he immediately asked for the link. Ended up coming back for another pack while free shipping was on.\"},{\"rating\":5,\"name\":\"Jessica W.\",\"location\":\"Austin, TX\",\"tag\":\"Auto Body DIY\",\"date\":\"1 month ago\",\"title\":\"Zero regrets, 90-day guarantee is a nice bonus\",\"text\":\"Bought it mostly because of the 90-day guarantee in case it didn’t hold up, but there is zero chance I am sending this back. Works cleanly every time.\"},{\"rating\":4,\"name\":\"Daniel C.\",\"location\":\"Tampa, FL\",\"tag\":\"Auto Body DIY\",\"date\":\"1 month ago\",\"title\":\"Great performance, one small tip\",\"text\":\"Let the staple cool for a full 10 seconds before pulling the tips straight off so the plastic locks tight around the wire. Overall really happy with how well the Cordless Plastic Welding Kit handles mending a 6-inch split in my rear bumper cover and a cracked mower shroud.\"},{\"rating\":4,\"name\":\"Matthew G.\",\"location\":\"Indianapolis, IN\",\"tag\":\"Bumper Repair\",\"date\":\"2 months ago\",\"title\":\"Solid unit, wish tracking updated faster\",\"text\":\"The Cordless Plastic Welding Kit itself is a full 5 out of 5—handles mending a 6-inch split in my rear bumper cover and a cracked mower shroud cleanly. Knocked one star only because USPS didn’t scan the package for two days in transit, though it still arrived on time.\"},{\"rating\":4,\"name\":\"Lauren S.\",\"location\":\"Raleigh, NC\",\"tag\":\"Plastic Fabrication\",\"date\":\"2 months ago\",\"title\":\"Works great once you get the hang of it\",\"text\":\"Took me a quick minute to read through the setup steps on day one, and after that it’s been smooth sailing. Definitely saves a $650 body shop bumper replacement quote.\"},{\"rating\":3,\"name\":\"Joshua N.\",\"location\":\"Minneapolis, MN\",\"tag\":\"Bumper Repair\",\"date\":\"3 months ago\",\"title\":\"Good product, minor note out of the box\",\"text\":\"Smells like melted plastic while welding (obviously), so definitely use it in an open garage with airflow. Customer support answered my email the same afternoon, so still satisfied with the purchase.\"}]"
+        "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/saker_77efa630-b6cf-4d33-8c13-adcc57221283.jpg?v=1797616454",
+        "heading": "Upgrade Your Setup With The Cordless Plastic Repair Welding Kit (Car Bumper & Plastic)",
+        "bullet_1": "Engineered for real-world auto / diy jobs — saves time and avoids costly service calls",
+        "bullet_2": "Save up to 25% on multi-packs — no coupon needed",
+        "bullet_3": "Free Tracked US Shipping $69+ & 90-Day Money-Back Guarantee",
+        "cta_label": "GET YOURS NOW"
       }
     }
   },
   "order": [
-    "main",
-    "before_after",
-    "vs_drugstore",
-    "how_it_works",
-    "harvest_origin",
+    "buy_box",
+    "benefit_ticker",
+    "visual_strip",
+    "features",
+    "reviews",
     "faq",
-    "delivery_guarantee",
-    "customer_reviews"
+    "final_cta"
   ]
 }
