@@ -21,7 +21,7 @@
               </div>
             {% endif %}
             <div class="zav-clx-fcard-body">
-              <div class="zav-clx-fcard-num">{{ block.settings.num | default: 'FEATURE 0' | append: forloop.index }}</div>
+              <div class="zav-clx-fcard-num">{% if block.settings.num != blank %}{{ block.settings.num }}{% else %}FEATURE 0{{ forloop.index }}{% endif %}</div>
               <h3 class="zav-clx-fcard-title">{{ block.settings.title }}</h3>
               <p class="zav-clx-fcard-desc">{{ block.settings.desc }}</p>
             </div>
