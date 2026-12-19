@@ -180,44 +180,44 @@
           "type": "step",
           "settings": {
             "step_num": "01",
-            "phase_badge": "UNBOX & PREP",
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/logo_b5af9e7d-1b74-4dde-8262-935d51c233e2.jpg?v=1797616559",
-            "title": "Inspect & Position",
-            "desc": "Remove the Cordless Electric Spin Scrubber with Extension Handle from its protective packaging and confirm all parts are seated securely before starting.",
-            "pro_tip": "Keep the compact kit in your garage, trunk, or utility bag so it is always within reach."
+            "phase_badge": "PICK YOUR SIZE",
+            "image_url": "https://cdn.shopify.com/s/files/1/0873/0440/5294/files/HW110255-X73188_3.jpg?v=1788242943",
+            "title": "Choose 3QT, 4QT, or 5QT & Pop Open",
+            "desc": "Lift the exact strainer size you need from the nested 2.1-inch stack and press the base gently downward until the rigid silicone walls lock upright.",
+            "pro_tip": "Use 3QT for berries and beans, 4QT for washed greens, and 5QT for family-sized pasta pots."
           }
         },
         "step_2": {
           "type": "step",
           "settings": {
             "step_num": "02",
-            "phase_badge": "CONNECT / SET",
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/7eccbd6e-8b37-476c-92b0-8426bb7a9700.jpg?v=1797616559",
-            "title": "Lock Into Place",
-            "desc": "Attach or position the unit cleanly onto your target surface or workspace following the included guide.",
-            "pro_tip": "Takes less than 60 seconds with zero complicated tools required."
+            "phase_badge": "RINSE & DRAIN",
+            "image_url": "https://cdn.shopify.com/s/files/1/0873/0440/5294/files/2_d579b113-1f92-4405-a8f6-8c87e95300f1.jpg?v=1788242943",
+            "title": "Set Safely on the Self-Draining Base",
+            "desc": "Place the colander directly in your sink. The grooved, non-slip base elevates your food above sink water while letting boiling pasta water rush straight down the drain.",
+            "pro_tip": "Hold both reinforced side handles when pouring heavy pots of hot potatoes or rigatoni."
           }
         },
         "step_3": {
           "type": "step",
           "settings": {
             "step_num": "03",
-            "phase_badge": "OPERATE",
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/080aed77-b5b0-48ba-3e4e-47a478d74300.jpg?v=1797616559",
-            "title": "Get The Job Done Fast",
-            "desc": "Activate or apply steady, controlled motion — letting the Cordless Electric Spin Scrubber with Extension Handle handle the heavy lifting cleanly and efficiently.",
-            "pro_tip": "Engineered for comfortable single-person operation."
+            "phase_badge": "EASY CLEANUP",
+            "image_url": "https://cdn.shopify.com/s/files/1/0873/0440/5294/files/3_e4081fa5-69e8-4ed3-920f-8594c0fa0723.jpg?v=1788242943",
+            "title": "Rinse Clean or Drop in Dishwasher",
+            "desc": "Food-grade, BPA-free silicone resists tomato stains, odors, and rust—rinse under warm water in seconds or place straight on the top rack of your dishwasher.",
+            "pro_tip": "No wire mesh seams means zero trapped pasta bits or soggy herbs left behind."
           }
         },
         "step_4": {
           "type": "step",
           "settings": {
             "step_num": "04",
-            "phase_badge": "STORE CLEAN",
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/1ae101d9-3d13-4f35-739d-1e7a69813300.jpg?v=1797616559",
-            "title": "Wipe Down & Store",
-            "desc": "After finishing, wipe off any dust or debris and store neatly in its compact footprint until next time.",
-            "pro_tip": "Order the 2-Pack or 3-Pack to keep one in each vehicle or gift to family."
+            "phase_badge": "FOLD FLAT",
+            "image_url": "https://cdn.shopify.com/s/files/1/0873/0440/5294/files/4_5614622b-d8ba-40c7-96f4-eebafb83c415.jpg?v=1788242943",
+            "title": "Collapse & Nest Down to 2.1 Inches",
+            "desc": "Once dry, press each strainer flat and nest all three baskets inside one another. Slide the 2.1-inch stack cleanly into any shallow drawer, cabinet, or RV shelf.",
+            "pro_tip": "Store vertically beside cutting boards and baking sheets to reclaim an entire cabinet shelf."
           }
         }
       },
@@ -228,9 +228,9 @@
         "step_4"
       ],
       "settings": {
-        "eyebrow": "✦ SIMPLE 4-STEP OPERATION",
-        "title": "How To Use The Zavelyn Cordless Electric Spin Scrubber with Extension Handle",
-        "subtitle": "Built so anyone can achieve clean, reliable results on the very first try."
+        "eyebrow": "✦ SIMPLE 4-STEP KITCHEN WORKFLOW",
+        "title": "How To Use The Zavelyn Collapsible Silicone Kitchen Strainer Set",
+        "subtitle": "Built to replace bulky metal colanders and save cabinet space every single day."
       }
     },
     "harvest_origin": {
