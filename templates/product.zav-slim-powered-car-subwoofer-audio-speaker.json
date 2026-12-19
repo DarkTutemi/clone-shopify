@@ -4,10 +4,10 @@
       "type": "zav-clx-buybox",
       "settings": {
         "eyebrow": "10-INCH SLIM POWERED SUBWOOFER · 1000W PEAK · BUILT-IN AMP",
-        "rating_text": "4.9/5 · 1,650+ Verified Car Audio Upgrades",
+        "rating_text": "4.9\/5 · 1,650+ Verified Car Audio Upgrades",
         "title": "Zavelyn Slim Powered 10-Inch Car Subwoofer (1000W Peak)",
-        "submeta": "Ultra-Thin Under-Seat Enclosure · Dynamic LED Lighting · High/Low-Level Input",
-        "intro": "Upgrade thin factory car audio in under an hour without giving up your trunk. This 10-inch slim powered subwoofer packs a 1000W peak built-in amplifier, side-panel tuning controls, and app/remote LED ambient lighting into an ultra-thin under-seat enclosure.",
+        "submeta": "Ultra-Thin Under-Seat Enclosure · Dynamic LED Lighting · High\/Low-Level Input",
+        "intro": "Upgrade thin factory car audio in under an hour without giving up your trunk. This 10-inch slim powered subwoofer packs a 1000W peak built-in amplifier, side-panel tuning controls, and app\/remote LED ambient lighting into an ultra-thin under-seat enclosure.",
         "benefit_1": "10-inch woofer + 1000W peak built-in amplifier delivers rich, clean bass without a separate amp box",
         "benefit_2": "Ultra-thin space-saving chassis slides right under front car seats or behind pickup truck seats",
         "benefit_3": "Works with factory & aftermarket stereos via high-level speaker input or low-level RCA input",
@@ -25,13 +25,13 @@
         "t3_name": "Buy 3 Subwoofers",
         "t3_tag": "EXTRA 25% OFF",
         "t3_desc": "3× 10\" Subwoofers · Best value for family fleet & car club",
-        "quote_img_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w750.jpg?v=1797707681",
+        "quote_img_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w750.jpg?v=1797707681",
         "quote_text": "Slid right under the passenger seat of my Tacoma. Wired into the factory head unit using the high-level input and the bass difference is night and day—zero trunk space lost.",
         "quote_author": "Jason M. · Verified Buyer",
         "acc_1_title": "Installation & Wiring Compatibility",
         "acc_1_body": "Supports both High-Level speaker inputs (for factory OEM stereos with no RCA outputs) and Low-Level RCA inputs (for aftermarket head units). Side-panel knobs let you dial in Gain, Bass Boost, and Low-Pass Crossover in seconds.",
         "acc_2_title": "Specifications & What’s Included",
-        "acc_2_body": "• 10-Inch Slim Powered Car Subwoofer with Built-In Amplifier (1000W Peak) • Ultra-Thin Protective Alloy Enclosure • Dynamic LED Ambient Ring (App/Remote Control) • High/Low Input Harness & Quick-Start Guide.",
+        "acc_2_body": "• 10-Inch Slim Powered Car Subwoofer with Built-In Amplifier (1000W Peak) • Ultra-Thin Protective Alloy Enclosure • Dynamic LED Ambient Ring (App\/Remote Control) • High\/Low Input Harness & Quick-Start Guide.",
         "acc_3_title": "Free Tracked US Shipping & 90-Day Guarantee",
         "acc_3_body": "Free Standard US Shipping is automatically included on every subwoofer order. Dispatched in 24–48 business hours with full tracking and backed by our 90-Day Money-Back Guarantee (support@tryzavelyn.com)."
       }
@@ -92,28 +92,28 @@
         "v1": {
           "type": "card",
           "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w750_94169b43-0f66-4e4d-a4a5-ccc7f9f1e67f.jpg?v=1797707681",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w750_94169b43-0f66-4e4d-a4a5-ccc7f9f1e67f.jpg?v=1797707681",
             "caption": "10\" woofer with 1000W peak built-in amp"
           }
         },
         "v2": {
           "type": "card",
           "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w600.jpg?v=1797707681",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w500_90510cbd-82b7-403e-afd8-ce6c0a6fe15e.avif?v=1797715704",
             "caption": "Ultra-thin chassis fits under car & truck seats"
           }
         },
         "v3": {
           "type": "card",
           "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w600_82bf713c-c373-492b-96b0-8d5de968759b.jpg?v=1797707681",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w600_82bf713c-c373-492b-96b0-8d5de968759b.jpg?v=1797707681",
             "caption": "Side-panel gain, crossover & bass tuning"
           }
         },
         "v4": {
           "type": "card",
           "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w600_9bf6872b-f352-49d1-95c1-4244d205b438.jpg?v=1797707681",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w600.jpg?v=1797707681",
             "caption": "Customizable LED ambient ring lighting"
           }
         }
@@ -136,7 +136,7 @@
           "type": "feature",
           "settings": {
             "num": "FEATURE 01",
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w600.jpg?v=1797707681",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/Screenshot_2026-12-20_042951.png?v=1797715802",
             "title": "1000W Peak Built-In Amplifier",
             "desc": "All-in-one powered design eliminates bulky separate amp racks and delivers tight, punchy low frequencies that bring every track to life."
           }
@@ -145,7 +145,7 @@
           "type": "feature",
           "settings": {
             "num": "FEATURE 02",
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w600_82bf713c-c373-492b-96b0-8d5de968759b.jpg?v=1797707681",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w600_2dda8fea-9760-4585-b578-9d5571fc3126.avif?v=1797715450",
             "title": "Ultra-Thin Under-Seat Enclosure",
             "desc": "Low-profile cast chassis tucks neatly beneath front seats or behind pickup cab benches so your trunk stays 100% open for gear and groceries."
           }
@@ -154,7 +154,7 @@
           "type": "feature",
           "settings": {
             "num": "FEATURE 03",
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w600_9bf6872b-f352-49d1-95c1-4244d205b438.jpg?v=1797707681",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w600_c695e97c-01b0-435b-912a-efe9ae6cd688.avif?v=1797715558",
             "title": "Factory & Aftermarket Stereo Ready",
             "desc": "Flexible high-level and low-level RCA inputs plus side-panel gain and low-pass filter controls let you tune the bass smoothly to any vehicle."
           }
@@ -163,7 +163,7 @@
           "type": "feature",
           "settings": {
             "num": "FEATURE 04",
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w600_a6d2a54f-bd2a-4aca-af83-6ef1140f3e8b.jpg?v=1797707681",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w1000_4ab0930a-96c8-434d-9ca5-48c7a3a92245.avif?v=1797715761",
             "title": "Dynamic LED Ambient Lighting",
             "desc": "Built-in LED ring adds subtle custom cabin ambiance adjustable via app or remote—or switch it off anytime for a stealth factory look."
           }
@@ -184,14 +184,14 @@
     "reviews": {
       "type": "zav-clx-reviews",
       "settings": {
-        "eyebrow": "4.9/5 · VERIFIED CUSTOMER REVIEWS",
+        "eyebrow": "4.9\/5 · VERIFIED CUSTOMER REVIEWS",
         "heading": "What Customers Say About The Slim Powered 10-Inch Car Subwoofer (1000W Peak)",
         "subtitle": "Real feedback from verified US Zavelyn buyers.",
         "score": "4.9",
         "count_label": "15 Verified Reviews",
         "cta_label": "Shop Above",
         "filter_tags": "Bass Quality,Under-Seat Fit,Easy Install,Truck & SUV",
-        "reviews_json": "[{\"rating\":5,\"name\":\"Jason M.\",\"variant\":\"Toyota Tacoma\",\"tag\":\"Under-Seat Fit\",\"date\":\"2 days ago\",\"title\":\"Fits cleanly under my Tacoma seat with real punch\",\"text\":\"Slid right under the passenger seat of my Tacoma. Wired into the factory head unit using the high-level input and the bass difference is night and day—zero trunk space lost.\"},{\"rating\":5,\"name\":\"Devon R.\",\"variant\":\"Honda Civic\",\"tag\":\"Bass Quality\",\"date\":\"4 days ago\",\"title\":\"Way cleaner bass than I expected from a slim box\",\"text\":\"I listen to hip-hop and rock on my 45-minute commute. Dialed the low-pass filter on the side panel and it hits tight and clean without rattling my trunk lid.\"},{\"rating\":5,\"name\":\"Carlos G.\",\"variant\":\"Ford F-150\",\"tag\":\"Truck & SUV\",\"date\":\"5 days ago\",\"title\":\"Zero cab space wasted behind the rear bench\",\"text\":\"Pickup trucks have nowhere for a giant 12-inch box. This slim 10-inch powered sub bolted cleanly behind the rear seat and completely woke up my factory speakers.\"},{\"rating\":5,\"name\":\"Tyler W.\",\"variant\":\"Subaru Outback\",\"tag\":\"Easy Install\",\"date\":\"1 week ago\",\"title\":\"Hooked up to stock radio in about 45 minutes\",\"text\":\"High-level input made tapping into the factory stereo super easy—no line-out converter needed. LED ring looks awesome at night.\"},{\"rating\":5,\"name\":\"Brandon K.\",\"variant\":\"2-Unit Pack\",\"tag\":\"Bass Quality\",\"date\":\"1 week ago\",\"title\":\"Put one under each front seat — unreal soundstage\",\"text\":\"Grabbed the 2-unit bundle with 15% off for my SUV. Running one under the driver seat and one under the passenger seat feels like a $1,200 shop install.\"},{\"rating\":5,\"name\":\"Austin P.\",\"variant\":\"Mazda CX-5\",\"tag\":\"Under-Seat Fit\",\"date\":\"2 weeks ago\",\"title\":\"Completely invisible once installed\",\"text\":\"Passengers can’t figure out where the bass is coming from until they look under the seat. Super solid metal housing.\"},{\"rating\":4,\"name\":\"Eric S.\",\"variant\":\"Jeep Wrangler\",\"tag\":\"Truck & SUV\",\"date\":\"2 weeks ago\",\"title\":\"Big upgrade even with the soft top on\",\"text\":\"Wrangler factory audio is notoriously thin. This gave my music actual depth on the highway. Just take 10 minutes to tune the gain knob properly.\"},{\"rating\":4,\"name\":\"Nathan D.\",\"variant\":\"Chevy Silverado\",\"tag\":\"Easy Install\",\"date\":\"2 weeks ago\",\"title\":\"Great value, amp runs nice and cool\",\"text\":\"Been running it daily for three weeks and the heatsink chassis stays barely warm. Side controls are easy to reach.\"},{\"rating\":5,\"name\":\"Chris H.\",\"variant\":\"Hyundai Elantra\",\"tag\":\"Bass Quality\",\"date\":\"3 weeks ago\",\"title\":\"Saved me $600 over the local car audio shop\",\"text\":\"Local shop quoted me $750 for a sub, amp, and box. This all-in-one unit sounds fantastic and kept my whole trunk usable.\"},{\"rating\":5,\"name\":\"Kevin B.\",\"variant\":\"Toyota RAV4\",\"tag\":\"Under-Seat Fit\",\"date\":\"3 weeks ago\",\"title\":\"LED accent glow matches my dash lights\",\"text\":\"Love that I can set the LED ring to match my blue dashboard gauges or turn it completely off from the app.\"},{\"rating\":5,\"name\":\"Ryan L.\",\"variant\":\"Ford Escape\",\"tag\":\"Easy Install\",\"date\":\"3 weeks ago\",\"title\":\"Plug-and-play tuning made it effortless\",\"text\":\"Clear side-panel markings for gain, crossover, and bass boost. Had it dialed in on my first test drive.\"},{\"rating\":5,\"name\":\"Justin T.\",\"variant\":\"Nissan Frontier\",\"tag\":\"Truck & SUV\",\"date\":\"4 weeks ago\",\"title\":\"Tight, punchy mid-bass for classic rock & country\",\"text\":\"Not muddy at all—kick drums and bass guitars sound crisp and full.\"},{\"rating\":5,\"name\":\"Derek C.\",\"variant\":\"VW GTI\",\"tag\":\"Under-Seat Fit\",\"date\":\"4 weeks ago\",\"title\":\"Hatchback owners need this\",\"text\":\"Hatchbacks have tiny trunks so a big sub box wasn’t an option. This sits flat under the seat and delivers plenty of thump.\"},{\"rating\":4,\"name\":\"Sean V.\",\"variant\":\"Honda CR-V\",\"tag\":\"Bass Quality\",\"date\":\"1 month ago\",\"title\":\"Awesome daily-driver bass upgrade\",\"text\":\"Won’t rattle your neighbor’s windows from two blocks away, which is exactly what I wanted—clean, rich, balanced bass inside the cabin.\"},{\"rating\":3,\"name\":\"Mark N.\",\"variant\":\"Ram 1500\",\"tag\":\"Easy Install\",\"date\":\"1 month ago\",\"title\":\"USPS took 6 days, subwoofer itself bumps great\",\"text\":\"Box arrived two days late due to weather delay, but packaging was solid and it sounds awesome under my rear seat.\"}]"
+        "reviews_json": "[{\"rating\":5,\"name\":\"Jason M.\",\"variant\":\"Toyota Tacoma\",\"tag\":\"Under-Seat Fit\",\"date\":\"2 days ago\",\"title\":\"Fits cleanly under my Tacoma seat with real punch\",\"text\":\"Slid right under the passenger seat of my Tacoma. Wired into the factory head unit using the high-level input and the bass difference is night and day—zero trunk space lost.\",\"photo\":\"https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w600_b647043b-e3ec-4cd1-ba02-397d00ddce6d.avif?v=1797715460\"},{\"rating\":5,\"name\":\"Devon R.\",\"variant\":\"Honda Civic\",\"tag\":\"Bass Quality\",\"date\":\"4 days ago\",\"title\":\"Way cleaner bass than I expected from a slim box\",\"text\":\"I listen to hip-hop and rock on my 45-minute commute. Dialed the low-pass filter on the side panel and it hits tight and clean without rattling my trunk lid.\",\"photo\":\"https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w200_713af617-12cb-4879-8080-a5dd942e91e7.avif?v=1797715942\"},{\"rating\":5,\"name\":\"Carlos G.\",\"variant\":\"Ford F-150\",\"tag\":\"Truck & SUV\",\"date\":\"5 days ago\",\"title\":\"Zero cab space wasted behind the rear bench\",\"text\":\"Pickup trucks have nowhere for a giant 12-inch box. This slim 10-inch powered sub bolted cleanly behind the rear seat and completely woke up my factory speakers.\",\"photo\":\"https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w400_ef06a753-829f-4b1a-8025-2298214c9805.avif?v=1797715928\"},{\"rating\":5,\"name\":\"Tyler W.\",\"variant\":\"Subaru Outback\",\"tag\":\"Easy Install\",\"date\":\"1 week ago\",\"title\":\"Hooked up to stock radio in about 45 minutes\",\"text\":\"High-level input made tapping into the factory stereo super easy—no line-out converter needed. LED ring looks awesome at night.\",\"photo\":\"https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w200_2abccc8c-26a4-4edf-a6d6-5d26e7a1e8ac.avif?v=1797715941\"},{\"rating\":5,\"name\":\"Brandon K.\",\"variant\":\"2-Unit Pack\",\"tag\":\"Bass Quality\",\"date\":\"1 week ago\",\"title\":\"Put one under each front seat — unreal soundstage\",\"text\":\"Grabbed the 2-unit bundle with 15% off for my SUV. Running one under the driver seat and one under the passenger seat feels like a $1,200 shop install.\",\"photo\":\"https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w200_b9541134-7c5e-4ad3-9cae-6728296859a1.avif?v=1797715943\"},{\"rating\":5,\"name\":\"Austin P.\",\"variant\":\"Mazda CX-5\",\"tag\":\"Under-Seat Fit\",\"date\":\"2 weeks ago\",\"title\":\"Completely invisible once installed\",\"text\":\"Passengers can’t figure out where the bass is coming from until they look under the seat. Super solid metal housing.\"},{\"rating\":4,\"name\":\"Eric S.\",\"variant\":\"Jeep Wrangler\",\"tag\":\"Truck & SUV\",\"date\":\"2 weeks ago\",\"title\":\"Big upgrade even with the soft top on\",\"text\":\"Wrangler factory audio is notoriously thin. This gave my music actual depth on the highway. Just take 10 minutes to tune the gain knob properly.\"},{\"rating\":4,\"name\":\"Nathan D.\",\"variant\":\"Chevy Silverado\",\"tag\":\"Easy Install\",\"date\":\"2 weeks ago\",\"title\":\"Great value, amp runs nice and cool\",\"text\":\"Been running it daily for three weeks and the heatsink chassis stays barely warm. Side controls are easy to reach.\"},{\"rating\":5,\"name\":\"Chris H.\",\"variant\":\"Hyundai Elantra\",\"tag\":\"Bass Quality\",\"date\":\"3 weeks ago\",\"title\":\"Saved me $600 over the local car audio shop\",\"text\":\"Local shop quoted me $750 for a sub, amp, and box. This all-in-one unit sounds fantastic and kept my whole trunk usable.\"},{\"rating\":5,\"name\":\"Kevin B.\",\"variant\":\"Toyota RAV4\",\"tag\":\"Under-Seat Fit\",\"date\":\"3 weeks ago\",\"title\":\"LED accent glow matches my dash lights\",\"text\":\"Love that I can set the LED ring to match my blue dashboard gauges or turn it completely off from the app.\"},{\"rating\":5,\"name\":\"Ryan L.\",\"variant\":\"Ford Escape\",\"tag\":\"Easy Install\",\"date\":\"3 weeks ago\",\"title\":\"Plug-and-play tuning made it effortless\",\"text\":\"Clear side-panel markings for gain, crossover, and bass boost. Had it dialed in on my first test drive.\"},{\"rating\":5,\"name\":\"Justin T.\",\"variant\":\"Nissan Frontier\",\"tag\":\"Truck & SUV\",\"date\":\"4 weeks ago\",\"title\":\"Tight, punchy mid-bass for classic rock & country\",\"text\":\"Not muddy at all—kick drums and bass guitars sound crisp and full.\"},{\"rating\":5,\"name\":\"Derek C.\",\"variant\":\"VW GTI\",\"tag\":\"Under-Seat Fit\",\"date\":\"4 weeks ago\",\"title\":\"Hatchback owners need this\",\"text\":\"Hatchbacks have tiny trunks so a big sub box wasn’t an option. This sits flat under the seat and delivers plenty of thump.\"},{\"rating\":4,\"name\":\"Sean V.\",\"variant\":\"Honda CR-V\",\"tag\":\"Bass Quality\",\"date\":\"1 month ago\",\"title\":\"Awesome daily-driver bass upgrade\",\"text\":\"Won’t rattle your neighbor’s windows from two blocks away, which is exactly what I wanted—clean, rich, balanced bass inside the cabin.\"},{\"rating\":3,\"name\":\"Mark N.\",\"variant\":\"Ram 1500\",\"tag\":\"Easy Install\",\"date\":\"1 month ago\",\"title\":\"USPS took 6 days, subwoofer itself bumps great\",\"text\":\"Box arrived two days late due to weather delay, but packaging was solid and it sounds awesome under my rear seat.\"}]"
       }
     },
     "faq": {
@@ -256,7 +256,7 @@
     "final_cta": {
       "type": "zav-clx-final-cta",
       "settings": {
-        "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w750.jpg?v=1797707681",
+        "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w750.jpg?v=1797707681",
         "heading": "Deep, Clean Car Bass — Zero Trunk Space Lost",
         "bullet_1": "10-Inch Slim Subwoofer · 1000W Peak Built-In Amp",
         "bullet_2": "OEM & Aftermarket Stereo Ready + Dynamic LED Ring",
