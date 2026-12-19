@@ -1,0 +1,49 @@
+{% comment %}
+  ZAVELYN — Corelux-Standard 2.0 Final Split CTA Section
+{% endcomment %}
+<div class="zav-clx-wrap">
+  <section class="zav-clx-final">
+    <div class="zav-clx-container">
+      <div class="zav-clx-final-grid">
+        <div class="zav-clx-final-media">
+          <img src="{{ section.settings.image_url | default: product.featured_image | image_url: width: 1000 }}" alt="{{ section.settings.heading | escape }}" loading="lazy">
+        </div>
+        <div>
+          <h2 class="zav-clx-sec-h2">{{ section.settings.heading }}</h2>
+          <ul class="zav-clx-benefits" style="margin: 18px 0 24px;">
+            {% assign f_list = 'bullet_1,bullet_2,bullet_3' | split: ',' %}
+            {% for fk in f_list %}
+              {% if section.settings[fk] != blank %}
+                <li>
+                  <svg class="zav-clx-check-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="M8.5 12.5l2.5 2.5 5-5"/></svg>
+                  <span>{{ section.settings[fk] }}</span>
+                </li>
+              {% endif %}
+            {% endfor %}
+          </ul>
+          <a href="#buy-box" class="zav-clx-cta-btn" style="display: inline-flex; width: auto; padding: 14px 32px; text-decoration: none;">
+            <span class="zav-clx-cta-main">{{ section.settings.cta_label | default: 'GET YOURS NOW' }} · {{ product.price | money }}</span>
+          </a>
+          <div style="font-size: 0.74rem; color: #6B7280; margin-top: 10px;">
+            90-Day Money-Back Guarantee · Free US Shipping $69+ · support@tryzavelyn.com
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+{% schema %}
+{
+  "name": "Corelux 2.0 Final CTA",
+  "settings": [
+    { "type": "text", "id": "image_url", "label": "Image URL" },
+    { "type": "text", "id": "heading", "label": "Heading" },
+    { "type": "text", "id": "bullet_1", "label": "Bullet 1" },
+    { "type": "text", "id": "bullet_2", "label": "Bullet 2" },
+    { "type": "text", "id": "bullet_3", "label": "Bullet 3" },
+    { "type": "text", "id": "cta_label", "label": "CTA Label", "default": "GET YOURS NOW" }
+  ],
+  "presets": [{ "name": "Corelux 2.0 Final CTA" }]
+}
+{% endschema %}

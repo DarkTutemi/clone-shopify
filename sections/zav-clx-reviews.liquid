@@ -1,0 +1,131 @@
+{% comment %}
+  ZAVELYN — Corelux-Standard 2.0 Verified Customer Reviews (Photo Cards + Filter Pills + Load More)
+{% endcomment %}
+<div class="zav-clx-wrap">
+  <section class="zav-clx-reviews" id="reviews">
+    <div class="zav-clx-container">
+      <span class="zav-clx-sec-eyebrow">{{ section.settings.eyebrow | default: '4.9/5 · VERIFIED CUSTOMER REVIEWS' }}</span>
+      <h2 class="zav-clx-sec-h2">{{ section.settings.heading | default: 'Trusted by Everyday Carriers Worldwide' }}</h2>
+      <p style="font-size: 0.9rem; color: #6B7280; margin: 0;">{{ section.settings.subtitle }}</p>
+
+      <div class="zav-clx-rev-layout">
+        <!-- Left Sticky Summary -->
+        <div class="zav-clx-rev-summary">
+          <div class="zav-clx-rev-score-row">
+            <span class="zav-clx-rev-big">{{ section.settings.score | default: '4.9' }}</span>
+            <div>
+              <div class="zav-clx-tp-stars" aria-hidden="true">
+                <span class="zav-clx-tp-star">★</span><span class="zav-clx-tp-star">★</span><span class="zav-clx-tp-star">★</span><span class="zav-clx-tp-star">★</span><span class="zav-clx-tp-star">★</span>
+              </div>
+              <div style="font-size: 0.74rem; color: #6B7280; margin-top: 4px; font-weight: 600;">{{ section.settings.count_label | default: '1,200+ Verified Reviews' }}</div>
+            </div>
+          </div>
+
+          <div class="zav-clx-rev-bars">
+            <div class="zav-clx-rev-bar-row"><span>5★</span><div class="zav-clx-rev-bar-bg"><div class="zav-clx-rev-bar-fill" style="width:91%;"></div></div><span>91%</span></div>
+            <div class="zav-clx-rev-bar-row"><span>4★</span><div class="zav-clx-rev-bar-bg"><div class="zav-clx-rev-bar-fill" style="width:7%;"></div></div><span>7%</span></div>
+            <div class="zav-clx-rev-bar-row"><span>3★</span><div class="zav-clx-rev-bar-bg"><div class="zav-clx-rev-bar-fill" style="width:2%;"></div></div><span>2%</span></div>
+            <div class="zav-clx-rev-bar-row"><span>2★</span><div class="zav-clx-rev-bar-bg"><div class="zav-clx-rev-bar-fill" style="width:0%;"></div></div><span>0%</span></div>
+            <div class="zav-clx-rev-bar-row"><span>1★</span><div class="zav-clx-rev-bar-bg"><div class="zav-clx-rev-bar-fill" style="width:0%;"></div></div><span>0%</span></div>
+          </div>
+
+          <a href="#buy-box" class="zav-clx-rev-shop-btn">{{ section.settings.cta_label | default: 'Shop Zavelyn Holster' }}</a>
+        </div>
+
+        <!-- Right Filterable Reviews Grid -->
+        <div>
+          <div class="zav-clx-rev-filters" id="zavClxRevFilters-{{ section.id }}">
+            <button type="button" class="zav-clx-rev-filter is-active" data-filter="all">All</button>
+            <button type="button" class="zav-clx-rev-filter" data-filter="photos">With photos</button>
+            {%- assign tags_csv = section.settings.filter_tags | default: 'Work & Daily Carry,Card Holder,Travel,Gifting' | split: ',' -%}
+            {% for tg in tags_csv %}
+              <button type="button" class="zav-clx-rev-filter" data-filter="{{ tg | strip }}">{{ tg | strip }}</button>
+            {% endfor %}
+          </div>
+
+          <div class="zav-clx-rev-grid" id="zavClxRevGrid-{{ section.id }}"></div>
+
+          <div style="text-align: center; margin-top: 22px;">
+            <button type="button" id="zavClxRevMore-{{ section.id }}" style="padding: 10px 26px; border-radius: 8px; border: 1.5px solid #D1D5DB; background: #FFFFFF; color: #111827; font-size: 0.82rem; font-weight: 700; cursor: pointer;">
+              Show more reviews
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+(function() {
+  var raw = {{ section.settings.reviews_json | default: '[]' | json }};
+  var reviews = [];
+  try { reviews = JSON.parse(raw); } catch(e) { reviews = []; }
+  var grid = document.getElementById('zavClxRevGrid-{{ section.id }}');
+  var filters = document.querySelectorAll('#zavClxRevFilters-{{ section.id }} .zav-clx-rev-filter');
+  var moreBtn = document.getElementById('zavClxRevMore-{{ section.id }}');
+  var activeFilter = 'all';
+  var visible = 6;
+
+  function render() {
+    var list = reviews.filter(function(r) {
+      if (activeFilter === 'all') return true;
+      if (activeFilter === 'photos') return !!r.photo;
+      return (r.tag || '').toLowerCase() === activeFilter.toLowerCase();
+    });
+    var slice = list.slice(0, visible);
+    grid.innerHTML = slice.map(function(r) {
+      var stars = '';
+      for (var i = 0; i < 5; i++) {
+        stars += '<span class="zav-clx-tp-star" style="' + (i < (r.rating || 5) ? '' : 'background:#D1D5DB;') + '">★</span>';
+      }
+      return '<div class="zav-clx-rcard">' +
+        (r.photo ? '<img class="zav-clx-rcard-photo" src="' + r.photo + '" alt="Customer photo" loading="lazy">' : '') +
+        '<div class="zav-clx-rcard-top"><div class="zav-clx-tp-stars">' + stars + '</div>' +
+        (r.tag ? '<span class="zav-clx-rcard-tag">' + r.tag + '</span>' : '') + '</div>' +
+        '<h4 class="zav-clx-rcard-title">' + (r.title || '') + '</h4>' +
+        '<p class="zav-clx-rcard-body">' + (r.text || '') + '</p>' +
+        '<div class="zav-clx-rcard-meta"><strong>' + (r.name || '') + '</strong> · Verified Buyer' +
+        (r.variant ? ' · ' + r.variant : '') + ' <span class="zav-clx-rcard-ver">✓ Verified</span>' +
+        '<div style="margin-top:2px;opacity:0.75;">' + (r.date || '') + '</div></div>' +
+      '</div>';
+    }).join('');
+    if (moreBtn) moreBtn.style.display = visible >= list.length ? 'none' : 'inline-block';
+  }
+
+  filters.forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      filters.forEach(function(b) { b.classList.remove('is-active'); });
+      btn.classList.add('is-active');
+      activeFilter = btn.getAttribute('data-filter');
+      visible = 6;
+      render();
+    });
+  });
+
+  if (moreBtn) {
+    moreBtn.addEventListener('click', function() {
+      visible += 9;
+      render();
+    });
+  }
+  render();
+})();
+</script>
+
+{% schema %}
+{
+  "name": "Corelux 2.0 Reviews",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "4.9/5 · VERIFIED CUSTOMER REVIEWS" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Trusted by Everyday Carriers Worldwide" },
+    { "type": "text", "id": "subtitle", "label": "Subtitle" },
+    { "type": "text", "id": "score", "label": "Score", "default": "4.9" },
+    { "type": "text", "id": "count_label", "label": "Count Label", "default": "1,200+ Verified Reviews" },
+    { "type": "text", "id": "cta_label", "label": "Button Label", "default": "Shop Zavelyn Holster" },
+    { "type": "text", "id": "filter_tags", "label": "Filter Tags (CSV)", "default": "Work & Daily Carry,Card Holder,Travel,Gifting" },
+    { "type": "textarea", "id": "reviews_json", "label": "Reviews JSON" }
+  ],
+  "presets": [{ "name": "Corelux 2.0 Reviews" }]
+}
+{% endschema %}

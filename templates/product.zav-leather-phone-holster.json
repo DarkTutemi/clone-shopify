@@ -1,396 +1,222 @@
 {
   "sections": {
-    "main": {
-      "type": "zvhc-pdp-main",
+    "buy_box": {
+      "type": "zav-clx-buybox",
       "settings": {
-        "tp_rating": "4.9",
-        "tp_reviews": "1,380",
-        "eyebrow": "✦ ZAVELYN HOME CLEANING ESSENTIALS • BUILT FOR US HOMES & GARAGES",
-        "short_title": "Zavelyn Waist Belt Leather Phone Holster",
-        "spec_label": "Home Cleaning · Heavy-Duty Edition",
-        "subtitle": "Keep your smartphone, ID, credit cards, and cash securely at your side without bulky pockets. Built with 4 hidden quiet magnets, dual belt clip + loop attachment, a front card holder slot, and a quick bottom finger-push cutout for effortless one-hand access.",
-        "benefit_1": "4 hidden quiet magnets + quick bottom finger-push cutout for silent, effortless one-hand phone draw",
-        "benefit_2": "Dual belt clip & secure rear belt loop with integrated front card/ID slot — fits phones up to 6.3\" (with or without slim case)",
-        "benefit_3": "Available in Coffee Brown & Black · Dispatched fast from US hubs with Free Shipping $69+ & 90-Day Guarantee",
-        "container_unit": "Unit",
-        "enable_subscription_tabs": false,
-        "tier1_title": "1 Unit (Standard Pack)",
-        "tier1_title_mobile": "1 Unit",
-        "tier1_badge": "Standard",
-        "tier1_sub": "1× Zavelyn Waist Belt Leather Phone Holster · Complete Everyday Carry Pouch",
-        "tier2_top_badge": "MOST POPULAR · FREE SHIPPING",
-        "tier2_title": "2 Units (Save 15%)",
-        "tier2_title_mobile": "2 Units · Save 15%",
-        "tier2_badge": "Save 15%",
-        "tier2_sub": "2× Leather Phone Holsters · Unlocks Free US Shipping $69+ — one for work & one for weekends or gift",
-        "tier3_top_badge": "BEST VALUE · FREE SHIPPING",
-        "tier3_title": "3 Units (Save 25%)",
-        "tier3_title_mobile": "3 Units · Save 25%",
-        "tier3_badge": "Save 25%",
-        "tier3_extra_pill": "SAVE 25%",
-        "tier3_mobile_badge": "3 Units",
-        "tier3_sub": "3× Leather Phone Holsters · Maximum Family & Crew Value Bundle + Free US Shipping",
-        "cta_text": "ADD TO CART",
-        "enable_upsell": false,
-        "show_haircare_trust_row": false,
-        "trust_1": "4 QUIET MAGNETS",
-        "trust_2": "TRACKED US DELIVERY",
-        "trust_3": "90-DAY GUARANTEE",
-        "guarantee_heading": "90-DAY SATISFACTION GUARANTEE",
-        "guarantee_text": "Try the Zavelyn Waist Belt Leather Phone Holster risk-free for 90 days. If it does not fit comfortably or perform as expected, email support@tryzavelyn.com with your order number for a hassle-free refund.",
-        "acc_1_title": "How to Wear & Care",
-        "how_to_text": "Attach directly onto your waistband with the heavy-duty metal belt clip, or thread your belt through the rear belt loop for maximum jobsite security. Slide your smartphone (up to 6.3\") inside and tuck your ID or primary card into the front slot. Push up through the bottom finger cutout for instant one-hand access.",
-        "safety_text": "Wipe clean with a soft dry or lightly damp cloth. Keep away from prolonged soaking or harsh chemical cleaners to preserve the leather finish.",
-        "acc_2_title": "Specifications & Compatibility",
-        "inci_text": "Dimensions: 18.5 × 9.5 × 2.8 cm (7.3 × 3.7 × 1.1 in). Compatibility: Fits smartphones up to 6.3 inches (with or without slim case). Closure: 4 hidden quiet magnets. Attachment: Dual metal belt clip + rear belt loop. Colors: Coffee Brown & Black.",
-        "acc_3_title": "90-Day Satisfaction Guarantee & Easy Returns",
-        "show_doctor_card": false,
-        "countdown_enabled": false,
-        "campaign_badge": "ZAVELYN DIRECT VALUE",
-        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69",
-        "show_featured_review": true,
-        "featured_review_quote": "I work on jobsites all day and hated sitting on my phone in my jeans pocket. The rear belt loop locks tight to my work belt, the 4 hidden magnets snap shut silently, and the bottom finger push lets me draw my phone one-handed.",
-        "featured_review_author": "Robert H.",
-        "featured_review_initials": "RH",
-        "featured_review_location": "Dallas, TX",
-        "featured_review_badge": "Verified Buyer · Daily Carry"
+        "eyebrow": "HANDS-FREE EVERYDAY CARRY · FITS PHONES UP TO 6.3\"",
+        "rating_text": "4.9/5 · 1,200+ Verified Carry Reviews",
+        "title": "Zavelyn Waist Belt Leather Phone Holster",
+        "submeta": "Coffee Brown & Black · Multi-Pocket Pouch with Card Holder",
+        "intro": "Carry your phone, cards, and cash securely on your belt without bulky pockets. Four hidden quiet magnets, dual belt clip + loop attachment, and a quick bottom push-up cutout for instant one-hand access.",
+        "benefit_1": "4 hidden magnets close silently with a firm hold — zero loud Velcro",
+        "benefit_2": "Dual belt mount: heavy-duty metal clip + secure belt loop straps",
+        "benefit_3": "Built-in front card slot holds ID, credit cards, and cash",
+        "benefit_4": "Bottom finger-push cutout slides your phone out smoothly in 1 second",
+        "promo_text": "50% Off Today · Buy 2 Save Extra 15% · Buy 3 Save Extra 25%",
+        "pack_heading": "CHOOSE YOUR PACK & COLORS",
+        "unit_label": "Holster",
+        "t1_name": "Buy 1 Holster",
+        "t1_tag": "SAVE 50%",
+        "t1_desc": "Perfect for everyday hands-free carry",
+        "t2_name": "Buy 2 Holsters",
+        "t2_tag": "EXTRA 15% OFF",
+        "t2_desc": "Keep one for work & one for weekends — mix colors",
+        "t3_name": "Buy 3 Holsters",
+        "t3_tag": "EXTRA 25% OFF",
+        "t3_desc": "Best value for work, travel & gifting",
+        "quote_img_url": "https://trycorelux.com/cdn/shop/files/corelux-holster-swatch-1.webp?v=1797346031&width=120",
+        "quote_text": "Stitching is solid, the hidden magnets snap shut silently, and it holds my phone plus 3 cards without weighing down my jeans pocket.",
+        "quote_author": "Robert S. · Verified Buyer",
+        "acc_1_title": "Dimensions & Phone Compatibility",
+        "acc_1_body": "• Total Height: 18.5 cm (7.3 in) • Total Width: 9.5 cm (3.7 in) • Thickness: 2.8 cm (1.1 in) • Compatible Screen Size: Fits smartphones up to 6.3 inches (including slim protective cases) • Colors: Coffee Brown & Classic Black.",
+        "acc_2_title": "Materials & Construction",
+        "acc_2_body": "Crafted with textured wear-resistant leather, thick woven backing, reinforced edge stitching, 4 concealed magnetic closures, a heavy-duty metal belt clip, and stitched rear belt loop straps.",
+        "acc_3_title": "Free US Shipping $69+ & 90-Day Guarantee",
+        "acc_3_body": "Orders dispatch within 24–48 business hours with full tracking. Free Standard US Shipping automatically applies on eligible orders $69+. Backed by our hassle-free 90-Day Satisfaction Guarantee — email support@tryzavelyn.com anytime."
       }
     },
-    "before_after": {
-      "type": "zvhc-pdp-before-after",
+    "benefit_ticker": {
+      "type": "zav-clx-ticker",
       "blocks": {
-        "phase_1": {
-          "type": "phase",
+        "b1": { "type": "item", "settings": { "text": "4 HIDDEN QUIET MAGNETS" } },
+        "b2": { "type": "item", "settings": { "text": "DUAL BELT CLIP + LOOP" } },
+        "b3": { "type": "item", "settings": { "text": "BUILT-IN ID & CARD HOLDER" } },
+        "b4": { "type": "item", "settings": { "text": "1-SECOND FINGER-PUSH CUTOUT" } },
+        "b5": { "type": "item", "settings": { "text": "FITS PHONES UP TO 6.3 INCHES" } },
+        "b6": { "type": "item", "settings": { "text": "FREE TRACKED US SHIPPING $69+" } }
+      },
+      "block_order": ["b1", "b2", "b3", "b4", "b5", "b6"],
+      "settings": {}
+    },
+    "visual_strip": {
+      "type": "zav-clx-visual-strip",
+      "blocks": {
+        "v1": {
+          "type": "card",
           "settings": {
-            "badge": "STEP 01",
-            "time": "OUT OF THE BOX",
-            "image_url": "https://cdn.shopify.com/s/files/1/1110/9207/2734/files/corelux-holster-03_1c3d1f96-fe83-412c-b449-511b8710ffdb.jpg?v=1797346139",
-            "title": "Dual Belt Clip + Belt Loop Lock",
-            "desc": "Clip onto shorts or waistband in one second, or thread your belt straight through the reinforced rear loop for zero-shift jobsite carry.",
-            "milestone": "Ready to use in seconds"
+            "image_url": "https://trycorelux.com/cdn/shop/files/corelux-holster-03.jpg?v=1797346031&width=800",
+            "caption": "4 hidden magnets snap shut silently"
           }
         },
-        "phase_2": {
-          "type": "phase",
+        "v2": {
+          "type": "card",
           "settings": {
-            "badge": "STEP 02",
-            "time": "IN ACTION",
-            "image_url": "https://cdn.shopify.com/s/files/1/1110/9207/2734/files/corelux-holster-04_bbf7fae8-eb70-471c-858e-94cafc51a1ec.jpg?v=1797346139",
-            "title": "4 Hidden Quiet Magnets + Card Slot",
-            "desc": "Opens silently without loud Velcro noise and snaps shut automatically, with a dedicated front slot for your ID or credit card.",
-            "milestone": "Pro-grade results at home"
+            "image_url": "https://trycorelux.com/cdn/shop/files/corelux-holster-05.jpg?v=1797346031&width=800",
+            "caption": "Clip on or thread through your belt"
           }
         },
-        "phase_3": {
-          "type": "phase",
+        "v3": {
+          "type": "card",
           "settings": {
-            "badge": "STEP 03",
-            "time": "LONG-TERM VALUE",
-            "image_url": "https://cdn.shopify.com/s/files/1/1110/9207/2734/files/corelux-holster-05_2e7b06ee-3fe0-410c-928e-e229f69c4a96.jpg?v=1797346139",
-            "title": "One-Hand Bottom Finger Push",
-            "desc": "Precision bottom cutout lets you push your smartphone smoothly upward with one finger—even while driving or holding tools.",
-            "milestone": "Built for years of use"
+            "image_url": "https://trycorelux.com/cdn/shop/files/corelux-holster-07.jpg?v=1797346031&width=800",
+            "caption": "Front slot for ID, cards & cash"
+          }
+        },
+        "v4": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://trycorelux.com/cdn/shop/files/corelux-holster-09.jpg?v=1797346031&width=800",
+            "caption": "Bottom cutout for 1-hand access"
           }
         }
       },
-      "block_order": [
-        "phase_1",
-        "phase_2",
-        "phase_3"
-      ],
+      "block_order": ["v1", "v2", "v3", "v4"],
       "settings": {
-        "eyebrow": "SMART HANDS-FREE EVERYDAY CARRY",
-        "title": "Clip On, Carry Safely, Draw in One Second",
-        "subtitle": "Engineered to free your pockets while keeping your phone, cards, and ID locked safely at your waist.",
-        "cta_label": "SELECT MY PACK →"
+        "eyebrow": "BUILT FOR DAILY CARRY",
+        "heading": "Your Phone & Essentials — Always Within Reach"
       }
     },
-    "vs_drugstore": {
-      "type": "zvhc-pdp-vs-drugstore",
+    "features": {
+      "type": "zav-clx-features",
       "blocks": {
-        "row_1": {
-          "type": "row",
+        "f1": {
+          "type": "feature",
           "settings": {
-            "label": "BUILD QUALITY",
-            "brand_text": "Heavy-duty, quality-inspected Zavelyn hardware",
-            "competitor_text": "Thin generic plastics that crack under load",
-            "feature": "Closure Mechanism",
-            "ours": "4 hidden silent auto-snap magnets",
-            "theirs": "Loud Velcro that wears out fast"
+            "num": "FEATURE 01",
+            "image_url": "https://trycorelux.com/cdn/shop/files/corelux-holster-feat-1.jpg?v=1797346031&width=760",
+            "title": "4 Strong Hidden Magnets — Silent Closure",
+            "desc": "Four built-in concealed magnets lock the top flap securely without loud Velcro ripping noise. Keeps your phone firmly enclosed whether you're climbing ladders, bending down, or commuting."
           }
         },
-        "row_2": {
-          "type": "row",
+        "f2": {
+          "type": "feature",
           "settings": {
-            "label": "SETUP & EASE OF USE",
-            "brand_text": "Intuitive out-of-the-box design for solo use",
-            "competitor_text": "Bulky, awkward setup requiring extra tools",
-            "feature": "Belt Attachment",
-            "ours": "Dual metal belt clip + rear belt loop",
-            "theirs": "Flimsy plastic clip that snaps off"
+            "num": "FEATURE 02",
+            "image_url": "https://trycorelux.com/cdn/shop/files/corelux-holster-feat-2.jpg?v=1797346031&width=760",
+            "title": "Dual Secure Belt Mount (Clip + Loop)",
+            "desc": "Choose how you wear it: snap the heavy-duty metal clip onto your waistband in seconds, or thread your belt directly through the stitched loop straps for zero-slip all-day stability."
           }
         },
-        "row_3": {
-          "type": "row",
+        "f3": {
+          "type": "feature",
           "settings": {
-            "label": "COST SAVINGS",
-            "brand_text": "Pays for itself on the very first DIY job",
-            "competitor_text": "Repeated $100+ shop or service fees",
-            "feature": "One-Hand Access",
-            "ours": "Bottom finger-push quick-draw cutout",
-            "theirs": "Tight pocket digging with two hands"
+            "num": "FEATURE 03",
+            "image_url": "https://trycorelux.com/cdn/shop/files/corelux-holster-feat-3.jpg?v=1797346031&width=760",
+            "title": "Built-In Card Slot & Quick Push-Up Cutout",
+            "desc": "An integrated front pocket stores your ID, credit cards, or folded bills so you can leave bulky wallets behind. Two reserved bottom finger cutouts let you slide your phone upward effortlessly with one hand."
           }
         },
-        "row_4": {
-          "type": "row",
+        "f4": {
+          "type": "feature",
           "settings": {
-            "label": "SUPPORT & GUARANTEE",
-            "brand_text": "90-Day Satisfaction Guarantee + US Tracked Delivery",
-            "competitor_text": "No warranty or unresponsive overseas sellers",
-            "feature": "Card & Cash Storage",
-            "ours": "Built-in front card & ID holder slot",
-            "theirs": "Requires separate bulky wallet"
+            "num": "FEATURE 04",
+            "image_url": "https://trycorelux.com/cdn/shop/files/corelux-holster-10.jpg?v=1797346031&width=760",
+            "title": "Wear-Resistant Stitched Leather Build",
+            "desc": "Crafted with textured wear-resistant leather, thick woven backing, and reinforced edge stitching designed to resist scratches, scuffs, and daily jobsite or outdoor wear. Dimensions: 18.5 × 9.5 × 2.8 cm (fits phones up to 6.3\")."
           }
         }
       },
-      "block_order": [
-        "row_1",
-        "row_2",
-        "row_3",
-        "row_4"
-      ],
+      "block_order": ["f1", "f2", "f3", "f4"],
       "settings": {
-        "eyebrow": "✦ THE ZAVELYN DIFFERENCE",
-        "title": "Why Zavelyn Beats Bulky Pockets & Cheap Nylon Pouches",
-        "subtitle": "Clean leather styling with quiet magnetic security built for real everyday wear.",
-        "col1_label": "KEY FACTOR",
-        "brand_title": "ZAVELYN OFFICIAL",
-        "brand_sub": "Quality-inspected & guaranteed",
-        "competitor_title": "GENERIC ALTERNATIVES",
-        "competitor_sub": "Unverified cheap knockoffs",
-        "cta_label": "UPGRADE TO ZAVELYN →",
-        "left_title": "Zavelyn Leather Phone Holster",
-        "right_title": "Cheap Nylon Pouches / Tight Pockets"
+        "eyebrow": "ENGINEERED DETAILS",
+        "heading": "Why Tradesmen, Travelers & Everyday Carriers Switch to Zavelyn",
+        "subtitle": "Every stitch, magnet, and cutout is built to keep your phone protected and accessible all day without crowding your pockets."
       }
     },
-    "how_it_works": {
-      "type": "zvhc-pdp-how-it-works",
-      "blocks": {
-        "step_1": {
-          "type": "step",
-          "settings": {
-            "step_num": "01",
-            "phase_badge": "ATTACH TO WAIST",
-            "image_url": "https://cdn.shopify.com/s/files/1/1110/9207/2734/files/corelux-holster-01_c085aa52-b696-49ef-b26d-9bda9882a634.jpg?v=1797346139",
-            "title": "Clip On or Thread Your Belt Loop",
-            "desc": "Use the heavy-duty metal belt clip for quick attachment on shorts or waistbands, or thread your belt directly through the reinforced rear loop for locked-in jobsite carry.",
-            "pro_tip": "For ladder work or heavy movement, thread your belt through the rear loop so the holster never shifts."
-          }
-        },
-        "step_2": {
-          "type": "step",
-          "settings": {
-            "step_num": "02",
-            "phase_badge": "LOAD ESSENTIALS",
-            "image_url": "https://cdn.shopify.com/s/files/1/1110/9207/2734/files/corelux-holster-03_1c3d1f96-fe83-412c-b449-511b8710ffdb.jpg?v=1797346139",
-            "title": "Slide In Your Phone, ID & Primary Card",
-            "desc": "Place your smartphone (up to 6.3\" with or without a slim case) into the soft-lined main pouch and tuck your driver’s license, credit card, or folded cash into the front slot.",
-            "pro_tip": "Leave your bulky back-pocket wallet at home on errands, drives, and weekend outings."
-          }
-        },
-        "step_3": {
-          "type": "step",
-          "settings": {
-            "step_num": "03",
-            "phase_badge": "SILENT LOCK",
-            "image_url": "https://cdn.shopify.com/s/files/1/1110/9207/2734/files/corelux-holster-05_2e7b06ee-3fe0-410c-928e-e229f69c4a96.jpg?v=1797346139",
-            "title": "Auto-Snap 4 Hidden Quiet Magnets",
-            "desc": "Let the leather flap drop—four concealed magnets align and lock shut automatically without loud Velcro ripping or snapping hardware.",
-            "pro_tip": "Opens completely silently in meetings, workshops, or while sitting in your truck."
-          }
-        },
-        "step_4": {
-          "type": "step",
-          "settings": {
-            "step_num": "04",
-            "phase_badge": "ONE-HAND DRAW",
-            "image_url": "https://cdn.shopify.com/s/files/1/1110/9207/2734/files/corelux-holster-07_48808e64-de9a-4b5d-851d-b9c022393080.jpg?v=1797346139",
-            "title": "Push Up Through the Bottom Cutout",
-            "desc": "Nudge your phone smoothly upward with one finger through the bottom quick-draw cutout so you can answer calls immediately—even when your other hand is busy.",
-            "pro_tip": "Wipe occasionally with a dry soft cloth to keep the Coffee Brown or Black leather looking sharp."
-          }
-        }
-      },
-      "block_order": [
-        "step_1",
-        "step_2",
-        "step_3",
-        "step_4"
-      ],
+    "reviews": {
+      "type": "zav-clx-reviews",
       "settings": {
-        "eyebrow": "✦ SMART 4-STEP EVERYDAY CARRY",
-        "title": "How To Use The Zavelyn Waist Belt Leather Phone Holster",
-        "subtitle": "Hands-free waist carry engineered for silent one-hand access and zero pocket bulk."
-      }
-    },
-    "harvest_origin": {
-      "type": "zvhc-pdp-harvest-origin",
-      "blocks": {
-        "pillar_1": {
-          "type": "pillar",
-          "settings": {
-            "icon": "🛡️",
-            "title": "Quality-Inspected Materials",
-            "desc": "Every unit is inspected for structural durability, clean finish, and reliable function before leaving our fulfillment center."
-          }
-        },
-        "pillar_2": {
-          "type": "pillar",
-          "settings": {
-            "icon": "⚡",
-            "title": "Practical Everyday Engineering",
-            "desc": "Designed around real US homeowner, garage, and road-trip needs — no gimmicks, just dependable utility."
-          }
-        },
-        "pillar_3": {
-          "type": "pillar",
-          "settings": {
-            "icon": "📦",
-            "title": "Protected Packaging & Fast US Delivery",
-            "desc": "Packed in protective transit cartons with full carrier tracking and Free Standard US Shipping on eligible orders $69+."
-          }
-        }
-      },
-      "block_order": [
-        "pillar_1",
-        "pillar_2",
-        "pillar_3"
-      ],
-      "settings": {
-        "eyebrow": "ZAVELYN QUALITY STANDARD",
-        "title": "Built To Last. Backed By Real Support.",
-        "subtitle": "Every Zavelyn product is selected for practical performance and backed by our responsive US customer care team."
+        "eyebrow": "4.9/5 · VERIFIED CUSTOMER REVIEWS",
+        "heading": "Trusted by Everyday Carriers Worldwide",
+        "subtitle": "Real reviews from verified Zavelyn Leather Holster buyers.",
+        "score": "4.9",
+        "count_label": "1,200+ Verified Reviews",
+        "cta_label": "Shop Zavelyn Holster",
+        "filter_tags": "Work & Daily Carry,Card Holder,Travel,Gifting",
+        "reviews_json": "[{\"rating\":5,\"name\":\"Robert S.\",\"variant\":\"Coffee Brown\",\"tag\":\"Work & Daily Carry\",\"date\":\"2 days ago\",\"photo\":\"https://trycorelux.com/cdn/shop/files/corelux-holster-swatch-1.webp?v=1797346031&width=600\",\"title\":\"Quiet magnets & rock-solid belt clip\",\"text\":\"The stitching is neat, the Coffee Brown leather looks sharp, and the 4 hidden magnets hold tight without that annoying Velcro sound. Stays locked on my work belt all day.\"},{\"rating\":5,\"name\":\"Theodore L.\",\"variant\":\"Black\",\"tag\":\"Card Holder\",\"date\":\"5 days ago\",\"photo\":\"https://trycorelux.com/cdn/shop/files/corelux-holster-swatch-2.webp?v=1797346031&width=600\",\"title\":\"Finally ditched my bulky pocket wallet\",\"text\":\"Fits my phone, driver's license, and two cards without feeling bulky on my hip. The bottom finger push hole makes grabbing my phone for calls super quick.\"},{\"rating\":5,\"name\":\"Ronald F.\",\"variant\":\"2-Pack\",\"tag\":\"Work & Daily Carry\",\"date\":\"1 week ago\",\"title\":\"Bought 2 — one for work, one for weekends\",\"text\":\"Got both Black and Coffee Brown with the 2-pack deal. The belt loop option is awesome when I'm doing yard work or hiking because it never shifts or unclips.\"},{\"rating\":5,\"name\":\"Deborah W.\",\"variant\":\"Coffee Brown\",\"tag\":\"Gifting\",\"date\":\"1 week ago\",\"title\":\"Great gift for my husband\",\"text\":\"He hated sitting on his phone and wallet in his back pockets. He wears this every single day now and already asked for a second one in Black.\"},{\"rating\":5,\"name\":\"Mark H.\",\"variant\":\"Black\",\"tag\":\"Travel\",\"date\":\"2 weeks ago\",\"title\":\"Comfortable all-day wear\",\"text\":\"Very comfortable even when driving for hours. Keeps my phone right at hand and the leather has held up without a single scratch after weeks of use.\"},{\"rating\":5,\"name\":\"Nora B.\",\"variant\":\"Coffee Brown\",\"tag\":\"Travel\",\"date\":\"2 weeks ago\",\"title\":\"Perfect for travel & outdoors\",\"text\":\"Took this on a 10-day trip. Phone, ID, and credit card stayed safe and organized right on my waist instead of digging through backpacks.\"},{\"rating\":5,\"name\":\"Gary T.\",\"variant\":\"Black\",\"tag\":\"Work & Daily Carry\",\"date\":\"2 weeks ago\",\"title\":\"Holds tight even when climbing ladders\",\"text\":\"I run my belt straight through the rear belt loop instead of just relying on the clip. It does not shift, tilt, or pop off when getting in and out of my pickup truck all day.\"},{\"rating\":4,\"name\":\"Brian K.\",\"variant\":\"Coffee Brown\",\"tag\":\"Card Holder\",\"date\":\"3 weeks ago\",\"title\":\"Very secure magnets, stiff leather first few days\",\"text\":\"Out of the box the front card slot was pretty tight for two cards, which is reassuring so nothing slips out. After a week of daily carry it broke in nicely.\"},{\"rating\":5,\"name\":\"Richard L.\",\"variant\":\"Black\",\"tag\":\"Travel\",\"date\":\"3 weeks ago\",\"title\":\"Zero pressure sitting in the truck cab for 8 hours\",\"text\":\"Having my phone and fuel card right on my hip instead of digging into my thigh while driving all day is a huge relief.\"},{\"rating\":5,\"name\":\"Steven G.\",\"variant\":\"Coffee Brown\",\"tag\":\"Gifting\",\"date\":\"3 weeks ago\",\"title\":\"My dad wears it every single day\",\"text\":\"Bought this for my dad who is always misplacing his phone around the workshop. He loves the quick bottom push-up cutout.\"},{\"rating\":5,\"name\":\"Charles P.\",\"variant\":\"2-Pack\",\"tag\":\"Work & Daily Carry\",\"date\":\"3 weeks ago\",\"title\":\"Love having both clip-on and belt-loop options\",\"text\":\"I use the metal clip when wearing shorts without a belt and thread the belt loop when wearing jeans. Versatile and sturdy either way.\"},{\"rating\":5,\"name\":\"Daniel R.\",\"variant\":\"Black\",\"tag\":\"Card Holder\",\"date\":\"4 weeks ago\",\"title\":\"Keeps phone, ID, and cash in one slim spot\",\"text\":\"Left my bulky bifold wallet at home at a weekend outdoor festival. Phone, ID, debit card, and folded bills all stayed locked on my belt.\"},{\"rating\":4,\"name\":\"Paul M.\",\"variant\":\"2-Pack\",\"tag\":\"Work & Daily Carry\",\"date\":\"4 weeks ago\",\"title\":\"Great 2-pack value, snug with ultra-thick cases\",\"text\":\"Both holsters are cleanly stitched and hold solid. Just note if you use an extra-thick rugged OtterBox case it will be snug.\"},{\"rating\":4,\"name\":\"Jeff V.\",\"variant\":\"Black\",\"tag\":\"Travel\",\"date\":\"1 month ago\",\"title\":\"Top build quality for standard phones\",\"text\":\"Fits my 6.1-inch phone like a glove with a slim case. Would love to see an XL version in the future for Pro Max phones.\"},{\"rating\":3,\"name\":\"Larry C.\",\"variant\":\"Coffee Brown\",\"tag\":\"Work & Daily Carry\",\"date\":\"1 month ago\",\"title\":\"USPS took 6 days, holster itself is solid\",\"text\":\"Package sat at the local hub two extra days over the weekend, but once it arrived the leather finish and 4-magnet closure exceeded expectations.\"}]"
       }
     },
     "faq": {
-      "type": "zvhc-pdp-faq",
+      "type": "zav-clx-faq",
       "blocks": {
-        "faq_1": {
-          "type": "faq",
+        "q1": {
+          "type": "qa",
           "settings": {
-            "question": "What phone sizes fit inside this holster?",
-            "answer": "The Zavelyn Waist Belt Leather Phone Holster measures 18.5 × 9.5 × 2.8 cm (7.3 × 3.7 × 1.1 in) and fits smartphones up to 6.3 inches with or without a slim protective case."
+            "question": "What phone sizes fit inside the Zavelyn Leather Holster?",
+            "answer": "The pouch measures 18.5 × 9.5 × 2.8 cm (7.3 × 3.7 × 1.1 in) and comfortably fits smartphones up to 6.3 inches, including most phones with a slim protective case."
           }
         },
-        "faq_2": {
-          "type": "faq",
+        "q2": {
+          "type": "qa",
           "settings": {
-            "question": "Will the magnetic flap interfere with my phone or credit cards?",
-            "answer": "The 4 hidden quiet magnets are positioned cleanly along the outer closure edge to keep the flap securely shut during movement while allowing quick silent opening."
+            "question": "How does it attach to my belt?",
+            "answer": "It features a dual-mount system: a heavy-duty metal clip for quick snap-on wear on waistbands or shorts, plus stitched rear belt loop straps so you can thread your belt straight through for zero-slip security."
           }
         },
-        "faq_3": {
-          "type": "faq",
+        "q3": {
+          "type": "qa",
           "settings": {
-            "question": "Can I wear it without a belt?",
-            "answer": "Yes! It features both a sturdy belt clip (for waistbands, shorts, or pants without a belt) and a reinforced rear belt loop (for threading directly onto work or dress belts)."
+            "question": "Are the 4 hidden magnets strong enough to keep my phone secure?",
+            "answer": "Yes. Four concealed magnets run along the closure edge so the flap snaps shut automatically and stays locked during bending, walking, driving, or jobsite work—without loud Velcro noise."
           }
         },
-        "faq_4": {
-          "type": "faq",
+        "q4": {
+          "type": "qa",
           "settings": {
-            "question": "How fast is US shipping and what is the return policy?",
-            "answer": "Orders dispatch within 24–48 business hours from US fulfillment hubs with full tracking. Orders $69+ qualify for Free Standard US Shipping, and every order is backed by our 90-Day Satisfaction Guarantee."
+            "question": "Can I mix Coffee Brown and Black in the 2-Pack or 3-Pack?",
+            "answer": "Yes! Select Buy 2 Holsters or Buy 3 Holsters above and pick the exact color you want for Holster 1, Holster 2, and Holster 3 right inside the card. Your exact color breakdown is saved straight into your order."
+          }
+        },
+        "q5": {
+          "type": "qa",
+          "settings": {
+            "question": "How long does shipping take and how much does it cost?",
+            "answer": "Orders are dispatched within 24–48 business hours with full tracking (3–5 business days US transit). Free Standard US Shipping is automatically unlocked on eligible orders $69+ (including Buy 2 and Buy 3 packs)."
+          }
+        },
+        "q6": {
+          "type": "qa",
+          "settings": {
+            "question": "What if it doesn't fit my phone or I'm not satisfied?",
+            "answer": "Every order is backed by our 90-Day Money-Back Guarantee. If it doesn't fit or perform as expected, email support@tryzavelyn.com with your order number for a hassle-free refund or replacement."
           }
         }
       },
-      "block_order": [
-        "faq_1",
-        "faq_2",
-        "faq_3",
-        "faq_4"
-      ],
+      "block_order": ["q1", "q2", "q3", "q4", "q5", "q6"],
       "settings": {
-        "eyebrow": "FREQUENTLY ASKED QUESTIONS",
-        "title": "Frequently Asked Questions",
-        "subtitle": "Clear answers on setup, multi-pack savings, Free US Shipping over $69, and our 90-Day Guarantee.",
-        "show_insight_card": false
+        "eyebrow": "QUESTIONS & ANSWERS",
+        "heading": "Everything You Need to Know"
       }
     },
-    "delivery_guarantee": {
-      "type": "zvhc-pdp-delivery-guarantee",
-      "blocks": {
-        "feat_1": {
-          "type": "feature",
-          "settings": {
-            "icon": "⏱",
-            "title": "24–48h Dispatch",
-            "desc": "Rapid order processing from regional US fulfillment hubs."
-          }
-        },
-        "feat_2": {
-          "type": "feature",
-          "settings": {
-            "icon": "📦",
-            "title": "Insured Transit",
-            "desc": "Full protection against lost, stolen, or damaged parcels."
-          }
-        },
-        "feat_3": {
-          "type": "feature",
-          "settings": {
-            "icon": "🔍",
-            "title": "Tracking Updates",
-            "desc": "Instant carrier tracking notifications via SMS and email."
-          }
-        },
-        "feat_4": {
-          "type": "feature",
-          "settings": {
-            "icon": "💰",
-            "title": "90-Day Guarantee",
-            "desc": "Risk-free 90-day return policy for complete peace of mind."
-          }
-        }
-      },
-      "block_order": [
-        "feat_1",
-        "feat_2",
-        "feat_3",
-        "feat_4"
-      ],
+    "final_cta": {
+      "type": "zav-clx-final-cta",
       "settings": {
-        "image_1_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/5555.webp?v=1792856415",
-        "image_2_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/44444.webp?v=1792856415",
-        "eyebrow": "🚚 FAST & INSURED TRACKED US DELIVERY",
-        "title": "Doorstep Delivery Guarantee<br>&amp; Real-Time Tracking",
-        "description": "Every Zavelyn order is packed in protective shipping cartons, inspected for quality, and dispatched within 24–48 business hours with full USPS, FedEx, or UPS tracking."
-      }
-    },
-    "customer_reviews": {
-      "type": "zvhc-pdp-customer-reviews",
-      "settings": {
-        "enable_section": true,
-        "eyebrow": "★ VERIFIED CUSTOMER REVIEWS",
-        "title": "What Customers Say About The Leather Phone Holster",
-        "subtitle": "Real feedback from US tradespeople, drivers, and everyday carriers using the Zavelyn Waist Belt Leather Phone Holster.",
-        "score": "4.9",
-        "total_reviews": "15",
-        "milestone_1": "<strong style=\"color: #6B1D3A;\">98%</strong> rated belt security &amp; magnet hold 5 stars",
-        "milestone_2": "<strong style=\"color: #6B1D3A;\">96%</strong> switched away from bulky front pockets",
-        "milestone_3": "<strong style=\"color: #6B1D3A;\">100%</strong> backed by our 90-Day Satisfaction Guarantee",
-        "custom_reviews_json": "[{\"rating\":5,\"name\":\"Robert H.\",\"location\":\"Dallas, TX\",\"tag\":\"Jobsite Daily Carry\",\"date\":\"2 days ago\",\"title\":\"Finally ditched bulky front pockets for good\",\"text\":\"I work in construction and hated sitting on my phone or cracking screen protectors in my jeans pocket. The dual belt loop and clip lock this holster tight to my leather work belt, and the 4 hidden magnets snap shut cleanly without Velcro noise.\"},{\"rating\":5,\"name\":\"Mark D.\",\"location\":\"Columbus, OH\",\"tag\":\"Coffee Brown · 2-Pack\",\"date\":\"3 days ago\",\"title\":\"Bottom finger push makes one-hand draw effortless\",\"text\":\"The bottom cutout lets me pop my phone straight up with one finger while my other hand is holding tools. Front card slot holds my driver’s license and main credit card snugly so I don’t even carry a separate wallet.\"},{\"rating\":5,\"name\":\"David S.\",\"location\":\"Phoenix, AZ\",\"tag\":\"Quiet Magnetic Flap\",\"date\":\"4 days ago\",\"title\":\"No loud Velcro ripping in quiet meetings\",\"text\":\"Every cheap nylon pouch I owned sounded like tearing cardboard when I checked a message. The four hidden magnets on this Zavelyn leather holster open silently and snap closed automatically.\"},{\"rating\":5,\"name\":\"Gary T.\",\"location\":\"Nashville, TN\",\"tag\":\"Black Leather\",\"date\":\"5 days ago\",\"title\":\"Holds tight even when climbing ladders\",\"text\":\"I run my belt straight through the rear belt loop instead of just relying on the clip. It does not shift, tilt, or pop off when getting in and out of my pickup truck all day.\"},{\"rating\":5,\"name\":\"Thomas W.\",\"location\":\"Denver, CO\",\"tag\":\"6.3\\\" Phone + Slim Case\",\"date\":\"6 days ago\",\"title\":\"Fits my phone with its slim case cleanly\",\"text\":\"Measured my phone before ordering—slides right in with my slim protective case on and has a soft lining inside so the screen never gets scratched.\"},{\"rating\":5,\"name\":\"Kenneth B.\",\"location\":\"Charlotte, NC\",\"tag\":\"Everyday Carry\",\"date\":\"1 week ago\",\"title\":\"Rich Coffee Brown leather looks sharp with jeans\",\"text\":\"Bought the Coffee Brown for casual wear and weekends. Stitching is neat and straight, edges are finished cleanly, and it looks way classier than plastic belt clips.\"},{\"rating\":4,\"name\":\"Brian K.\",\"location\":\"Seattle, WA\",\"tag\":\"Coffee Brown\",\"date\":\"1 week ago\",\"title\":\"Very secure magnets, stiff leather first few days\",\"text\":\"Out of the box the front card slot was pretty tight for two cards, which is actually reassuring so nothing slips out. After about a week of daily carry it broke in nicely and slides smooth.\"},{\"rating\":4,\"name\":\"Paul M.\",\"location\":\"Tampa, FL\",\"tag\":\"2-Unit Bundle\",\"date\":\"1 week ago\",\"title\":\"Got one Black for work and one Brown for weekends\",\"text\":\"Grabbed the 2-unit bundle to save 15% and get free shipping. Both holsters are well stitched and hold my phone solid. Just note if you use an extra-thick rugged OtterBox case it will be snug.\"},{\"rating\":5,\"name\":\"Richard L.\",\"location\":\"Indianapolis, IN\",\"tag\":\"Truck Driver\",\"date\":\"2 weeks ago\",\"title\":\"Super comfortable sitting in the cab for 8 hours\",\"text\":\"Having my phone and fuel card right on my hip instead of digging into my thigh while driving all day is a huge relief. Zero pressure when buckled into the seatbelt.\"},{\"rating\":5,\"name\":\"Steven G.\",\"location\":\"Austin, TX\",\"tag\":\"Gift for Dad\",\"date\":\"2 weeks ago\",\"title\":\"My dad wears it every single day\",\"text\":\"Bought this for my dad who is always losing his phone around the workshop. He loves the quick bottom push-up cutout and keeps his ID right in the front slot.\"},{\"rating\":5,\"name\":\"Charles P.\",\"location\":\"Raleigh, NC\",\"tag\":\"Dual Clip + Loop\",\"date\":\"2 weeks ago\",\"title\":\"Nice having both clip-on and belt-loop options\",\"text\":\"I use the metal clip when wearing shorts without a belt and thread the belt loop when wearing jeans. Versatile and sturdy either way.\"},{\"rating\":5,\"name\":\"James N.\",\"location\":\"Kansas City, MO\",\"tag\":\"Fast US Delivery\",\"date\":\"3 weeks ago\",\"title\":\"Arrived in 3 days, quality stitching\",\"text\":\"Fast shipping from the US warehouse and nicely packaged. The magnetic flap aligns itself every time you drop the phone back in.\"},{\"rating\":5,\"name\":\"Daniel R.\",\"location\":\"San Antonio, TX\",\"tag\":\"Black Edition\",\"date\":\"3 weeks ago\",\"title\":\"Keeps phone, ID, and folded cash in one slim spot\",\"text\":\"Went to a weekend outdoor festival and left my bulky bifold wallet at home. Phone, ID, debit card, and a few twenty-dollar bills all stayed locked on my belt.\"},{\"rating\":4,\"name\":\"Jeff V.\",\"location\":\"Minneapolis, MN\",\"tag\":\"Daily Commuter\",\"date\":\"3 weeks ago\",\"title\":\"Great holster, wish it came in a 6.9\\\" XL version too\",\"text\":\"Fits my standard 6.1\\\" phone like a glove and the build quality is top-notch. Would love to see a larger XL model in the future for Pro Max phones in thick cases.\"},{\"rating\":3,\"name\":\"Larry C.\",\"location\":\"Baltimore, MD\",\"tag\":\"Shipping Note\",\"date\":\"4 weeks ago\",\"title\":\"USPS took 6 days, holster itself is great\",\"text\":\"Package sat at the local post office two extra days over the weekend, but once it arrived the leather finish and 4-magnet closure exceeded expectations.\"}]"
+        "image_url": "https://trycorelux.com/cdn/shop/files/corelux-holster-01.jpg?v=1797346031&width=1000",
+        "heading": "Upgrade Your Everyday Carry — Hands-Free & Built to Last",
+        "bullet_1": "4 Silent Hidden Magnets + Dual Belt Clip & Loop",
+        "bullet_2": "Built-In Card Holder + Quick Finger-Push Cutout",
+        "bullet_3": "Free Tracked US Shipping $69+ & 90-Day Guarantee",
+        "cta_label": "GET YOURS NOW"
       }
     }
   },
   "order": [
-    "main",
-    "before_after",
-    "vs_drugstore",
-    "how_it_works",
-    "harvest_origin",
+    "buy_box",
+    "benefit_ticker",
+    "visual_strip",
+    "features",
+    "reviews",
     "faq",
-    "delivery_guarantee",
-    "customer_reviews"
+    "final_cta"
   ]
 }

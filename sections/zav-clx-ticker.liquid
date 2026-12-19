@@ -1,0 +1,29 @@
+{% comment %}
+  ZAVELYN — Corelux-Standard 2.0 Dark Forest Benefit Ticker
+{% endcomment %}
+<div class="zav-clx-wrap">
+  <div class="zav-clx-ticker" role="region" aria-label="Key Product Highlights">
+    <div class="zav-clx-ticker-track">
+      {% for repeat in (1..4) %}
+        {% for block in section.blocks %}
+          <span class="zav-clx-ticker-item">{{ block.settings.text }}</span>
+          <span aria-hidden="true" style="opacity:0.4;">·</span>
+        {% endfor %}
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Corelux 2.0 Ticker",
+  "blocks": [
+    {
+      "type": "item",
+      "name": "Ticker Item",
+      "settings": [{ "type": "text", "id": "text", "label": "Highlight Text" }]
+    }
+  ],
+  "presets": [{ "name": "Corelux 2.0 Ticker" }]
+}
+{% endschema %}

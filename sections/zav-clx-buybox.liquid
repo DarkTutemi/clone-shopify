@@ -1,0 +1,448 @@
+{% comment %}
+  ZAVELYN — Corelux-Standard 2.0 Buybox Section
+  1:1 Parity with trycorelux.com Master PDP + Per-Unit Color Picker + Native Shopify Cart
+{% endcomment %}
+{{ 'zav-clx-pdp.css' | asset_url | stylesheet_tag }}
+
+{%- assign has_color_opt = false -%}
+{%- assign color_opt = nil -%}
+{%- for opt in product.options_with_values -%}
+  {%- assign low = opt.name | downcase -%}
+  {%- if low == 'color' or low == 'shade' -%}
+    {%- assign has_color_opt = true -%}
+    {%- assign color_opt = opt -%}
+  {%- endif -%}
+{%- endfor -%}
+
+{%- assign t1_var = product.variants[0] -%}
+{%- assign t2_var = product.variants[1] | default: product.variants[0] -%}
+{%- assign t3_var = product.variants[2] | default: product.variants[0] -%}
+{%- for v in product.variants -%}
+  {%- assign vt = v.title | downcase -%}
+  {%- if vt contains '1 unit' or vt contains '1 kit' or vt contains '1 pair' -%}
+    {%- if t1_var == product.variants[0] -%}{%- assign t1_var = v -%}{%- endif -%}
+  {%- elsif vt contains '2 unit' or vt contains '2 kit' or vt contains '2 pair' -%}
+    {%- assign t2_var = v -%}
+  {%- elsif vt contains '3 unit' or vt contains '3 kit' or vt contains '3 pair' -%}
+    {%- assign t3_var = v -%}
+  {%- endif -%}
+{%- endfor -%}
+
+{%- assign p1 = t1_var.price -%}
+{%- assign c1 = t1_var.compare_at_price | default: p1 -%}
+{%- assign p2 = t2_var.price -%}
+{%- assign c2 = t2_var.compare_at_price | default: p2 -%}
+{%- assign p3 = t3_var.price -%}
+{%- assign c3 = t3_var.compare_at_price | default: p3 -%}
+{%- assign save1 = c1 | minus: p1 -%}
+{%- assign unit_lbl = section.settings.unit_label | default: 'Holster' -%}
+
+<div class="zav-clx-wrap" id="zav-clx-buybox-{{ section.id }}">
+  <section class="zav-clx-buybox" id="buy-box">
+    <div class="zav-clx-container">
+      <div class="zav-clx-grid">
+
+        <!-- LEFT: Sticky Gallery -->
+        <div class="zav-clx-gallery">
+          <div class="zav-clx-main-media">
+            <img
+              id="zavClxMainImg"
+              src="{{ product.featured_image | image_url: width: 1000 }}"
+              alt="{{ product.title | escape }}"
+              loading="eager"
+            >
+            {% if product.images.size > 1 %}
+              <button type="button" class="zav-clx-gal-nav zav-clx-gal-prev" onclick="zavClxStepImg(-1)" aria-label="Previous image">‹</button>
+              <button type="button" class="zav-clx-gal-nav zav-clx-gal-next" onclick="zavClxStepImg(1)" aria-label="Next image">›</button>
+            {% endif %}
+          </div>
+          {% if product.images.size > 1 %}
+            <div class="zav-clx-thumbs" id="zavClxThumbs">
+              {% for img in product.images %}
+                <button
+                  type="button"
+                  class="zav-clx-thumb {% if forloop.first %}is-active{% endif %}"
+                  data-idx="{{ forloop.index0 }}"
+                  data-src="{{ img | image_url: width: 1000 }}"
+                  onclick="zavClxSetImg({{ forloop.index0 }})"
+                >
+                  <img src="{{ img | image_url: width: 200 }}" alt="{{ product.title | escape }} {{ forloop.index }}" loading="lazy">
+                </button>
+              {% endfor %}
+            </div>
+          {% endif %}
+        </div>
+
+        <!-- RIGHT: Corelux-Style Buybox -->
+        <div class="zav-clx-info">
+          {% if section.settings.eyebrow != blank %}
+            <div class="zav-clx-pill-eyebrow">✓ {{ section.settings.eyebrow }}</div>
+          {% endif %}
+
+          <div class="zav-clx-tp-row">
+            <div class="zav-clx-tp-stars" aria-hidden="true">
+              <span class="zav-clx-tp-star">★</span><span class="zav-clx-tp-star">★</span><span class="zav-clx-tp-star">★</span><span class="zav-clx-tp-star">★</span><span class="zav-clx-tp-star">★</span>
+            </div>
+            <span>{{ section.settings.rating_text | default: '4.9/5 · 1,200+ Verified Carry Reviews' }}</span>
+          </div>
+
+          <h1 class="zav-clx-title">{{ section.settings.title | default: product.title }}</h1>
+          {% if section.settings.submeta != blank %}
+            <div class="zav-clx-submeta">{{ section.settings.submeta }}</div>
+          {% endif %}
+
+          <div class="zav-clx-price-row">
+            <span class="zav-clx-price-now" id="zavClxHeaderPrice">{{ p1 | money }}</span>
+            {% if c1 > p1 %}
+              <span class="zav-clx-price-cmp" id="zavClxHeaderCmp">{{ c1 | money }}</span>
+              <span class="zav-clx-save-pill">SAVE 50%</span>
+            {% endif %}
+          </div>
+
+          {% if section.settings.intro != blank %}
+            <p class="zav-clx-intro">{{ section.settings.intro }}</p>
+          {% endif %}
+
+          <ul class="zav-clx-benefits">
+            {% assign b_list = 'benefit_1,benefit_2,benefit_3,benefit_4' | split: ',' %}
+            {% for bk in b_list %}
+              {% if section.settings[bk] != blank %}
+                <li>
+                  <svg class="zav-clx-check-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="M8.5 12.5l2.5 2.5 5-5"/></svg>
+                  <span>{{ section.settings[bk] }}</span>
+                </li>
+              {% endif %}
+            {% endfor %}
+          </ul>
+
+          <div class="zav-clx-promo-bar">
+            <span class="zav-clx-promo-dot"></span>
+            <span>{{ section.settings.promo_text | default: '50% Off Today · Buy 2 Save Extra 15% · Buy 3 Save Extra 25%' }}</span>
+          </div>
+
+          <div class="zav-clx-pack-label">{{ section.settings.pack_heading | default: 'CHOOSE YOUR PACK & COLORS' }}</div>
+
+          <!-- 3 Bundle Cards -->
+          <div class="zav-clx-packs">
+            {% for tier_num in (1..3) %}
+              {%- if tier_num == 1 -%}
+                {%- assign cur_p = p1 -%}{%- assign cur_c = c1 -%}
+                {%- assign p_name = section.settings.t1_name | default: 'Buy 1 Holster' -%}
+                {%- assign p_tag = section.settings.t1_tag | default: 'SAVE 50%' -%}
+                {%- assign p_desc = section.settings.t1_desc | default: 'Perfect for everyday hands-free carry' -%}
+                {%- assign p_ribbon = '' -%}
+              {%- elsif tier_num == 2 -%}
+                {%- assign cur_p = p2 -%}{%- assign cur_c = c2 -%}
+                {%- assign p_name = section.settings.t2_name | default: 'Buy 2 Holsters' -%}
+                {%- assign p_tag = section.settings.t2_tag | default: 'EXTRA 15% OFF' -%}
+                {%- assign p_desc = section.settings.t2_desc | default: 'Keep one for work & one for weekends — mix colors' -%}
+                {%- assign p_ribbon = 'MOST POPULAR' -%}
+              {%- else -%}
+                {%- assign cur_p = p3 -%}{%- assign cur_c = c3 -%}
+                {%- assign p_name = section.settings.t3_name | default: 'Buy 3 Holsters' -%}
+                {%- assign p_tag = section.settings.t3_tag | default: 'EXTRA 25% OFF' -%}
+                {%- assign p_desc = section.settings.t3_desc | default: 'Best value for work, travel & gifting' -%}
+                {%- assign p_ribbon = 'BEST VALUE' -%}
+              {%- endif -%}
+
+              <div class="zav-clx-pack {% if tier_num == 1 %}is-selected{% endif %}" data-tier="{{ tier_num }}" onclick="zavClxSelectPack({{ tier_num }})">
+                {% if p_ribbon != '' %}<span class="zav-clx-pack-ribbon">{{ p_ribbon }}</span>{% endif %}
+                <div class="zav-clx-pack-top">
+                  <div class="zav-clx-pack-left">
+                    <span class="zav-clx-radio"><span class="zav-clx-radio-dot"></span></span>
+                    <div>
+                      <div class="zav-clx-pack-title-row">
+                        <span class="zav-clx-pack-name">{{ p_name }}</span>
+                        <span class="zav-clx-pack-tag">{{ p_tag }}</span>
+                      </div>
+                      <div class="zav-clx-pack-desc">{{ p_desc }}</div>
+                      {% if cur_p >= 6900 %}
+                        <div class="zav-clx-pack-ship">🚚 FREE Tracked US Shipping</div>
+                      {% endif %}
+                    </div>
+                  </div>
+                  <div class="zav-clx-pack-right">
+                    <div class="zav-clx-pack-price">{{ cur_p | money }}</div>
+                    {% if cur_c > cur_p %}<div class="zav-clx-pack-cmp">{{ cur_c | money }}</div>{% endif %}
+                    {% if tier_num > 1 %}
+                      <div class="zav-clx-pack-unit">{{ cur_p | divided_by: tier_num | money }} / {{ unit_lbl | downcase }}</div>
+                    {% endif %}
+                  </div>
+                </div>
+
+                {% if has_color_opt %}
+                  <div class="zav-clx-unit-box" onclick="event.stopPropagation();">
+                    {% for u_idx in (1..tier_num) %}
+                      <div class="zav-clx-unit-row" data-unit="{{ u_idx }}">
+                        <span class="zav-clx-unit-lbl">{{ unit_lbl }} {{ u_idx }} {{ color_opt.name }}</span>
+                        <div class="zav-clx-unit-opts">
+                          {% for val in color_opt.values %}
+                            {%- assign dot_hex = '#18181B' -%}
+                            {%- if val contains 'Coffee' or val contains 'Brown' -%}{%- assign dot_hex = '#5C3A21' -%}{%- endif -%}
+                            {%- assign is_def = false -%}
+                            {%- if u_idx == 1 and forloop.first -%}{%- assign is_def = true -%}{%- endif -%}
+                            {%- if u_idx == 2 and forloop.index == 2 -%}{%- assign is_def = true -%}{%- endif -%}
+                            {%- if u_idx == 2 and color_opt.values.size == 1 and forloop.first -%}{%- assign is_def = true -%}{%- endif -%}
+                            {%- if u_idx == 3 and forloop.first -%}{%- assign is_def = true -%}{%- endif -%}
+                            <button
+                              type="button"
+                              class="zav-clx-color-btn {% if is_def %}is-active{% endif %}"
+                              data-tier="{{ tier_num }}"
+                              data-unit="{{ u_idx }}"
+                              data-val="{{ val | escape }}"
+                              onclick="zavClxPickColor({{ tier_num }}, {{ u_idx }}, '{{ val | escape }}', this)"
+                            >
+                              <span class="zav-clx-color-dot" style="background: {{ dot_hex }};"></span>
+                              <span>{{ val }}</span>
+                            </button>
+                          {% endfor %}
+                        </div>
+                      </div>
+                    {% endfor %}
+                  </div>
+                {% endif %}
+              </div>
+            {% endfor %}
+          </div>
+
+          <div class="zav-clx-savings-bar" id="zavClxSavingsBar">
+            You save {{ save1 | money }} on this order
+          </div>
+
+          <button type="button" class="zav-clx-cta-btn" id="zavClxAtcBtn" onclick="zavClxAddToCart()">
+            <span class="zav-clx-cta-main" id="zavClxCtaMain">🛍️ GET YOURS NOW · {{ p1 | money }}</span>
+            <span class="zav-clx-cta-sub">FREE US SHIPPING $69+ · 90-DAY MONEY-BACK GUARANTEE</span>
+          </button>
+
+          <!-- Official Shopify Payment Icons -->
+          <div class="zav-clx-pay-row" aria-label="Accepted Payment Methods">
+            {%- assign pays = 'visa,master,american_express,apple_pay,google_pay,shopify_pay,paypal' | split: ',' -%}
+            {%- for pt in pays -%}
+              {{ pt | payment_type_svg_tag: class: 'zav-clx-pay-svg' }}
+            {%- endfor -%}
+          </div>
+
+          <!-- 3 Trust Columns -->
+          <div class="zav-clx-trust-3">
+            <div><span>🚚</span><span>Free US Shipping $69+</span></div>
+            <div><span>🛡️</span><span>90-Day Guarantee</span></div>
+            <div><span>💬</span><span>24/7 Support</span></div>
+          </div>
+
+          <!-- 3-Step Delivery Timeline -->
+          <div class="zav-clx-timeline-card">
+            <div class="zav-clx-tl-head">🚚 Ships within 24–48 hours with tracked US delivery</div>
+            <div class="zav-clx-tl-steps">
+              <div class="zav-clx-tl-step is-now">
+                <div class="zav-clx-tl-dot">✓</div>
+                <div class="zav-clx-tl-title">Ordered</div>
+                <div class="zav-clx-tl-sub">Today</div>
+              </div>
+              <div class="zav-clx-tl-step">
+                <div class="zav-clx-tl-dot">📦</div>
+                <div class="zav-clx-tl-title">Shipped</div>
+                <div class="zav-clx-tl-sub">Dispatched within 24–48h with USPS / UPS tracking</div>
+              </div>
+              <div class="zav-clx-tl-step">
+                <div class="zav-clx-tl-dot">🏠</div>
+                <div class="zav-clx-tl-title">Delivered</div>
+                <div class="zav-clx-tl-sub">Fast tracked doorstep delivery in 3–5 business days</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mini Photo Review Quote -->
+          {% if section.settings.quote_text != blank %}
+            <div class="zav-clx-quote-card">
+              {% if section.settings.quote_img_url != blank %}
+                <img class="zav-clx-quote-ava" src="{{ section.settings.quote_img_url }}" alt="{{ section.settings.quote_author | escape }}" loading="lazy">
+              {% endif %}
+              <div>
+                <p class="zav-clx-quote-txt">“{{ section.settings.quote_text }}”</p>
+                <div class="zav-clx-quote-auth">{{ section.settings.quote_author }} <span>✓ Verified buyer</span></div>
+              </div>
+            </div>
+          {% endif %}
+
+          <!-- 3 Clean Accordions -->
+          <div class="zav-clx-accs">
+            {% for i in (1..3) %}
+              {%- assign tk = 'acc_' | append: i | append: '_title' -%}
+              {%- assign bk = 'acc_' | append: i | append: '_body' -%}
+              {% if section.settings[tk] != blank %}
+                <div class="zav-clx-acc-item {% if i == 1 %}is-open{% endif %}">
+                  <button type="button" class="zav-clx-acc-btn" onclick="this.parentElement.classList.toggle('is-open'); this.querySelector('.zav-clx-acc-icon').textContent = this.parentElement.classList.contains('is-open') ? '×' : '+';">
+                    <span>{{ section.settings[tk] }}</span>
+                    <span class="zav-clx-acc-icon">{% if i == 1 %}×{% else %}+{% endif %}</span>
+                  </button>
+                  <div class="zav-clx-acc-body">{{ section.settings[bk] }}</div>
+                </div>
+              {% endif %}
+            {% endfor %}
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+(function() {
+  var variants = {{ product.variants | json }};
+  var hasColor = {{ has_color_opt | json }};
+  var colorLabel = {{ color_opt.name | default: 'Color' | json }};
+  var curTier = 1;
+  var curImgIdx = 0;
+  var unitColors = { 1: {}, 2: {}, 3: {} };
+
+  // Seed default unit colors from active buttons
+  document.querySelectorAll('.zav-clx-color-btn.is-active').forEach(function(b) {
+    var t = parseInt(b.getAttribute('data-tier'), 10);
+    var u = parseInt(b.getAttribute('data-unit'), 10);
+    unitColors[t][u] = b.getAttribute('data-val');
+  });
+
+  function fmtMoney(cents) {
+    return '$' + (cents / 100).toFixed(2);
+  }
+
+  function findVar(tier, colorVal) {
+    var match = variants.find(function(v) {
+      var vt = (v.title || '').toLowerCase();
+      var tierOk = vt.indexOf(tier + ' unit') !== -1 || vt.indexOf(tier + ' kit') !== -1 || vt.indexOf(tier + ' pair') !== -1;
+      if (!tierOk) return false;
+      if (hasColor && colorVal) {
+        return vt.indexOf(colorVal.toLowerCase()) !== -1;
+      }
+      return true;
+    });
+    return match || variants[tier - 1] || variants[0];
+  }
+
+  function syncUI() {
+    var c1 = unitColors[curTier] && unitColors[curTier][1];
+    var v = findVar(curTier, c1);
+    if (!v) return;
+    var pEl = document.getElementById('zavClxHeaderPrice');
+    var cEl = document.getElementById('zavClxHeaderCmp');
+    var sEl = document.getElementById('zavClxSavingsBar');
+    var ctaEl = document.getElementById('zavClxCtaMain');
+    if (pEl) pEl.textContent = fmtMoney(v.price);
+    if (cEl && v.compare_at_price) cEl.textContent = fmtMoney(v.compare_at_price);
+    var saved = Math.max(0, (v.compare_at_price || v.price) - v.price);
+    if (sEl) sEl.textContent = 'You save ' + fmtMoney(saved) + ' on this order';
+    if (ctaEl) ctaEl.textContent = '🛍️ GET YOURS NOW · ' + fmtMoney(v.price);
+  }
+
+  window.zavClxSetImg = function(idx) {
+    var thumbs = document.querySelectorAll('#zavClxThumbs .zav-clx-thumb');
+    if (!thumbs.length) return;
+    curImgIdx = (idx + thumbs.length) % thumbs.length;
+    var main = document.getElementById('zavClxMainImg');
+    if (main) main.src = thumbs[curImgIdx].getAttribute('data-src');
+    thumbs.forEach(function(t, i) { t.classList.toggle('is-active', i === curImgIdx); });
+  };
+
+  window.zavClxStepImg = function(delta) {
+    window.zavClxSetImg(curImgIdx + delta);
+  };
+
+  window.zavClxSelectPack = function(tier) {
+    curTier = tier;
+    document.querySelectorAll('.zav-clx-pack').forEach(function(p) {
+      p.classList.toggle('is-selected', parseInt(p.getAttribute('data-tier'), 10) === tier);
+    });
+    syncUI();
+  };
+
+  window.zavClxPickColor = function(tier, unitIdx, val, btn) {
+    unitColors[tier][unitIdx] = val;
+    var row = btn.closest('.zav-clx-unit-row');
+    if (row) {
+      row.querySelectorAll('.zav-clx-color-btn').forEach(function(b) { b.classList.remove('is-active'); });
+      btn.classList.add('is-active');
+    }
+    if (curTier !== tier) window.zavClxSelectPack(tier);
+    else syncUI();
+  };
+
+  window.zavClxAddToCart = function() {
+    var c1 = unitColors[curTier] && unitColors[curTier][1];
+    var v = findVar(curTier, c1);
+    if (!v) return;
+    var btn = document.getElementById('zavClxAtcBtn');
+    var mainSpan = document.getElementById('zavClxCtaMain');
+    var prevTxt = mainSpan ? mainSpan.textContent : '';
+    if (btn) btn.disabled = true;
+    if (mainSpan) mainSpan.textContent = 'ADDING TO BAG...';
+
+    var payload = { id: v.id, quantity: 1 };
+    if (hasColor) {
+      var props = {};
+      for (var u = 1; u <= curTier; u++) {
+        props['Unit ' + u + ' ' + colorLabel] = unitColors[curTier][u] || c1 || '';
+      }
+      payload.properties = props;
+    }
+
+    fetch('/cart/add.js', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ items: [payload] })
+    })
+    .then(function(r) { if (!r.ok) throw new Error('Cart error'); return r.json(); })
+    .then(function() {
+      if (mainSpan) mainSpan.textContent = 'ADDED TO BAG ✓';
+      if (typeof window.zvhcRefreshCartDrawer === 'function') window.zvhcRefreshCartDrawer();
+      setTimeout(function() {
+        if (btn) btn.disabled = false;
+        if (mainSpan) mainSpan.textContent = prevTxt;
+      }, 1200);
+    })
+    .catch(function() {
+      if (btn) btn.disabled = false;
+      if (mainSpan) mainSpan.textContent = prevTxt;
+    });
+  };
+})();
+</script>
+
+{% schema %}
+{
+  "name": "Corelux 2.0 Buybox",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Top Pill Eyebrow" },
+    { "type": "text", "id": "rating_text", "label": "Rating Text" },
+    { "type": "text", "id": "title", "label": "Product Title" },
+    { "type": "text", "id": "submeta", "label": "Subtitle / Meta Line" },
+    { "type": "textarea", "id": "intro", "label": "Intro Paragraph" },
+    { "type": "text", "id": "benefit_1", "label": "Benefit 1" },
+    { "type": "text", "id": "benefit_2", "label": "Benefit 2" },
+    { "type": "text", "id": "benefit_3", "label": "Benefit 3" },
+    { "type": "text", "id": "benefit_4", "label": "Benefit 4" },
+    { "type": "text", "id": "promo_text", "label": "Promo Bar Text" },
+    { "type": "text", "id": "pack_heading", "label": "Pack Label", "default": "CHOOSE YOUR PACK & COLORS" },
+    { "type": "text", "id": "unit_label", "label": "Unit Label", "default": "Holster" },
+    { "type": "text", "id": "t1_name", "label": "Tier 1 Name", "default": "Buy 1 Holster" },
+    { "type": "text", "id": "t1_tag", "label": "Tier 1 Tag", "default": "SAVE 50%" },
+    { "type": "text", "id": "t1_desc", "label": "Tier 1 Desc" },
+    { "type": "text", "id": "t2_name", "label": "Tier 2 Name", "default": "Buy 2 Holsters" },
+    { "type": "text", "id": "t2_tag", "label": "Tier 2 Tag", "default": "EXTRA 15% OFF" },
+    { "type": "text", "id": "t2_desc", "label": "Tier 2 Desc" },
+    { "type": "text", "id": "t3_name", "label": "Tier 3 Name", "default": "Buy 3 Holsters" },
+    { "type": "text", "id": "t3_tag", "label": "Tier 3 Tag", "default": "EXTRA 25% OFF" },
+    { "type": "text", "id": "t3_desc", "label": "Tier 3 Desc" },
+    { "type": "text", "id": "quote_img_url", "label": "Quote Avatar URL" },
+    { "type": "textarea", "id": "quote_text", "label": "Quote Text" },
+    { "type": "text", "id": "quote_author", "label": "Quote Author" },
+    { "type": "text", "id": "acc_1_title", "label": "Accordion 1 Title" },
+    { "type": "textarea", "id": "acc_1_body", "label": "Accordion 1 Body" },
+    { "type": "text", "id": "acc_2_title", "label": "Accordion 2 Title" },
+    { "type": "textarea", "id": "acc_2_body", "label": "Accordion 2 Body" },
+    { "type": "text", "id": "acc_3_title", "label": "Accordion 3 Title" },
+    { "type": "textarea", "id": "acc_3_body", "label": "Accordion 3 Body" }
+  ],
+  "presets": [{ "name": "Corelux 2.0 Buybox" }]
+}
+{% endschema %}
