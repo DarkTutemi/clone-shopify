@@ -23,7 +23,8 @@
 /* 1. Buybox Grid */
 .zav-clx-buybox { padding: 32px 0 56px; background: #FFFFFF; }
 .zav-clx-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 44px; align-items: start; }
-.zav-clx-gallery { position: sticky; top: 88px; }
+.zav-clx-gallery { position: sticky; top: 88px; min-width: 0; max-width: 100%; }
+.zav-clx-info { min-width: 0; max-width: 100%; }
 .zav-clx-main-media {
   position: relative;
   border-radius: 16px;
@@ -422,7 +423,7 @@
 
 /* Responsive */
 @media (max-width: 960px) {
-  .zav-clx-grid { grid-template-columns: 1fr; gap: 24px; }
+  .zav-clx-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; }
   .zav-clx-gallery { position: static; }
   .zav-clx-vstrip-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
   .zav-clx-feats-grid { grid-template-columns: 1fr; gap: 16px; }
