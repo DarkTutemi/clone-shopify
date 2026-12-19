@@ -385,21 +385,20 @@
     if (lb) lb.classList.remove('is-open');
   };
 
-  // Sticky Add-to-Cart IntersectionObserver
+  // Deterministic Sticky Add-to-Cart on scroll (Mobile & Desktop)
   var atcBtnEl = document.getElementById('zavClxAtcBtn');
   var stickyBarEl = document.getElementById('zavClxStickyBar');
-  if (atcBtnEl && stickyBarEl && 'IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function(entries) {
-      entries.forEach(function(e) {
-        if (!e.isIntersecting && e.boundingClientRect.top < 0) {
-          stickyBarEl.classList.add('is-visible');
-        } else {
-          stickyBarEl.classList.remove('is-visible');
-        }
-      });
-    }, { threshold: 0 });
-    io.observe(atcBtnEl);
+  function updateStickyBar() {
+    if (!atcBtnEl || !stickyBarEl) return;
+    var rect = atcBtnEl.getBoundingClientRect();
+    if (rect.bottom < 40) {
+      stickyBarEl.classList.add('is-visible');
+    } else {
+      stickyBarEl.classList.remove('is-visible');
+    }
   }
+  window.addEventListener('scroll', updateStickyBar, { passive: true });
+  updateStickyBar();
 
   window.zavClxSetImg = function(idx) {
     var thumbs = document.querySelectorAll('#zavClxThumbs .zav-clx-thumb');
