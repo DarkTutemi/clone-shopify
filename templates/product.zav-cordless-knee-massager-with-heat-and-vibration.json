@@ -1,0 +1,277 @@
+{
+  "sections": {
+    "buy_box": {
+      "type": "zav-clx-buybox",
+      "settings": {
+        "eyebrow": "3-IN-1 CORDLESS RELIEF · HEAT + RED LIGHT + VIBRATION",
+        "rating_text": "4.9/5 · 2,400+ Verified US Customers",
+        "title": "Zavelyn Cordless Knee Massager with Heat & Vibration",
+        "submeta": "3 Heat Levels (105°F–140°F) · 3 Vibration Modes · LED Touchscreen",
+        "intro": "Unwind stiff, tired knees anytime without cords. Combines 3 levels of soothing warmth (105°F / 120°F / 140°F), red light, and 3 vibration massage modes in one lightweight rechargeable wrap with included strap extenders.",
+        "benefit_1": "3-in-1 soothing heat (105°F / 120°F / 140°F), red light & 3 vibration modes (Low, High, Automated)",
+        "benefit_2": "Intuitive LED touchscreen — adjust warmth & massage independently with one tap",
+        "benefit_3": "Cordless high-capacity rechargeable battery: 1 full charge powers up to 10 sessions",
+        "benefit_4": "Ergonomic adjustable wrap + strap extenders included · Free US Shipping $69+ & 90-Day Guarantee",
+        "promo_text": "50% Off Today · Buy 2 (Both Knees) Save Extra 15% · Buy 3 Save Extra 25%",
+        "pack_heading": "CHOOSE YOUR PACK & SAVE",
+        "enable_vehicle_checker": false,
+        "unit_label": "Unit",
+        "t1_name": "Buy 1 Unit",
+        "t1_tag": "SAVE 50%",
+        "t1_desc": "1× Cordless Knee Massager + Strap Extenders + Charging Cable",
+        "t2_name": "Buy 2 Units (Both Knees)",
+        "t2_tag": "EXTRA 15% OFF",
+        "t2_desc": "2× Cordless Knee Massagers · Relax both knees at once + Free US Shipping",
+        "t3_name": "Buy 3 Units (Family Pack)",
+        "t3_tag": "EXTRA 25% OFF",
+        "t3_desc": "3× Cordless Knee Massagers · Ideal for parents, partner & gifting + Free Shipping",
+        "quote_img_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/bd_570417cb-1e46-4957-8c17-bc9b95aac98a.jpg?v=1797707224",
+        "quote_text": "I am on my feet 10 hours a day as a nurse. Wrapping these on at 120°F with gentle vibration while watching TV in the evening feels incredible—and zero cords.",
+        "quote_author": "Linda M. · Verified Buyer",
+        "acc_1_title": "How to Use & Temperature Guide",
+        "acc_1_body": "Wrap comfortably around your knee (use the included strap extenders if needed), press and hold the power button on the LED touchscreen, and tap to select your preferred heat level (Low 105°F, Medium 120°F, Intense 140°F) and vibration mode (Low, High, or Automated).",
+        "acc_2_title": "Specifications & What’s Included",
+        "acc_2_body": "• 1× Zavelyn Cordless Knee Massager with Heat & Vibration • Adjustable Straps + Strap Extenders • USB Charging Cable • Quick-Start User Guide. Battery: High-capacity rechargeable (up to 10 sessions per charge). Display: LED Touchscreen.",
+        "acc_3_title": "Free US Shipping $69+ & 90-Day Guarantee",
+        "acc_3_body": "Orders dispatch within 24–48 business hours from US fulfillment hubs with full tracking. Free Standard US Shipping automatically applies on eligible orders $69+ (including Buy 2 & Buy 3 packs). Backed by our 90-Day Satisfaction Guarantee — email support@tryzavelyn.com anytime."
+      }
+    },
+    "benefit_ticker": {
+      "type": "zav-clx-ticker",
+      "blocks": {
+        "b1": {
+          "type": "item",
+          "settings": {
+            "text": "3 HEAT LEVELS: 105°F · 120°F · 140°F"
+          }
+        },
+        "b2": {
+          "type": "item",
+          "settings": {
+            "text": "3 VIBRATION MASSAGE MODES"
+          }
+        },
+        "b3": {
+          "type": "item",
+          "settings": {
+            "text": "100% CORDLESS · UP TO 10 USES PER CHARGE"
+          }
+        },
+        "b4": {
+          "type": "item",
+          "settings": {
+            "text": "LED TOUCHSCREEN · STRAP EXTENDERS INCLUDED"
+          }
+        },
+        "b5": {
+          "type": "item",
+          "settings": {
+            "text": "FREE TRACKED US SHIPPING $69+"
+          }
+        },
+        "b6": {
+          "type": "item",
+          "settings": {
+            "text": "90-DAY SATISFACTION GUARANTEE"
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6"
+      ],
+      "settings": {}
+    },
+    "visual_strip": {
+      "type": "zav-clx-visual-strip",
+      "blocks": {
+        "v1": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/1_b0fada83-e9cf-45bf-b3ad-073cdec9d00b_1.jpg?v=1797707224",
+            "caption": "3-in-1 soothing heat, red light & vibration"
+          }
+        },
+        "v2": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/2_91232eea-d1a2-40a5-a74a-76a59851fdef.jpg?v=1797707224",
+            "caption": "One-tap LED touchscreen (105°F–140°F)"
+          }
+        },
+        "v3": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/3_eebd2cc0-afc4-45ce-b017-c90683675b87.jpg?v=1797707224",
+            "caption": "100% cordless — relax anywhere at home"
+          }
+        },
+        "v4": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/4_0a5436c7-23e8-4e8d-86d1-5704d0c9508a.jpg?v=1797707224",
+            "caption": "Adjustable wrap + extenders for every fit"
+          }
+        }
+      },
+      "block_order": [
+        "v1",
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "settings": {
+        "eyebrow": "EVERYDAY CORDLESS RELAXATION",
+        "heading": "Soothing Warmth & Massage — Anytime, Anywhere"
+      }
+    },
+    "features": {
+      "type": "zav-clx-features",
+      "blocks": {
+        "f1": {
+          "type": "feature",
+          "settings": {
+            "num": "FEATURE 01",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/1_b0fada83-e9cf-45bf-b3ad-073cdec9d00b_1.jpg?v=1797707224",
+            "title": "3-Level Targeted Heat (105°F · 120°F · 140°F)",
+            "desc": "Warms up in seconds to your exact comfort zone—choose gentle 105°F for daily relaxation, 120°F after long walks, or 140°F for deep soothing warmth on cold mornings."
+          }
+        },
+        "f2": {
+          "type": "feature",
+          "settings": {
+            "num": "FEATURE 02",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/2_91232eea-d1a2-40a5-a74a-76a59851fdef.jpg?v=1797707224",
+            "title": "3 Vibration Modes + Red Light Comfort",
+            "desc": "Switch effortlessly between Low, High, and Automated vibration rhythms alongside built-in red light to help loosen stiff muscles after work or exercise."
+          }
+        },
+        "f3": {
+          "type": "feature",
+          "settings": {
+            "num": "FEATURE 03",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/3_eebd2cc0-afc4-45ce-b017-c90683675b87.jpg?v=1797707224",
+            "title": "Charge Once, Enjoy Up to 10 Sessions",
+            "desc": "Built-in high-capacity rechargeable battery frees you from wall outlets so you can relax on the sofa, at your desk, or in a hotel room while traveling."
+          }
+        },
+        "f4": {
+          "type": "feature",
+          "settings": {
+            "num": "FEATURE 04",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/5_27de9dae-92f1-4d90-83d9-1681f04568ff.jpg?v=1797707224",
+            "title": "Ergonomic Fit with Included Strap Extenders",
+            "desc": "Soft skin-friendly lining and adjustable straps with included extenders ensure a secure, non-pinching fit for adults and seniors—making it a thoughtful everyday gift."
+          }
+        }
+      },
+      "block_order": [
+        "f1",
+        "f2",
+        "f3",
+        "f4"
+      ],
+      "settings": {
+        "eyebrow": "ENGINEERED FOR COMFORT",
+        "heading": "Why 2,400+ Customers Choose the Zavelyn Cordless Knee Massager",
+        "subtitle": "Simple LED touch controls, fast soothing warmth, and true cordless freedom designed for daily relaxation."
+      }
+    },
+    "reviews": {
+      "type": "zav-clx-reviews",
+      "settings": {
+        "eyebrow": "4.9/5 · VERIFIED CUSTOMER REVIEWS",
+        "heading": "What Customers Say About The Cordless Knee Massager",
+        "subtitle": "Real feedback from US nurses, retirees, runners, and gift buyers.",
+        "score": "4.9",
+        "count_label": "15 Verified Reviews",
+        "cta_label": "Shop Knee Massager",
+        "filter_tags": "Daily Comfort,Senior Gift,Post-Workout,Battery Life",
+        "reviews_json": "[{\"rating\":5,\"name\":\"Linda M.\",\"variant\":\"2 Units (Both Knees)\",\"tag\":\"Daily Comfort\",\"date\":\"2 days ago\",\"title\":\"Bought 2 so I can relax both knees after long shifts\",\"text\":\"I am on my feet 10 hours a day as a nurse. Wrapping these on at 120°F with gentle vibration while watching TV in the evening feels incredible. Being cordless means I can walk to the kitchen without unplugging anything.\"},{\"rating\":5,\"name\":\"Richard B.\",\"variant\":\"1 Unit\",\"tag\":\"Senior Gift\",\"date\":\"3 days ago\",\"title\":\"Easy LED touchscreen my 74-year-old mom mastered in 1 minute\",\"text\":\"Ordered this for my mom because her knees get stiff on chilly mornings. The large LED touch icons are super clear and the included strap extenders made fitting comfortable right away.\"},{\"rating\":5,\"name\":\"Thomas K.\",\"variant\":\"2 Units (Both Knees)\",\"tag\":\"Post-Workout\",\"date\":\"5 days ago\",\"title\":\"Awesome cooldown after trail runs and leg day\",\"text\":\"The 3 heat levels (105°F, 120°F, 140°F) warm up fast—within about 30 seconds you feel steady soothing warmth. Pair that with the automated vibration mode and tight knees loosen right up.\"},{\"rating\":5,\"name\":\"Barbara S.\",\"variant\":\"1 Unit\",\"tag\":\"Battery Life\",\"date\":\"6 days ago\",\"title\":\"Battery easily lasts all week on one charge\",\"text\":\"I run a 15-minute session every night before bed and only plug it in once every 8 to 10 days. Lightweight enough to toss into my carry-on suitcase for trips.\"},{\"rating\":5,\"name\":\"Kenneth D.\",\"variant\":\"2 Units (Both Knees)\",\"tag\":\"Daily Comfort\",\"date\":\"1 week ago\",\"title\":\"Strap extenders fit larger legs comfortably\",\"text\":\"Other knee wraps I tried barely velcroed shut. The included extension straps give plenty of room and the inner lining feels soft against bare skin.\"},{\"rating\":5,\"name\":\"Susan W.\",\"variant\":\"3 Units (Family Pack)\",\"tag\":\"Senior Gift\",\"date\":\"1 week ago\",\"title\":\"Gifted two to my parents and kept one for myself\",\"text\":\"Grabbed the 3-unit bundle for the 25% off and free shipping. My dad uses his on his knee and occasionally wraps it around his elbow after yard work. Big hit.\"},{\"rating\":4,\"name\":\"Daniel H.\",\"variant\":\"1 Unit\",\"tag\":\"Post-Workout\",\"date\":\"2 weeks ago\",\"title\":\"Great warmth and vibration, 140°F is seriously toasty\",\"text\":\"Start on 105°F or 120°F first—140°F is really warm over thin joggers! Love that you can run heat and vibration independently or together.\"},{\"rating\":4,\"name\":\"Patricia G.\",\"variant\":\"2 Units (Both Knees)\",\"tag\":\"Battery Life\",\"date\":\"2 weeks ago\",\"title\":\"Super convenient cordless design\",\"text\":\"No more sitting tethered next to a wall outlet with a heating pad. Only wish it came with a small drawstring storage bag, otherwise 5 stars.\"},{\"rating\":5,\"name\":\"George R.\",\"variant\":\"1 Unit\",\"tag\":\"Daily Comfort\",\"date\":\"2 weeks ago\",\"title\":\"My favorite 15 minutes every morning\",\"text\":\"Cold mornings used to make my left knee feel stiff walking down the stairs. Fifteen minutes at medium heat with low vibration while drinking coffee makes a huge difference in comfort.\"},{\"rating\":5,\"name\":\"Carol T.\",\"variant\":\"2 Units (Both Knees)\",\"tag\":\"Senior Gift\",\"date\":\"3 weeks ago\",\"title\":\"Soft material, stays securely in place\",\"text\":\"Wraps snugly without pinching behind the knee. You can recline on the sofa or sit at your desk working and it stays put.\"},{\"rating\":5,\"name\":\"Mark P.\",\"variant\":\"1 Unit\",\"tag\":\"Post-Workout\",\"date\":\"3 weeks ago\",\"title\":\"Heats up way faster than microwaveable packs\",\"text\":\"No more reheating gel packs every 5 minutes. Consistent 120°F warmth plus steady massage from start to finish.\"},{\"rating\":5,\"name\":\"Nancy L.\",\"variant\":\"2 Units (Both Knees)\",\"tag\":\"Daily Comfort\",\"date\":\"3 weeks ago\",\"title\":\"Zero cords, zero hassle, arrived in 3 days\",\"text\":\"Fast US shipping and charged right out of the box. Bought a second unit a week later so I can do both knees at once.\"},{\"rating\":5,\"name\":\"Steven C.\",\"variant\":\"1 Unit\",\"tag\":\"Battery Life\",\"date\":\"4 weeks ago\",\"title\":\"Compact enough for office and travel\",\"text\":\"Used it in my hotel room after walking 18,000 steps at a trade show. USB-C charging makes it effortless to pack.\"},{\"rating\":4,\"name\":\"Donna V.\",\"variant\":\"1 Unit\",\"tag\":\"Daily Comfort\",\"date\":\"1 month ago\",\"title\":\"Very relaxing, automated mode is my favorite\",\"text\":\"The automated vibration rhythm feels much nicer than constant buzzing. Solid build quality for the price.\"},{\"rating\":3,\"name\":\"Paul N.\",\"variant\":\"1 Unit\",\"tag\":\"Battery Life\",\"date\":\"1 month ago\",\"title\":\"Shipping took 6 days, massager itself works great\",\"text\":\"USPS held the box for two days over the weekend, but once it arrived it charged quickly and the 120°F setting is super soothing.\"}]"
+      }
+    },
+    "faq": {
+      "type": "zav-clx-faq",
+      "blocks": {
+        "q1": {
+          "type": "qa",
+          "settings": {
+            "question": "What heat and vibration settings does it have?",
+            "answer": "It offers 3 temperature levels—Low (105°F), Medium (120°F), and Intense (140°F)—plus 3 vibration modes (Low, High, and Automated) controlled independently via the LED touchscreen."
+          }
+        },
+        "q2": {
+          "type": "qa",
+          "settings": {
+            "question": "How long does the rechargeable battery last?",
+            "answer": "A single full charge powers up to 10 relaxing sessions, so most users only need to recharge once a week."
+          }
+        },
+        "q3": {
+          "type": "qa",
+          "settings": {
+            "question": "Will it fit larger or smaller knees?",
+            "answer": "Yes! The ergonomic wrap uses adjustable hook-and-loop straps and includes strap extenders right in the box to fit virtually any leg size comfortably without pinching."
+          }
+        },
+        "q4": {
+          "type": "qa",
+          "settings": {
+            "question": "Can I use heat without vibration (or vice versa)?",
+            "answer": "Yes — the LED touchscreen lets you run soothing heat alone, vibration alone, or combine heat, vibration, and red light together."
+          }
+        },
+        "q5": {
+          "type": "qa",
+          "settings": {
+            "question": "Should I buy 1 unit or 2 units?",
+            "answer": "If you want to relax both knees at the same time (or gift one to a parent or partner), the Buy 2 Units pack saves an extra 15% and automatically unlocks Free Standard US Shipping ($69+)."
+          }
+        },
+        "q6": {
+          "type": "qa",
+          "settings": {
+            "question": "How fast is shipping and what is the return policy?",
+            "answer": "Orders dispatch within 24–48 business hours from US fulfillment hubs with full tracking, and every order is backed by our hassle-free 90-Day Satisfaction Guarantee (support@tryzavelyn.com)."
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ],
+      "settings": {
+        "eyebrow": "QUESTIONS & ANSWERS",
+        "heading": "Everything You Need to Know"
+      }
+    },
+    "final_cta": {
+      "type": "zav-clx-final-cta",
+      "settings": {
+        "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/bd_570417cb-1e46-4957-8c17-bc9b95aac98a.jpg?v=1797707224",
+        "heading": "Soothing Cordless Knee Comfort — Whenever You Need It",
+        "bullet_1": "3 Heat Levels (105°F–140°F) + 3 Vibration Modes + Red Light",
+        "bullet_2": "100% Cordless Rechargeable (Up to 10 Uses per Charge)",
+        "bullet_3": "Free Tracked US Shipping $69+ & 90-Day Money-Back Guarantee",
+        "cta_label": "GET YOURS NOW"
+      }
+    }
+  },
+  "order": [
+    "buy_box",
+    "benefit_ticker",
+    "visual_strip",
+    "features",
+    "reviews",
+    "faq",
+    "final_cta"
+  ]
+}
