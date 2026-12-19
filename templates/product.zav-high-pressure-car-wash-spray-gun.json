@@ -92,28 +92,28 @@
         "v1": {
           "type": "card",
           "settings": {
-            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w500_8395e423-07ce-43d6-a16a-86b6cd9ee4ec.jpg?v=1797707982",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w500_753d6ab9-2845-4725-8689-d1fccd916bd3.webp?v=1797712292",
             "caption": "Blasts mud & grime off cars and trucks"
           }
         },
         "v2": {
           "type": "card",
           "settings": {
-            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w500_be69e327-d927-43ac-8efd-2c21b1e68431.jpg?v=1797707982",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w500_92aadffd-1db2-48c0-97d4-312fa97c203f.avif?v=1797712196",
             "caption": "5 quick-connect nozzle angles included"
           }
         },
         "v3": {
           "type": "card",
           "settings": {
-            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w450_0ef59a1e-f4a2-47cd-a94a-4b847016c1e6.png?v=1797707982",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w500_f3bd6183-38ca-4114-8fce-617070e48726.avif?v=1797712304",
             "caption": "Leak-free brass standard hose fit"
           }
         },
         "v4": {
           "type": "card",
           "settings": {
-            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w750_81f18576-4473-4f35-9c1c-6dd96a6e413e.jpg?v=1797707982",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w500_ec85f42c-afa4-480c-8868-13ea74a351b2.avif?v=1797712429",
             "caption": "Cleans patios, siding, windows & mowers"
           }
         }
@@ -154,7 +154,7 @@
           "type": "feature",
           "settings": {
             "num": "FEATURE 03",
-            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w450_0ef59a1e-f4a2-47cd-a94a-4b847016c1e6.png?v=1797707982",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w500_ec85f42c-afa4-480c-8868-13ea74a351b2.avif?v=1797712429",
             "title": "Smooth Ergonomic Handle Switch",
             "desc": "Control water flow effortlessly with the built-in handle switch instead of squeezing a tiring spring trigger through an entire truck wash."
           }
@@ -200,37 +200,43 @@
         "q1": {
           "type": "qa",
           "settings": {
-            "question": "Does this connect to a normal US garden hose?"
+            "question": "Does this connect to a normal US garden hose?",
+            "answer": ""
           }
         },
         "q2": {
           "type": "qa",
           "settings": {
-            "question": "What are the 5 included nozzle tips used for?"
+            "question": "What are the 5 included nozzle tips used for?",
+            "answer": ""
           }
         },
         "q3": {
           "type": "qa",
           "settings": {
-            "question": "Does it require electricity or a pressure washer machine?"
+            "question": "Does it require electricity or a pressure washer machine?",
+            "answer": ""
           }
         },
         "q4": {
           "type": "qa",
           "settings": {
-            "question": "Is the body plastic or metal?"
+            "question": "Is the body plastic or metal?",
+            "answer": ""
           }
         },
         "q5": {
           "type": "qa",
           "settings": {
-            "question": "How do I unlock Free US Shipping?"
+            "question": "How do I unlock Free US Shipping?",
+            "answer": ""
           }
         },
         "q6": {
           "type": "qa",
           "settings": {
-            "question": "What is the return guarantee?"
+            "question": "What is the return guarantee?",
+            "answer": ""
           }
         }
       },
