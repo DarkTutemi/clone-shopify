@@ -1,0 +1,267 @@
+{
+  "sections": {
+    "buy_box": {
+      "type": "zav-clx-buybox",
+      "settings": {
+        "eyebrow": "FULL 5-SEAT 9-PIECE LUXURY SET · AIRBAG SAFE · WATERPROOF",
+        "rating_text": "4.8/5 · 8,300+ Verified Car Owners",
+        "title": "Zavelyn 9-Piece Universal Fit Leather Car Seat Cover Set",
+        "submeta": "5-Layer Waterproof Vegan Leather · 11 Colors · Tool-Free Setup",
+        "intro": "Transform worn or stained car seats in minutes with 360° waterproof leather protection. Precision-stitched 5-layer vegan leather engineered for 95%+ of 5-seat sedans, SUVs, crossovers, and trucks—compatible with side airbags, heated, and ventilated seats.",
+        "benefit_1": "Full 9-piece 5-seat set: 2 front covers, 1 rear backrest, 1 rear bench & 5 headrest covers",
+        "benefit_2": "5-layer waterproof, scratch-resistant vegan leather wipes clean of spills & pet hair in seconds",
+        "benefit_3": "Breakaway side-airbag stitching + breathable perforated center safe for heated & cooled seats",
+        "benefit_4": "Tool-free universal installation in 25–35 minutes · Free US Shipping Included & 90-Day Guarantee",
+        "promo_text": "50% Off Today · Free Tracked US Shipping Included",
+        "pack_heading": "CHOOSE YOUR COLOR",
+        "unit_label": "Set",
+        "quote_img_url": "https://trycorelux.com/cdn/shop/files/gs_23.webp?v=1797571910&width=160",
+        "quote_text": "The Black & Scarlet Red diamond stitching completely transformed my worn cloth seats. Even my mechanic thought I paid $1,500 for custom reupholstery.",
+        "quote_author": "Elena R. · Verified Buyer",
+        "acc_1_title": "Universal Fit & Compatibility",
+        "acc_1_body": "Engineered with stretchable side panels, 60/40 & 40/60 split-bench zippers, and adjustable straps to fit 95%+ of 5-seat sedans, SUVs, crossovers, hatchbacks, and pickup trucks with removable headrests. Seatbelt buckles and rear folding benches remain fully accessible.",
+        "acc_2_title": "What’s Included (Complete 9-Piece Set)",
+        "acc_2_body": "• 2× Front Seat Covers (Full Back & Bottom) • 1× Rear Backrest Cover (Split-Zipper Compatible) • 1× Rear Bench Seat Cover • 5× Independent Headrest Covers • Installation Hooks, Chucks & Step-by-Step Guide.",
+        "acc_3_title": "Free Tracked US Shipping & 90-Day Guarantee",
+        "acc_3_body": "Free Standard US Shipping is automatically included on every set (orders $69+). Dispatched within 24–48 business hours with full tracking, backed by our hassle-free 90-Day Satisfaction Guarantee — email support@tryzavelyn.com anytime."
+      }
+    },
+    "benefit_ticker": {
+      "type": "zav-clx-ticker",
+      "blocks": {
+        "b1": {
+          "type": "item",
+          "settings": {
+            "text": "FULL 9-PIECE 5-SEAT COVERAGE"
+          }
+        },
+        "b2": {
+          "type": "item",
+          "settings": {
+            "text": "5-LAYER WATERPROOF VEGAN LEATHER"
+          }
+        },
+        "b3": {
+          "type": "item",
+          "settings": {
+            "text": "100% SIDE AIRBAG COMPATIBLE"
+          }
+        },
+        "b4": {
+          "type": "item",
+          "settings": {
+            "text": "HEATED & VENTILATED SEAT SAFE"
+          }
+        },
+        "b5": {
+          "type": "item",
+          "settings": {
+            "text": "UNIVERSAL FIT · TOOL-FREE SETUP"
+          }
+        },
+        "b6": {
+          "type": "item",
+          "settings": {
+            "text": "FREE TRACKED US SHIPPING INCLUDED"
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6"
+      ],
+      "settings": {}
+    },
+    "visual_strip": {
+      "type": "zav-clx-visual-strip",
+      "blocks": {
+        "v1": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://trycorelux.com/cdn/shop/files/gs_22.webp?v=1797571910&width=800",
+            "caption": "360° luxury cabin upgrade for front & rear seats"
+          }
+        },
+        "v2": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://trycorelux.com/cdn/shop/files/gs_20.webp?v=1797571910&width=800",
+            "caption": "Waterproof 5-layer leather wipes clean in seconds"
+          }
+        },
+        "v3": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://trycorelux.com/cdn/shop/files/Heated_and_Ventilated_Seat_Interior.webp?v=1797571911&width=800",
+            "caption": "Compatible with heated & ventilated seats"
+          }
+        },
+        "v4": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://trycorelux.com/cdn/shop/files/gs_21.webp?v=1797571910&width=800",
+            "caption": "Breakaway stitching keeps side airbags unobstructed"
+          }
+        }
+      },
+      "block_order": [
+        "v1",
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "settings": {
+        "eyebrow": "360° CABIN PROTECTION",
+        "heading": "Luxury Interior Upgrade — Zero Reupholstery Cost"
+      }
+    },
+    "features": {
+      "type": "zav-clx-features",
+      "blocks": {
+        "f1": {
+          "type": "feature",
+          "settings": {
+            "num": "PROTECTION 01",
+            "image_url": "https://trycorelux.com/cdn/shop/files/gs_19.webp?v=1797571910&width=760",
+            "title": "Stops Spills, Pet Claws & Daily Wear Cold",
+            "desc": "Coffee spills, kids’ snacks, pet hair, keys, and UV fading slowly ruin factory upholstery. Our 5-layer waterproof composite leather shields every inch and wipes spotless with a damp cloth."
+          }
+        },
+        "f2": {
+          "type": "feature",
+          "settings": {
+            "num": "PROTECTION 02",
+            "image_url": "https://trycorelux.com/cdn/shop/files/Heated_and_Ventilated_Seat_Interior.webp?v=1797571911&width=760",
+            "title": "Breathable for Heated & Ventilated Seats",
+            "desc": "Micro-perforated center panels allow factory seat heaters and cooling fans to circulate cleanly so you never sacrifice year-round comfort."
+          }
+        },
+        "f3": {
+          "type": "feature",
+          "settings": {
+            "num": "PROTECTION 03",
+            "image_url": "https://trycorelux.com/cdn/shop/files/gs_3.webp?v=1797571911&width=760",
+            "title": "100% Side-Airbag & Seatbelt Compatible",
+            "desc": "Engineered with precision breakaway side seams and unobstructed buckle cutouts so factory safety systems deploy and latch without interference."
+          }
+        },
+        "f4": {
+          "type": "feature",
+          "settings": {
+            "num": "PROTECTION 04",
+            "image_url": "https://trycorelux.com/cdn/shop/files/gs_28.webp?v=1797571910&width=760",
+            "title": "Tool-Free 30-Minute Universal Fit",
+            "desc": "Anti-slip silicone backing, adjustable chucks, and split-bench rear zippers lock smoothly onto 95%+ of 5-seat cars, SUVs, and trucks with zero tools."
+          }
+        }
+      },
+      "block_order": [
+        "f1",
+        "f2",
+        "f3",
+        "f4"
+      ],
+      "settings": {
+        "eyebrow": "ENGINEERED FOR EVERY DRIVE",
+        "heading": "Why 8,300+ Drivers Upgrade Their Interior with Zavelyn",
+        "subtitle": "Built to protect new cars and revive older interiors — combining factory-style diamond stitching with everyday durability."
+      }
+    },
+    "reviews": {
+      "type": "zav-clx-reviews",
+      "settings": {
+        "eyebrow": "4.8/5 · 8,300+ VERIFIED BUYERS",
+        "heading": "Loved by Car, SUV & Truck Owners Worldwide",
+        "subtitle": "Verified buyer feedback across sedans, SUVs, crossovers & trucks.",
+        "score": "4.8",
+        "count_label": "8,300+ Verified Reviews",
+        "cta_label": "Choose Your Color Above",
+        "filter_tags": "Fit & Safety,Comfort & Look,Waterproof,Easy Setup",
+        "reviews_json": "[{\"rating\":5,\"name\":\"Marcus T.\",\"variant\":\"Midnight Black\",\"tag\":\"Fit & Safety\",\"date\":\"2 days ago\",\"photo\":\"https://trycorelux.com/cdn/shop/files/gs_23.webp?v=1797571910&width=600\",\"title\":\"Airbag-safe & zero sliding on my RAV4\",\"text\":\"I was worried about side airbags and loose fabric sliding around when getting in and out. The breakaway stitching lines up cleanly and the anti-slip backing plus under-seat hooks lock these covers down tight. Looks like factory leather.\"},{\"rating\":5,\"name\":\"Elena R.\",\"variant\":\"Black / Scarlet Red\",\"tag\":\"Comfort & Look\",\"date\":\"4 days ago\",\"photo\":\"https://trycorelux.com/cdn/shop/files/gs_22.webp?v=1797571910&width=600\",\"title\":\"Turned my 2018 Civic cabin into a showroom\",\"text\":\"The Black & Scarlet Red diamond stitching completely transformed my worn cloth seats. Even my mechanic thought I paid $1,500 for custom reupholstery.\"},{\"rating\":5,\"name\":\"Derek H.\",\"variant\":\"Black / Cognac Brown\",\"tag\":\"Waterproof\",\"date\":\"5 days ago\",\"title\":\"Survived an entire iced coffee spill without a stain\",\"text\":\"Knocked over a 20oz iced latte on the passenger seat on day three. Liquid beaded right on top of the 5-layer vegan leather and wiped completely dry with two paper towels.\"},{\"rating\":5,\"name\":\"Jennifer W.\",\"variant\":\"Black / Silver Gray\",\"tag\":\"Easy Setup\",\"date\":\"1 week ago\",\"title\":\"Installed all 9 pieces myself in 35 minutes\",\"text\":\"Zero tools needed. Slipped the front covers over the seats, clipped the elastic straps underneath, and zipped the split rear bench section cleanly. Super straightforward.\"},{\"rating\":5,\"name\":\"Carlos M.\",\"variant\":\"Midnight Black\",\"tag\":\"Fit & Safety\",\"date\":\"1 week ago\",\"title\":\"Heated seats still warm up fast through the leather\",\"text\":\"Tested my front heated seats in 28°F morning weather and the warmth comes right through the breathable perforated center panels with zero issue.\"},{\"rating\":5,\"name\":\"Ashley K.\",\"variant\":\"Black / Ivory Beige\",\"tag\":\"Waterproof\",\"date\":\"2 weeks ago\",\"title\":\"Best defense against two muddy golden retrievers\",\"text\":\"Dog hair used to weave straight into my cloth upholstery. Now paw prints and fur wipe off in 10 seconds with a damp microfiber cloth.\"},{\"rating\":4,\"name\":\"Trevor B.\",\"variant\":\"Black / Cobalt Blue\",\"tag\":\"Easy Setup\",\"date\":\"2 weeks ago\",\"title\":\"Looks killer, rear bench takes a little patience\",\"text\":\"Front two seats went on in 10 minutes flat. The rear bench took another 20 minutes to tuck the straps cleanly around the seatbelts, but once secured the fit is super snug.\"},{\"rating\":4,\"name\":\"Michelle P.\",\"variant\":\"Black / Burgundy\",\"tag\":\"Comfort & Look\",\"date\":\"2 weeks ago\",\"title\":\"Rich burgundy accent and comfy padded foam\",\"text\":\"The extra foam layer actually made my commuter sedan seats more comfortable on 2-hour highway drives. Color matches my exterior paint nicely.\"},{\"rating\":5,\"name\":\"Brian L.\",\"variant\":\"Midnight Black\",\"tag\":\"Fit & Safety\",\"date\":\"3 weeks ago\",\"title\":\"Fits my F-150 crew cab with room to spare\",\"text\":\"Full 9-piece coverage including all 5 headrest covers. Seatbelt buckles stay completely accessible and nothing bunches up when folding the rear seat.\"},{\"rating\":5,\"name\":\"Stephanie G.\",\"variant\":\"Black / Rose Pink\",\"tag\":\"Comfort & Look\",\"date\":\"3 weeks ago\",\"title\":\"Gorgeous subtle Rose Pink stitching\",\"text\":\"Not overly loud—just clean black leather with crisp Rose Pink trim. Friends ask where I got my interior done every time they ride with me.\"},{\"rating\":5,\"name\":\"Kevin D.\",\"variant\":\"Black / Racing Orange\",\"tag\":\"Waterproof\",\"date\":\"3 weeks ago\",\"title\":\"No more sweat stains after gym & trail runs\",\"text\":\"I used to drape ugly towels over my seats after workouts. These wipe clean in seconds and never hold odor.\"},{\"rating\":5,\"name\":\"Natalie S.\",\"variant\":\"Black / Turquoise\",\"tag\":\"Easy Setup\",\"date\":\"4 weeks ago\",\"title\":\"Split-bench zippers worked on my 60/40 rear seat\",\"text\":\"Still able to fold down one side of my CR-V back seat for groceries and strollers thanks to the built-in rear bench zippers.\"},{\"rating\":5,\"name\":\"David C.\",\"variant\":\"Black / Amethyst Purple\",\"tag\":\"Comfort & Look\",\"date\":\"4 weeks ago\",\"title\":\"Thick 5-layer leather feels way pricier than $147\",\"text\":\"Expected thin vinyl at this price, but the material is thick, supple, and has zero cheap plastic smell out of the box.\"},{\"rating\":4,\"name\":\"Greg V.\",\"variant\":\"Midnight Black\",\"tag\":\"Fit & Safety\",\"date\":\"1 month ago\",\"title\":\"Great universal fit for removable headrests\",\"text\":\"Fits my Subaru Outback super well. Just double-check your car has removable headrests before ordering so the headrest covers slide on cleanly.\"},{\"rating\":3,\"name\":\"Patricia N.\",\"variant\":\"Black / Silver Gray\",\"tag\":\"Easy Setup\",\"date\":\"1 month ago\",\"title\":\"Delivery took 6 days, covers themselves are awesome\",\"text\":\"Shipping was delayed two days over a holiday weekend, so I had to wait until Saturday to install. Once installed though, the cabin looks brand new.\"}]"
+      }
+    },
+    "faq": {
+      "type": "zav-clx-faq",
+      "blocks": {
+        "q1": {
+          "type": "qa",
+          "settings": {
+            "question": "Will this 9-piece set fit my car, SUV, or truck?",
+            "answer": "Yes — it is engineered with stretchable side panels, split-bench zippers, and adjustable straps to fit 95%+ of 5-seat sedans, SUVs, crossovers, hatchbacks, and pickup trucks with removable headrests."
+          }
+        },
+        "q2": {
+          "type": "qa",
+          "settings": {
+            "question": "Does it interfere with side airbags, seatbelts, or heated seats?",
+            "answer": "No. Breakaway side seams keep side airbags 100% unobstructed, dedicated cutouts keep seatbelt buckles accessible, and perforated center panels work cleanly with heated and ventilated seats."
+          }
+        },
+        "q3": {
+          "type": "qa",
+          "settings": {
+            "question": "How long does installation take? Do I need tools?",
+            "answer": "Zero tools are required. Most car owners install the full 9-piece set in 25–35 minutes using the included chucks, elastic hooks, and step-by-step guide."
+          }
+        },
+        "q4": {
+          "type": "qa",
+          "settings": {
+            "question": "Can I still fold down my 60/40 or 40/60 split rear seat?",
+            "answer": "Yes! Built-in rear bench zippers let you fold down either side of your split rear seat or pull down a center armrest without removing the covers."
+          }
+        },
+        "q5": {
+          "type": "qa",
+          "settings": {
+            "question": "How do I clean spills or pet hair?",
+            "answer": "Simply wipe with a damp microfiber cloth. The 5-layer waterproof vegan leather repels liquids, mud, and pet fur without soaking into your factory seats."
+          }
+        },
+        "q6": {
+          "type": "qa",
+          "settings": {
+            "question": "How fast is shipping and what is the guarantee?",
+            "answer": "Free Tracked US Shipping is included on every set. Orders dispatch in 24–48 business hours and are backed by our 90-Day Money-Back Guarantee (support@tryzavelyn.com)."
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ],
+      "settings": {
+        "eyebrow": "QUESTIONS & ANSWERS",
+        "heading": "Everything Drivers Ask Before Upgrading"
+      }
+    },
+    "final_cta": {
+      "type": "zav-clx-final-cta",
+      "settings": {
+        "image_url": "https://trycorelux.com/cdn/shop/files/gs_23.webp?v=1797571910&width=1000",
+        "heading": "Give Your Car a Luxury Leather Interior in Minutes",
+        "bullet_1": "Full 9-Piece 5-Seat Set — 11 Custom Color Options",
+        "bullet_2": "Waterproof 5-Layer Vegan Leather · Side-Airbag Safe",
+        "bullet_3": "Free Tracked US Shipping Included & 90-Day Guarantee",
+        "cta_label": "GET YOURS NOW"
+      }
+    }
+  },
+  "order": [
+    "buy_box",
+    "benefit_ticker",
+    "visual_strip",
+    "features",
+    "reviews",
+    "faq",
+    "final_cta"
+  ]
+}

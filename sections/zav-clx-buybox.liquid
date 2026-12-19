@@ -8,9 +8,17 @@
 {%- assign color_opt = nil -%}
 {%- for opt in product.options_with_values -%}
   {%- assign low = opt.name | downcase -%}
-  {%- if low == 'color' or low == 'shade' -%}
+  {%- if low contains 'color' or low contains 'shade' -%}
     {%- assign has_color_opt = true -%}
     {%- assign color_opt = opt -%}
+  {%- endif -%}
+{%- endfor -%}
+
+{%- assign is_multi_tier = false -%}
+{%- for v in product.variants -%}
+  {%- assign vt = v.title | downcase -%}
+  {%- if vt contains '2 unit' or vt contains '2 kit' or vt contains '2 pair' or vt contains '3 unit' or vt contains '3 kit' or vt contains '3 pair' -%}
+    {%- assign is_multi_tier = true -%}
   {%- endif -%}
 {%- endfor -%}
 
@@ -120,6 +128,7 @@
             {% endfor %}
           </ul>
 
+          {% if is_multi_tier %}
           <div class="zav-clx-promo-bar">
             <span class="zav-clx-promo-dot"></span>
             <span>{{ section.settings.promo_text | default: '50% Off Today · Buy 2 Save Extra 15% · Buy 3 Save Extra 25%' }}</span>
@@ -209,6 +218,46 @@
               </div>
             {% endfor %}
           </div>
+          {% else %}
+          <!-- Single-Option Competitor Variant Swatch Selector (e.g. 11 Colors) -->
+          <div class="zav-clx-single-var-box" style="margin: 14px 0 14px; padding: 14px; border: 1.5px solid #D1D5DB; border-radius: 12px; background: #F9FAFB;">
+            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; color: #374151;">
+              <span>{{ product.options.first | default: 'Choose Your Color' }}:</span>
+              <span id="zavClxSingleVarName" style="color: #143A2F;">{{ product.variants.first.title }}</span>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(145px, 1fr)); gap: 8px;">
+              {% for v in product.variants %}
+                {%- assign vn = v.title | downcase -%}
+                {%- assign sw = '#18181B' -%}
+                {%- if vn contains 'red' or vn contains 'scarlet' -%}{%- assign sw = '#DC2626' -%}
+                {%- elsif vn contains 'gray' or vn contains 'silver' -%}{%- assign sw = '#9CA3AF' -%}
+                {%- elsif vn contains 'blue' or vn contains 'cobalt' -%}{%- assign sw = '#2563EB' -%}
+                {%- elsif vn contains 'turquoise' or vn contains 'teal' -%}{%- assign sw = '#0D9488' -%}
+                {%- elsif vn contains 'burgundy' or vn contains 'wine' -%}{%- assign sw = '#7F1D1D' -%}
+                {%- elsif vn contains 'orange' -%}{%- assign sw = '#EA580C' -%}
+                {%- elsif vn contains 'pink' or vn contains 'rose' -%}{%- assign sw = '#EC4899' -%}
+                {%- elsif vn contains 'purple' or vn contains 'amethyst' -%}{%- assign sw = '#7C3AED' -%}
+                {%- elsif vn contains 'brown' or vn contains 'cognac' or vn contains 'coffee' -%}{%- assign sw = '#78350F' -%}
+                {%- elsif vn contains 'beige' or vn contains 'ivory' -%}{%- assign sw = '#D6C7B2' -%}
+                {%- endif -%}
+                <button
+                  type="button"
+                  class="zav-clx-color-btn zav-clx-single-var-btn {% if forloop.first %}is-active{% endif %}"
+                  data-vid="{{ v.id }}"
+                  data-title="{{ v.title | escape }}"
+                  data-price="{{ v.price }}"
+                  data-cmp="{{ v.compare_at_price | default: v.price }}"
+                  data-img="{% if v.featured_image %}{{ v.featured_image | image_url: width: 1000 }}{% endif %}"
+                  onclick="zavClxPickSingleVar(this)"
+                  style="justify-content: flex-start; padding: 8px 10px; text-align: left;"
+                >
+                  <span class="zav-clx-color-dot" style="background: {{ sw }}; width: 13px; height: 13px; flex-shrink: 0;"></span>
+                  <span style="overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">{{ v.title }}</span>
+                </button>
+              {% endfor %}
+            </div>
+          </div>
+          {% endif %}
 
           <div class="zav-clx-savings-bar" id="zavClxSavingsBar">
             You save {{ save1 | money }} on this order
@@ -276,7 +325,7 @@
         <img class="zav-clx-sticky-thumb" src="{{ product.featured_image | image_url: width: 140 }}" alt="{{ product.title | escape }}">
         <div style="min-width:0;">
           <div class="zav-clx-sticky-title">{{ section.settings.title | default: product.title }}</div>
-          <div class="zav-clx-sticky-meta" id="zavClxStickyMeta">{{ section.settings.t1_name | default: 'Buy 1' }} · {{ p1 | money }}</div>
+          <div class="zav-clx-sticky-meta" id="zavClxStickyMeta">{% if is_multi_tier %}{{ section.settings.t1_name | default: 'Buy 1' }}{% else %}{{ product.variants.first.title }}{% endif %} · {{ p1 | money }}</div>
         </div>
       </div>
       <button type="button" class="zav-clx-sticky-btn" id="zavClxStickyBtn" onclick="zavClxAddToCart()">
@@ -295,6 +344,8 @@
 <script>
 (function() {
   var variants = {{ product.variants | json }};
+  var isMultiTier = {{ is_multi_tier | json }};
+  var selectedSingleVid = variants[0] ? variants[0].id : null;
   var hasColor = {{ has_color_opt | json }};
   var colorLabel = {{ color_opt.name | default: 'Color' | json }};
   var curTier = 1;
@@ -410,9 +461,42 @@
     else syncUI();
   };
 
+  window.zavClxPickSingleVar = function(btn) {
+    selectedSingleVid = parseInt(btn.getAttribute('data-vid'), 10);
+    document.querySelectorAll('.zav-clx-single-var-btn').forEach(function(b) { b.classList.remove('is-active'); });
+    btn.classList.add('is-active');
+    var nameEl = document.getElementById('zavClxSingleVarName');
+    var vTitle = btn.getAttribute('data-title') || '';
+    if (nameEl) nameEl.textContent = vTitle;
+
+    var imgUrl = btn.getAttribute('data-img');
+    var mainImg = document.getElementById('zavClxMainImg');
+    if (imgUrl && mainImg) mainImg.src = imgUrl;
+
+    var price = parseInt(btn.getAttribute('data-price'), 10) || 0;
+    var cmp = parseInt(btn.getAttribute('data-cmp'), 10) || price;
+    var pEl = document.getElementById('zavClxHeaderPrice');
+    var cEl = document.getElementById('zavClxHeaderCmp');
+    var sEl = document.getElementById('zavClxSavingsBar');
+    var ctaEl = document.getElementById('zavClxCtaMain');
+    var subEl = document.getElementById('zavClxCtaSub');
+    var stickyMeta = document.getElementById('zavClxStickyMeta');
+    if (pEl) pEl.textContent = fmtMoney(price);
+    if (cEl && cmp > price) cEl.textContent = fmtMoney(cmp);
+    if (sEl) sEl.textContent = 'You save ' + fmtMoney(Math.max(0, cmp - price)) + ' on this order';
+    if (ctaEl) ctaEl.textContent = '🛍️ GET YOURS NOW · ' + fmtMoney(price);
+    if (subEl) subEl.textContent = (price >= 6900 ? 'FREE US SHIPPING UNLOCKED' : 'FREE US SHIPPING $69+') + ' · 90-DAY MONEY-BACK GUARANTEE';
+    if (stickyMeta) stickyMeta.textContent = vTitle + ' · ' + fmtMoney(price);
+  };
+
   window.zavClxAddToCart = function() {
-    var c1 = unitColors[curTier] && unitColors[curTier][1];
-    var v = findVar(curTier, c1);
+    var v;
+    if (!isMultiTier) {
+      v = variants.find(function(x) { return x.id === selectedSingleVid; }) || variants[0];
+    } else {
+      var c1 = unitColors[curTier] && unitColors[curTier][1];
+      v = findVar(curTier, c1);
+    }
     if (!v) return;
     var btn = document.getElementById('zavClxAtcBtn');
     var mainSpan = document.getElementById('zavClxCtaMain');
@@ -421,10 +505,11 @@
     if (mainSpan) mainSpan.textContent = 'ADDING TO BAG...';
 
     var payload = { id: v.id, quantity: 1 };
-    if (hasColor) {
+    if (isMultiTier && hasColor) {
+      var cFirst = unitColors[curTier] && unitColors[curTier][1];
       var props = {};
       for (var u = 1; u <= curTier; u++) {
-        props['Unit ' + u + ' ' + colorLabel] = unitColors[curTier][u] || c1 || '';
+        props['Unit ' + u + ' ' + colorLabel] = unitColors[curTier][u] || cFirst || '';
       }
       payload.properties = props;
     }
