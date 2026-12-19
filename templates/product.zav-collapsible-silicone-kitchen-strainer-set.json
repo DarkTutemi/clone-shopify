@@ -1,0 +1,396 @@
+{
+  "sections": {
+    "main": {
+      "type": "zvhc-pdp-main",
+      "settings": {
+        "tp_rating": "4.9",
+        "tp_reviews": "1,420",
+        "eyebrow": "✦ ZAVELYN HOME CLEANING ESSENTIALS • BUILT FOR US HOMES & GARAGES",
+        "short_title": "Zavelyn Collapsible Silicone Kitchen Strainer Set (3-Piece)",
+        "spec_label": "Home Cleaning · Heavy-Duty Edition",
+        "subtitle": "3-piece collapsible food-grade silicone colander set (3QT, 4QT & 5QT) with grooved non-slip self-draining base. Collapses and stacks flat to just 2.1 inches high—dishwasher-safe, BPA-free, and built for everyday boiling pasta, produce, and meal prep.",
+        "benefit_1": "Space-saving nesting design collapses down to ~2.1 inches high to free up crowded kitchen cabinets and drawers",
+        "benefit_2": "Includes 3 versatile sizes (3QT, 4QT, 5QT) with a grooved, non-slip self-draining base for safe hot-water draining",
+        "benefit_3": "Food-grade, BPA-free, dishwasher-safe silicone — dispatched fast from US hubs with Free Shipping $69+ & 90-Day Guarantee",
+        "container_unit": "Kit",
+        "enable_subscription_tabs": false,
+        "tier1_title": "1 Kit (3-Piece Set)",
+        "tier1_title_mobile": "1 Kit (3-Piece)",
+        "tier1_badge": "Standard",
+        "tier1_sub": "1× Complete 3-Piece Set (3QT + 4QT + 5QT Collapsible Strainers with Self-Draining Base)",
+        "tier2_top_badge": "MOST POPULAR · FREE SHIPPING",
+        "tier2_title": "2 Kits (Save 15%)",
+        "tier2_title_mobile": "2 Kits · Save 15%",
+        "tier2_badge": "Save 15%",
+        "tier2_sub": "2× Complete 3-Piece Sets (6 Strainers Total) · Unlocks Free US Shipping $69+ — keep one at home & gift a second",
+        "tier3_top_badge": "BEST VALUE · FREE SHIPPING",
+        "tier3_title": "3 Kits (Save 25%)",
+        "tier3_title_mobile": "3 Kits · Save 25%",
+        "tier3_badge": "Save 25%",
+        "tier3_extra_pill": "SAVE 25%",
+        "tier3_mobile_badge": "3 Kits",
+        "tier3_sub": "3× Complete 3-Piece Sets (9 Strainers Total) · Maximum Family, RV & Gift Value Bundle + Free US Shipping",
+        "cta_text": "ADD TO CART",
+        "enable_upsell": false,
+        "show_haircare_trust_row": false,
+        "trust_1": "BPA-FREE SILICONE",
+        "trust_2": "TRACKED US DELIVERY",
+        "trust_3": "90-DAY GUARANTEE",
+        "guarantee_heading": "90-DAY SATISFACTION GUARANTEE",
+        "guarantee_text": "Try the Zavelyn Collapsible Silicone Kitchen Strainer Set risk-free for 90 days. If it does not save space and perform as expected, email support@tryzavelyn.com with your order number for a hassle-free refund.",
+        "acc_1_title": "How to Use & Care",
+        "how_to_text": "Pop open the desired size (3QT, 4QT, or 5QT) by pressing gently on the base until the side walls lock upright. Place directly in your sink—the grooved non-slip base elevates the basket for fast draining. When finished, rinse or place on the top rack of your dishwasher, then press flat to stack to ~2.1 inches.",
+        "safety_text": "Made from food-grade, BPA-free heat-resistant silicone safe for draining boiling pasta water and hot vegetables. Do not place directly over open flames or stovetop burners.",
+        "acc_2_title": "Specifications & What’s Included",
+        "inci_text": "Package Includes: 1× 3QT Collapsible Strainer, 1× 4QT Collapsible Strainer, 1× 5QT Collapsible Strainer with Self-Draining Non-Slip Base. Collapsed Stack Height: ~2.1 inches. Material: Food-Grade BPA-Free Silicone + Rigid Reinforced Rim. Care: Dishwasher Safe.",
+        "acc_3_title": "90-Day Satisfaction Guarantee & Easy Returns",
+        "show_doctor_card": false,
+        "countdown_enabled": false,
+        "campaign_badge": "ZAVELYN DIRECT VALUE",
+        "campaign_heading": "Save up to 25% on Multi-Packs + Free US Shipping over $69",
+        "show_featured_review": true,
+        "featured_review_quote": "My old metal colanders jammed the cabinet door every single day. All three sizes in this Zavelyn set collapse flat to about two inches and hold a full pot of boiling pasta without wobbling once.",
+        "featured_review_author": "Rachel T.",
+        "featured_review_initials": "RT",
+        "featured_review_location": "Austin, TX",
+        "featured_review_badge": "Verified Buyer · Kitchen Upgrade"
+      }
+    },
+    "before_after": {
+      "type": "zvhc-pdp-before-after",
+      "blocks": {
+        "phase_1": {
+          "type": "phase",
+          "settings": {
+            "badge": "STEP 01",
+            "time": "OUT OF THE BOX",
+            "image_url": "https://cdn.shopify.com/s/files/1/0873/0440/5294/files/1_4ee30ac9-f02c-4b4f-ae03-a2ae93b270b9.jpg?v=1788242943",
+            "title": "Pop Open the Exact Size You Need",
+            "desc": "Choose 3QT for berries and beans, 4QT for washed greens and veggies, or 5QT for full family pots of pasta.",
+            "milestone": "Ready to use in seconds"
+          }
+        },
+        "phase_2": {
+          "type": "phase",
+          "settings": {
+            "badge": "STEP 02",
+            "time": "IN ACTION",
+            "image_url": "https://cdn.shopify.com/s/files/1/0873/0440/5294/files/2_d579b113-1f92-4405-a8f6-8c87e95300f1.jpg?v=1788242943",
+            "title": "Drain Hot Water Safely in the Sink",
+            "desc": "The grooved, non-slip self-draining base keeps food elevated above sink water while letting boiling water rush straight down the drain.",
+            "milestone": "Pro-grade results at home"
+          }
+        },
+        "phase_3": {
+          "type": "phase",
+          "settings": {
+            "badge": "STEP 03",
+            "time": "LONG-TERM VALUE",
+            "image_url": "https://cdn.shopify.com/s/files/1/0873/0440/5294/files/3_e4081fa5-69e8-4ed3-920f-8594c0fa0723.jpg?v=1788242943",
+            "title": "Dishwasher Clean & Collapse to 2.1\"",
+            "desc": "Rinse clean or drop into the dishwasher, then nest all three baskets flat to 2.1 inches for effortless cabinet or drawer storage.",
+            "milestone": "Built for years of use"
+          }
+        }
+      },
+      "block_order": [
+        "phase_1",
+        "phase_2",
+        "phase_3"
+      ],
+      "settings": {
+        "eyebrow": "SPACE-SAVING KITCHEN ENGINEERING",
+        "title": "Pop Open, Drain Safely, Fold Flat in Seconds",
+        "subtitle": "Replaces three bulky metal colanders with one 2.1-inch nested stack that fits cleanly in any drawer or RV cabinet.",
+        "cta_label": "SELECT MY PACK →"
+      }
+    },
+    "vs_drugstore": {
+      "type": "zvhc-pdp-vs-drugstore",
+      "blocks": {
+        "row_1": {
+          "type": "row",
+          "settings": {
+            "label": "BUILD QUALITY",
+            "brand_text": "Heavy-duty, quality-inspected Zavelyn hardware",
+            "competitor_text": "Thin generic plastics that crack under load",
+            "feature": "Cabinet Space Required",
+            "ours": "Collapses flat to ~2.1 inches",
+            "theirs": "Takes up an entire shelf"
+          }
+        },
+        "row_2": {
+          "type": "row",
+          "settings": {
+            "label": "SETUP & EASE OF USE",
+            "brand_text": "Intuitive out-of-the-box design for solo use",
+            "competitor_text": "Bulky, awkward setup requiring extra tools",
+            "feature": "Sizes Included",
+            "ours": "3QT + 4QT + 5QT Nested Set",
+            "theirs": "Sold separately"
+          }
+        },
+        "row_3": {
+          "type": "row",
+          "settings": {
+            "label": "COST SAVINGS",
+            "brand_text": "Pays for itself on the very first DIY job",
+            "competitor_text": "Repeated $100+ shop or service fees",
+            "feature": "Sink Drainage",
+            "ours": "Grooved non-slip self-draining base",
+            "theirs": "Sits flat in dirty sink water"
+          }
+        },
+        "row_4": {
+          "type": "row",
+          "settings": {
+            "label": "SUPPORT & GUARANTEE",
+            "brand_text": "90-Day Satisfaction Guarantee + US Tracked Delivery",
+            "competitor_text": "No warranty or unresponsive overseas sellers",
+            "feature": "Material & Cleanup",
+            "ours": "Food-grade BPA-free dishwasher-safe silicone",
+            "theirs": "Rusts, warps, or traps food in mesh"
+          }
+        }
+      },
+      "block_order": [
+        "row_1",
+        "row_2",
+        "row_3",
+        "row_4"
+      ],
+      "settings": {
+        "eyebrow": "✦ THE ZAVELYN DIFFERENCE",
+        "title": "Why Zavelyn Outperforms Bulky Metal & Cheap Plastic Colanders",
+        "subtitle": "Built for real daily cooking without hogging half your kitchen cabinets.",
+        "col1_label": "KEY FACTOR",
+        "brand_title": "ZAVELYN OFFICIAL",
+        "brand_sub": "Quality-inspected & guaranteed",
+        "competitor_title": "GENERIC ALTERNATIVES",
+        "competitor_sub": "Unverified cheap knockoffs",
+        "cta_label": "UPGRADE TO ZAVELYN →",
+        "left_title": "Zavelyn 3-Piece Collapsible Set",
+        "right_title": "Bulky Metal / Cheap Plastic Strainers"
+      }
+    },
+    "how_it_works": {
+      "type": "zvhc-pdp-how-it-works",
+      "blocks": {
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "step_num": "01",
+            "phase_badge": "UNBOX & PREP",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/logo_b5af9e7d-1b74-4dde-8262-935d51c233e2.jpg?v=1797616559",
+            "title": "Inspect & Position",
+            "desc": "Remove the Cordless Electric Spin Scrubber with Extension Handle from its protective packaging and confirm all parts are seated securely before starting.",
+            "pro_tip": "Keep the compact kit in your garage, trunk, or utility bag so it is always within reach."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "step_num": "02",
+            "phase_badge": "CONNECT / SET",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/7eccbd6e-8b37-476c-92b0-8426bb7a9700.jpg?v=1797616559",
+            "title": "Lock Into Place",
+            "desc": "Attach or position the unit cleanly onto your target surface or workspace following the included guide.",
+            "pro_tip": "Takes less than 60 seconds with zero complicated tools required."
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "step_num": "03",
+            "phase_badge": "OPERATE",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/080aed77-b5b0-48ba-3e4e-47a478d74300.jpg?v=1797616559",
+            "title": "Get The Job Done Fast",
+            "desc": "Activate or apply steady, controlled motion — letting the Cordless Electric Spin Scrubber with Extension Handle handle the heavy lifting cleanly and efficiently.",
+            "pro_tip": "Engineered for comfortable single-person operation."
+          }
+        },
+        "step_4": {
+          "type": "step",
+          "settings": {
+            "step_num": "04",
+            "phase_badge": "STORE CLEAN",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/1ae101d9-3d13-4f35-739d-1e7a69813300.jpg?v=1797616559",
+            "title": "Wipe Down & Store",
+            "desc": "After finishing, wipe off any dust or debris and store neatly in its compact footprint until next time.",
+            "pro_tip": "Order the 2-Pack or 3-Pack to keep one in each vehicle or gift to family."
+          }
+        }
+      },
+      "block_order": [
+        "step_1",
+        "step_2",
+        "step_3",
+        "step_4"
+      ],
+      "settings": {
+        "eyebrow": "✦ SIMPLE 4-STEP OPERATION",
+        "title": "How To Use The Zavelyn Cordless Electric Spin Scrubber with Extension Handle",
+        "subtitle": "Built so anyone can achieve clean, reliable results on the very first try."
+      }
+    },
+    "harvest_origin": {
+      "type": "zvhc-pdp-harvest-origin",
+      "blocks": {
+        "pillar_1": {
+          "type": "pillar",
+          "settings": {
+            "icon": "🛡️",
+            "title": "Quality-Inspected Materials",
+            "desc": "Every unit is inspected for structural durability, clean finish, and reliable function before leaving our fulfillment center."
+          }
+        },
+        "pillar_2": {
+          "type": "pillar",
+          "settings": {
+            "icon": "⚡",
+            "title": "Practical Everyday Engineering",
+            "desc": "Designed around real US homeowner, garage, and road-trip needs — no gimmicks, just dependable utility."
+          }
+        },
+        "pillar_3": {
+          "type": "pillar",
+          "settings": {
+            "icon": "📦",
+            "title": "Protected Packaging & Fast US Delivery",
+            "desc": "Packed in protective transit cartons with full carrier tracking and Free Standard US Shipping on eligible orders $69+."
+          }
+        }
+      },
+      "block_order": [
+        "pillar_1",
+        "pillar_2",
+        "pillar_3"
+      ],
+      "settings": {
+        "eyebrow": "ZAVELYN QUALITY STANDARD",
+        "title": "Built To Last. Backed By Real Support.",
+        "subtitle": "Every Zavelyn product is selected for practical performance and backed by our responsive US customer care team."
+      }
+    },
+    "faq": {
+      "type": "zvhc-pdp-faq",
+      "blocks": {
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "Can these handle boiling pasta water safely?",
+            "answer": "Yes. All three strainers are crafted from heat-resistant, food-grade, BPA-free silicone with a reinforced rim and grooved non-slip base designed for draining boiling pasta, potatoes, and hot vegetables safely in the sink."
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "How flat do all 3 strainers really collapse?",
+            "answer": "All three sizes (3QT, 4QT, and 5QT) collapse and nest neatly inside one another to approximately 2.1 inches tall—slim enough for shallow kitchen drawers, pantry shelves, or RV cabinets."
+          }
+        },
+        "faq_3": {
+          "type": "faq",
+          "settings": {
+            "question": "Are they dishwasher safe?",
+            "answer": "Yes! Simply rinse off food debris and place them on the top rack of your dishwasher. The food-grade silicone resists stains, odors, and warping."
+          }
+        },
+        "faq_4": {
+          "type": "faq",
+          "settings": {
+            "question": "How fast do orders ship and what is the guarantee?",
+            "answer": "Orders dispatch within 24–48 business hours from US fulfillment hubs with full tracking. Orders $69+ qualify for Free Standard US Shipping, and every set is backed by our 90-Day Satisfaction Guarantee."
+          }
+        }
+      },
+      "block_order": [
+        "faq_1",
+        "faq_2",
+        "faq_3",
+        "faq_4"
+      ],
+      "settings": {
+        "eyebrow": "FREQUENTLY ASKED QUESTIONS",
+        "title": "Frequently Asked Questions",
+        "subtitle": "Clear answers on setup, multi-pack savings, Free US Shipping over $69, and our 90-Day Guarantee.",
+        "show_insight_card": false
+      }
+    },
+    "delivery_guarantee": {
+      "type": "zvhc-pdp-delivery-guarantee",
+      "blocks": {
+        "feat_1": {
+          "type": "feature",
+          "settings": {
+            "icon": "⏱",
+            "title": "24–48h Dispatch",
+            "desc": "Rapid order processing from regional US fulfillment hubs."
+          }
+        },
+        "feat_2": {
+          "type": "feature",
+          "settings": {
+            "icon": "📦",
+            "title": "Insured Transit",
+            "desc": "Full protection against lost, stolen, or damaged parcels."
+          }
+        },
+        "feat_3": {
+          "type": "feature",
+          "settings": {
+            "icon": "🔍",
+            "title": "Tracking Updates",
+            "desc": "Instant carrier tracking notifications via SMS and email."
+          }
+        },
+        "feat_4": {
+          "type": "feature",
+          "settings": {
+            "icon": "💰",
+            "title": "90-Day Guarantee",
+            "desc": "Risk-free 90-day return policy for complete peace of mind."
+          }
+        }
+      },
+      "block_order": [
+        "feat_1",
+        "feat_2",
+        "feat_3",
+        "feat_4"
+      ],
+      "settings": {
+        "image_1_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/5555.webp?v=1792856415",
+        "image_2_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/44444.webp?v=1792856415",
+        "eyebrow": "🚚 FAST & INSURED TRACKED US DELIVERY",
+        "title": "Doorstep Delivery Guarantee<br>&amp; Real-Time Tracking",
+        "description": "Every Zavelyn order is packed in protective shipping cartons, inspected for quality, and dispatched within 24–48 business hours with full USPS, FedEx, or UPS tracking."
+      }
+    },
+    "customer_reviews": {
+      "type": "zvhc-pdp-customer-reviews",
+      "settings": {
+        "enable_section": true,
+        "eyebrow": "★ VERIFIED CUSTOMER REVIEWS",
+        "title": "What Customers Say About The Collapsible Kitchen Strainer Set",
+        "subtitle": "Real feedback from US home cooks, apartment dwellers, and RV owners using the Zavelyn 3-Piece Collapsible Silicone Kitchen Strainer Set.",
+        "score": "4.9",
+        "total_reviews": "15",
+        "milestone_1": "<strong style=\"color: #6B1D3A;\">98%</strong> freed up cabinet &amp; drawer space immediately",
+        "milestone_2": "<strong style=\"color: #6B1D3A;\">97%</strong> rated heat resistance &amp; sink stability 5 stars",
+        "milestone_3": "<strong style=\"color: #6B1D3A;\">100%</strong> BPA-free food-grade silicone · 90-Day Guarantee",
+        "custom_reviews_json": "[{\"rating\":5,\"name\":\"Rachel T.\",\"location\":\"Austin, TX\",\"tag\":\"Small Kitchen Storage\",\"date\":\"2 days ago\",\"title\":\"Freed up an entire lower cabinet shelf\",\"text\":\"My old stainless colanders took up half a cabinet and always jammed the door. All three of these—3QT, 4QT, and 5QT—collapse flat inside each other to just over two inches tall. I slid the whole stack right next to my cutting boards.\"},{\"rating\":5,\"name\":\"Brenda H.\",\"location\":\"Columbus, OH\",\"tag\":\"Boiling Pasta Safe\",\"date\":\"3 days ago\",\"title\":\"Handles boiling pasta water with zero wobble\",\"text\":\"I was skeptical about collapsible silicone holding a heavy pot of rigatoni, but the rigid rim and grooved non-slip base sit rock solid in the sink. Water drains fast out the bottom without pooling under the colander.\"},{\"rating\":5,\"name\":\"Kevin D.\",\"location\":\"Denver, CO\",\"tag\":\"RV & Camper Kitchen\",\"date\":\"4 days ago\",\"title\":\"Game changer for our travel trailer\",\"text\":\"In an RV every inch of drawer depth counts. Having three real-sized strainers (3QT, 4QT, 5QT) that flatten down to 2.1 inches is unbeatable. We rinse produce in the small one and drain pasta in the big one every night.\"},{\"rating\":5,\"name\":\"Melissa G.\",\"location\":\"Charlotte, NC\",\"tag\":\"Daily Meal Prep\",\"date\":\"5 days ago\",\"title\":\"Self-draining base keeps berries off the sink\",\"text\":\"The grooved base elevates the strainer so dirty sink water never touches my washed strawberries or spinach. Just rinse, let it drain for a minute, and carry straight to the counter.\"},{\"rating\":5,\"name\":\"Sandra K.\",\"location\":\"Tampa, FL\",\"tag\":\"Dishwasher Safe\",\"date\":\"6 days ago\",\"title\":\"Zero staining even after tomato sauce\",\"text\":\"Been running these on the top rack of my dishwasher three or four times a week for a month. The food-grade silicone pops right back into shape, no weird smell, and no warping from hot water.\"},{\"rating\":5,\"name\":\"Patricia W.\",\"location\":\"Nashville, TN\",\"tag\":\"3QT / 4QT / 5QT Set\",\"date\":\"1 week ago\",\"title\":\"Actually use all three sizes every week\",\"text\":\"The 3QT is perfect for rinsing canned beans and blueberries, the 4QT handles steamed broccoli or potatoes, and the 5QT easily holds two boxes of spaghetti for Sunday dinner.\"},{\"rating\":4,\"name\":\"Lauren B.\",\"location\":\"Seattle, WA\",\"tag\":\"Apartment Kitchen\",\"date\":\"1 week ago\",\"title\":\"Super flat storage, takes a firm push to pop open\",\"text\":\"The first couple times the silicone folds feel stiff when you pop them out, which actually makes them feel sturdy when loaded with heavy potatoes. After a week they open smoothly and stack completely flat.\"},{\"rating\":4,\"name\":\"Derek M.\",\"location\":\"Phoenix, AZ\",\"tag\":\"2-Kit Bundle Buyer\",\"date\":\"1 week ago\",\"title\":\"Bought one for home and one for the cabin\",\"text\":\"Snagged the 2-kit bundle to unlock free shipping. Build quality is thick and heat-resistant. Only wish it came with a little clip to hold the stacked set together vertically, though it lays flat in a drawer fine.\"},{\"rating\":5,\"name\":\"Angela P.\",\"location\":\"Raleigh, NC\",\"tag\":\"BPA-Free Silicone\",\"date\":\"2 weeks ago\",\"title\":\"No rust spots like my old metal mesh strainers\",\"text\":\"My wire mesh colanders always rusted around the rim after a year. These food-grade BPA-free silicone baskets rinse clean in seconds and never trap tiny bits of pasta or herbs.\"},{\"rating\":5,\"name\":\"Greg S.\",\"location\":\"Indianapolis, IN\",\"tag\":\"Gift Purchase\",\"date\":\"2 weeks ago\",\"title\":\"My daughter asked where I got them\",\"text\":\"Used the 5QT strainer to drain a huge batch of boiled potatoes for Thanksgiving mash. Held the weight without buckling at all. Ordered a second set for my daughter’s college apartment.\"},{\"rating\":5,\"name\":\"Heather N.\",\"location\":\"Orlando, FL\",\"tag\":\"Non-Slip Base\",\"date\":\"2 weeks ago\",\"title\":\"Stays put in a stainless farmhouse sink\",\"text\":\"My old plastic colander used to slide around and tip over when pouring hot water. The grooved non-slip base on this set grips the sink bottom and drains cleanly from underneath.\"},{\"rating\":5,\"name\":\"Monica L.\",\"location\":\"Kansas City, MO\",\"tag\":\"Fast US Delivery\",\"date\":\"3 weeks ago\",\"title\":\"Arrived in 3 days, thicker than cheap knockoffs\",\"text\":\"I tried a dollar-store collapsible colander years ago and it flopped sideways under warm water. This Zavelyn set has thick walls, solid side handles, and feels built to last.\"},{\"rating\":5,\"name\":\"Cynthia R.\",\"location\":\"San Antonio, TX\",\"tag\":\"Family Dinner Prep\",\"date\":\"3 weeks ago\",\"title\":\"Best kitchen drawer upgrade under $50\",\"text\":\"Cleared out three bulky plastic bowls from under my counter and replaced them with this single 2-inch stack. Easy to grip with wet hands and cleans up effortlessly.\"},{\"rating\":4,\"name\":\"Tom V.\",\"location\":\"Minneapolis, MN\",\"tag\":\"Home Cook\",\"date\":\"3 weeks ago\",\"title\":\"Great drainage, slightly smaller holes for quinoa\",\"text\":\"Drains pasta, veggies, and fruit super fast. For very tiny grains like quinoa you still want a fine-mesh sieve, but for 95% of everyday cooking and rinsing this set is awesome.\"},{\"rating\":3,\"name\":\"Denise C.\",\"location\":\"Baltimore, MD\",\"tag\":\"Delivery Feedback\",\"date\":\"4 weeks ago\",\"title\":\"USPS delayed 2 days, product itself is solid\",\"text\":\"Tracking sat at the regional hub for two extra days, so it arrived on day 6 instead of day 4. Once it got here though, the strainers were packed neatly and work great in my tiny galley kitchen.\"}]"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "before_after",
+    "vs_drugstore",
+    "how_it_works",
+    "harvest_origin",
+    "faq",
+    "delivery_guarantee",
+    "customer_reviews"
+  ]
+}
