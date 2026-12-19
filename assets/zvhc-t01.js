@@ -8,6 +8,8 @@
 
   var currentTier = 2; // Default to Tier 2 (Most Popular / Duo)
   var currentShade = '';
+  var unitShades = { 1: {}, 2: {}, 3: {} };
+  var shadeOptionLabel = 'Color';
   var currentSize = '120';
   var currentFormula = '100% Pure Raw Honduran Batana';
   var productData = null;
@@ -31,21 +33,37 @@
     window.zvhcSellingPlanId = sellingPlanId;
     window.zvhcIsSubscription = isSubscription;
 
-    // Detect if product has shades
+    // Detect if product has shades / colors
     var hasShades = false;
     if (productData.options) {
       for (var i = 0; i < productData.options.length; i++) {
         var opt = productData.options[i];
-        var name = (typeof opt === 'string' ? opt : (opt.name || '')).toLowerCase();
+        var rawName = (typeof opt === 'string' ? opt : (opt.name || ''));
+        var name = rawName.toLowerCase();
         if (name === 'shade' || name === 'color') {
           hasShades = true;
+          shadeOptionLabel = rawName || 'Color';
           break;
         }
       }
     }
 
     if (hasShades) {
-      var firstSwatch = document.querySelector('.zvhc-swatch-btn.is-active') || document.querySelector('.zvhc-swatch-btn');
+      // Seed per-unit selections from active pills inside each tier card
+      document.querySelectorAll('.zvhc-unit-pill.is-active').forEach(function(pill) {
+        var t = parseInt(pill.getAttribute('data-tier'), 10);
+        var u = parseInt(pill.getAttribute('data-unit'), 10);
+        var s = pill.getAttribute('data-shade');
+        if (t && u && s) {
+          if (!unitShades[t]) unitShades[t] = {};
+          unitShades[t][u] = s;
+        }
+      });
+
+      var firstSwatch = document.querySelector('.zvhc-bundle-card.is-selected .zvhc-unit-pill.is-active') ||
+                        document.querySelector('.zvhc-unit-pill.is-active') ||
+                        document.querySelector('.zvhc-swatch-btn.is-active') ||
+                        document.querySelector('.zvhc-swatch-btn');
       if (firstSwatch) {
         currentShade = firstSwatch.getAttribute('data-shade') || 'Black';
       } else {
@@ -115,6 +133,29 @@
     window.zvhcUpdateTierDisplay();
   };
 
+  window.zvhcSelectUnitShade = function(tier, unitIdx, shade, btn) {
+    if (!unitShades[tier]) unitShades[tier] = {};
+    unitShades[tier][unitIdx] = shade;
+
+    // Update active state within this specific row only
+    var row = btn ? btn.closest('.zvhc-unit-var-row') : null;
+    if (row) {
+      row.querySelectorAll('.zvhc-unit-pill').forEach(function(p) {
+        p.classList.remove('is-active');
+      });
+      btn.classList.add('is-active');
+    }
+
+    // Ensure this tier is selected and sync primary variant shade to Unit #1
+    if (currentTier !== tier) {
+      window.zvhcSelectTier(tier);
+    }
+    if (unitIdx === 1 || !currentShade) {
+      currentShade = shade;
+      window.zvhcUpdateTierDisplay();
+    }
+  };
+
   window.zvhcSelectTier = function(tier) {
     currentTier = tier;
     document.querySelectorAll('.zvhc-bundle-card').forEach(function(card) {
@@ -125,6 +166,10 @@
         card.classList.remove('is-selected');
       }
     });
+
+    if (unitShades[tier] && unitShades[tier][1]) {
+      currentShade = unitShades[tier][1];
+    }
 
     window.zvhcUpdateTierDisplay();
   };
@@ -452,6 +497,18 @@
     };
 
     var mainItem = { id: parseInt(v.id, 10), quantity: 1 };
+    if (unitShades[currentTier] && Object.keys(unitShades[currentTier]).length > 0) {
+      var props = {};
+      for (var u = 1; u <= currentTier; u++) {
+        var picked = unitShades[currentTier][u] || currentShade;
+        if (picked) {
+          props['Unit ' + u + ' ' + shadeOptionLabel] = picked;
+        }
+      }
+      if (Object.keys(props).length > 0) {
+        mainItem.properties = props;
+      }
+    }
     if (isSubscription) {
       var planToAttach = isBotanaRoots ? (BOTANAROOTS_PLANS[currentTier] || '6199771321') : sellingPlanId;
       if (planToAttach) {
