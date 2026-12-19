@@ -5,8 +5,12 @@
   <section class="zav-clx-final">
     <div class="zav-clx-container">
       <div class="zav-clx-final-grid">
+        {%- assign final_img = section.settings.image_url -%}
+        {%- if final_img == blank and product.featured_image != blank -%}
+          {%- assign final_img = product.featured_image | image_url: width: 1000 -%}
+        {%- endif -%}
         <div class="zav-clx-final-media">
-          <img src="{{ section.settings.image_url | default: product.featured_image | image_url: width: 1000 }}" alt="{{ section.settings.heading | escape }}" loading="lazy">
+          <img src="{{ final_img }}" alt="{{ section.settings.heading | escape }}" loading="lazy">
         </div>
         <div>
           <h2 class="zav-clx-sec-h2">{{ section.settings.heading }}</h2>
