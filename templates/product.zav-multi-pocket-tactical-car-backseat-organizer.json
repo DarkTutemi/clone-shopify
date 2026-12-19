@@ -4,7 +4,7 @@
       "type": "zav-clx-buybox",
       "settings": {
         "eyebrow": "HEAVY-DUTY TACTICAL MOLLE PANEL · UNIVERSAL TRUCK & SUV FIT",
-        "rating_text": "4.9/5 · 2,050+ Verified Truck, Jeep & SUV Owners",
+        "rating_text": "4.9\/5 · 2,050+ Verified Truck, Jeep & SUV Owners",
         "title": "Zavelyn Multi-Pocket Tactical Car Backseat Organizer (MOLLE)",
         "submeta": "Multi-Pocket Detachable Pouches · Black & Khaki · 60-Second Strap Setup",
         "intro": "Reclaim your cab floor and keep emergency gear, tools, first-aid kits, and travel essentials locked securely behind your front seats. Built from heavy-duty tactical nylon with MOLLE webbing, multi-size pockets, and quick-release universal straps.",
@@ -21,11 +21,11 @@
         "t1_desc": "1× Multi-Pocket Tactical Backseat Organizer Panel (Black or Khaki)",
         "t2_name": "Buy 2 Tactical Organizers",
         "t2_tag": "BEST SELLER · FREE SHIP",
-        "t2_desc": "2× Organizers ($41.49/ea) · Outfit BOTH front seats + mix colors + Free US Shipping",
+        "t2_desc": "2× Organizers ($41.49\/ea) · Outfit BOTH front seats + mix colors + Free US Shipping",
         "t3_name": "Buy 3 Tactical Organizers",
         "t3_tag": "EXTRA 25% OFF · FREE SHIP",
-        "t3_desc": "3× Organizers ($34.49/ea) · Multi-Vehicle & Crew Pack + Free US Shipping",
-        "quote_img_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w750_041b64f8-abc4-44c2-9693-25186b3fabaf.jpg?v=1797708283",
+        "t3_desc": "3× Organizers ($34.49\/ea) · Multi-Vehicle & Crew Pack + Free US Shipping",
+        "quote_img_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w750_041b64f8-abc4-44c2-9693-25186b3fabaf.jpg?v=1797708283",
         "quote_text": "Put one behind each front seat of my Ram 1500. First-aid kit, flashlight, tie-down straps, and tire gauge are all off the floor and locked in tight—zero rattling on dirt roads.",
         "quote_author": "Travis B. · Verified Truck Owner",
         "acc_1_title": "Universal Fit & 60-Second Install",
@@ -92,28 +92,28 @@
         "v1": {
           "type": "card",
           "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w500_85a7e854-a770-4ef1-aa1f-a27b1d75fb1d.jpg?v=1797708283",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w500_85a7e854-a770-4ef1-aa1f-a27b1d75fb1d.jpg?v=1797708283",
             "caption": "Heavy-duty tactical nylon & reinforced stitching"
           }
         },
         "v2": {
           "type": "card",
           "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w500_45fa616e-44f9-4872-9530-6ac8d78ac1e2.jpg?v=1797708283",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w500_b9157866-4d96-4115-8e4a-cd75cfec6b43.webp?v=1797708983",
             "caption": "Multi-pocket layout + modular MOLLE straps"
           }
         },
         "v3": {
           "type": "card",
           "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w500_9f547595-e72b-4dc7-86c1-d20c64e99262.jpg?v=1797708283",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w500_9f547595-e72b-4dc7-86c1-d20c64e99262.jpg?v=1797708283",
             "caption": "Shields seatbacks from muddy boots & scuffs"
           }
         },
         "v4": {
           "type": "card",
           "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w500_86d10deb-4a17-48ab-a52e-c2f1c9d8b0f7.jpg?v=1797708283",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w500_86d10deb-4a17-48ab-a52e-c2f1c9d8b0f7.jpg?v=1797708283",
             "caption": "Locks onto any front seat in 60 seconds"
           }
         }
@@ -136,7 +136,7 @@
           "type": "feature",
           "settings": {
             "num": "FEATURE 01",
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w500_45fa616e-44f9-4872-9530-6ac8d78ac1e2.jpg?v=1797708283",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w500_45fa616e-44f9-4872-9530-6ac8d78ac1e2.jpg?v=1797708283",
             "title": "Heavy-Duty Abrasion & Water-Resistant Fabric",
             "desc": "Unlike flimsy mesh seat pockets that sag and tear in a month, rugged tactical nylon holds heavy flashlights, tools, and water bottles without stretching."
           }
@@ -145,7 +145,7 @@
           "type": "feature",
           "settings": {
             "num": "FEATURE 02",
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w500_9f547595-e72b-4dc7-86c1-d20c64e99262.jpg?v=1797708283",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w500_9f547595-e72b-4dc7-86c1-d20c64e99262.jpg?v=1797708283",
             "title": "Multi-Pocket & Modular MOLLE System",
             "desc": "Clip on extra pouches, store emergency trauma kits, work gloves, maps, and charging cables neatly where you can grab them in one second."
           }
@@ -154,7 +154,7 @@
           "type": "feature",
           "settings": {
             "num": "FEATURE 03",
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w500_86d10deb-4a17-48ab-a52e-c2f1c9d8b0f7.jpg?v=1797708283",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w500_86d10deb-4a17-48ab-a52e-c2f1c9d8b0f7.jpg?v=1797708283",
             "title": "Full Seatback Kick & Scuff Shield",
             "desc": "Covers the back of your front seats against muddy work boots, dogs, and kids’ shoes—wipes clean in seconds."
           }
@@ -163,7 +163,7 @@
           "type": "feature",
           "settings": {
             "num": "FEATURE 04",
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w500_3d7a1200-e2b7-4577-b8e6-940c770a0a51.jpg?v=1797708283",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w1000.avif?v=1797709057",
             "title": "60-Second Universal Buckle Installation",
             "desc": "Adjustable top and bottom straps snap tightly onto almost any truck, Jeep, SUV, or car seat with zero tools."
           }
@@ -184,7 +184,7 @@
     "reviews": {
       "type": "zav-clx-reviews",
       "settings": {
-        "eyebrow": "4.9/5 · VERIFIED CUSTOMER REVIEWS",
+        "eyebrow": "4.9\/5 · VERIFIED CUSTOMER REVIEWS",
         "heading": "What Customers Say About The Multi-Pocket Tactical Car Backseat Organizer (MOLLE)",
         "subtitle": "Real feedback from verified US Zavelyn buyers.",
         "score": "4.9",
@@ -256,7 +256,7 @@
     "final_cta": {
       "type": "zav-clx-final-cta",
       "settings": {
-        "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w750_041b64f8-abc4-44c2-9693-25186b3fabaf.jpg?v=1797708283",
+        "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w400.avif?v=1797708743",
         "heading": "Eliminate Cab Clutter — Keep Every Essential Locked & Ready",
         "bullet_1": "Heavy-Duty Water-Resistant Tactical Nylon + MOLLE Webbing",
         "bullet_2": "60-Second Universal Strap Fit for Trucks, Jeeps & SUVs",
