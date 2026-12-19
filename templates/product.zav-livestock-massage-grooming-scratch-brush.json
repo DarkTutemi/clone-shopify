@@ -25,7 +25,7 @@
         "t3_name": "Buy 3 Scratch Brushes",
         "t3_tag": "EXTRA 20% OFF · FREE SHIP",
         "t3_desc": "3× 17.2\" Brushes ($35.99\/ea) · Full herd coverage + Free US Shipping",
-        "quote_img_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/570f28da-ff0d-4ecc-8bc4-a7638b5b4300_410b21b9-519d-4936-8110-ae20e23907d6.png?v=1797707727",
+        "quote_img_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w150.avif?v=1797714177",
         "quote_text": "Mounted two on our wooden pasture posts in 10 minutes using the included lag screws. Our Angus cows lined up immediately and finally stopped leaning on our perimeter fence.",
         "quote_author": "Dale H. · Verified Rancher",
         "acc_1_title": "Mounting & Installation Guide",
@@ -92,28 +92,28 @@
         "v1": {
           "type": "card",
           "settings": {
-            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/d01c2b0c-7cc3-47d0-f758-0458ffd30600.jpg?v=1797707727",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w500_d1dc1aea-a71d-4acd-a58d-fee3b084e694.webp?v=1797714037",
             "caption": "Removes loose shedding hair & dirt"
           }
         },
         "v2": {
           "type": "card",
           "settings": {
-            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/ac71acea-b18a-4b14-4f92-8d3ce6f01d00.jpg?v=1797707727",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w500_4a717e7a-b5f5-4f50-9758-82e8a3b9f942.avif?v=1797714039",
             "caption": "Dense bristles won’t harm manes or tails"
           }
         },
         "v3": {
           "type": "card",
           "settings": {
-            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/127f3192-98ad-4a5c-15cc-5b159b087100.jpg?v=1797707727",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w500_75e50bb5-ed28-4954-8341-f2e9ccf4ef5d.webp?v=1797714056",
             "caption": "Mounts on barn walls or round posts"
           }
         },
         "v4": {
           "type": "card",
           "settings": {
-            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/8d0d931b-5483-4696-e83b-00841734fc00.jpg?v=1797707727",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w500_eb7afc6a-6b9a-4f62-b356-77ce6f4134e0.avif?v=1797714044",
             "caption": "Stops livestock from wrecking fences"
           }
         }
@@ -136,7 +136,7 @@
           "type": "feature",
           "settings": {
             "num": "FEATURE 01",
-            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/ac71acea-b18a-4b14-4f92-8d3ce6f01d00.jpg?v=1797707727",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w1000_c0aaa030-281c-4f24-937b-541907f9504e.avif?v=1797714166",
             "title": "Full-Coat Shedding & Fly-Bite Relief",
             "desc": "Helps cows, horses, goats, and sheep rub off stubborn winter coats, mud, and fly-bite irritation on their own schedule—keeping animals calmer and cleaner."
           }
@@ -145,7 +145,7 @@
           "type": "feature",
           "settings": {
             "num": "FEATURE 02",
-            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/127f3192-98ad-4a5c-15cc-5b159b087100.jpg?v=1797707727",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w600_c7edae7d-c6c7-46c7-a127-51b18de1dc65.avif?v=1797714376",
             "title": "Balanced Dense Bristles (Gentle Yet Firm)",
             "desc": "High-density bristles penetrate thick hides down to the skin without scratching raw spots or ripping out horse manes and tails."
           }
@@ -163,7 +163,7 @@
           "type": "feature",
           "settings": {
             "num": "FEATURE 04",
-            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/7de354a1-60fd-4be8-8a01-af42e9946900.jpg?v=1797707727",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w600_e6e27d1a-9d7c-4c96-8e64-76616277a16c.avif?v=1797714379",
             "title": "5-Minute Install with Two Screw Types Included",
             "desc": "Flexible heavy-duty backing mounts flat on barn stalls or wraps around round fence posts and trees using the included hardware."
           }
@@ -191,7 +191,7 @@
         "count_label": "15 Verified Reviews",
         "cta_label": "Shop Above",
         "filter_tags": "Cattle & Cows,Horses,Goats & Sheep,Fence Saver",
-        "reviews_json": "[{\"rating\":5,\"name\":\"Dale H.\",\"variant\":\"2 Sets · Yellow & Blue\",\"tag\":\"Cattle & Cows\",\"date\":\"2 days ago\",\"title\":\"Cows lined up within 10 minutes of mounting\",\"text\":\"Mounted two on our wooden pasture posts in 10 minutes using the included lag screws. Our Angus cows lined up immediately and finally stopped leaning on our perimeter fence.\"},{\"rating\":5,\"name\":\"Tanya R.\",\"variant\":\"2 Sets · Blue & Red\",\"tag\":\"Horses\",\"date\":\"4 days ago\",\"title\":\"My gelding loves it and his mane is still intact\",\"text\":\"Was worried stiff bristles would snag his mane, but the bristle density is right in the sweet spot. He spends 15 minutes every afternoon scratching his neck and shoulders.\"},{\"rating\":5,\"name\":\"Caleb W.\",\"variant\":\"3 Sets · Mixed Colors\",\"tag\":\"Goats & Sheep\",\"date\":\"5 days ago\",\"title\":\"Mounted low for Nigerian Dwarf goats — huge hit\",\"text\":\"Put two low on the barn wall for our goats and one higher for the heifers. Both screw types included made mounting on wood and cinder block super easy.\"},{\"rating\":5,\"name\":\"Brenda M.\",\"variant\":\"2 Sets · Black\",\"tag\":\"Fence Saver\",\"date\":\"1 week ago\",\"title\":\"Already paid for itself in saved fence repairs\",\"text\":\"Our bull used to pop boards off the corral every spring during shedding season. Since bolting two of these to a 6×6 post, zero broken rails.\"},{\"rating\":5,\"name\":\"Travis K.\",\"variant\":\"1 Set · Yellow & Blue\",\"tag\":\"Cattle & Cows\",\"date\":\"1 week ago\",\"title\":\"Holds up to 1,400-lb steers leaning full weight\",\"text\":\"Thought plastic bristles would flatten in a week, but they bounce right back even after heavy daily use by our steers.\"},{\"rating\":5,\"name\":\"Megan S.\",\"variant\":\"2 Sets · Yellow & Blue\",\"tag\":\"Horses\",\"date\":\"2 weeks ago\",\"title\":\"Best $80 upgrade in our barn\",\"text\":\"Ordered the 2-pack for free shipping. Easy to hose off once a month and looks bright and clean.\"},{\"rating\":4,\"name\":\"boyd L.\",\"variant\":\"1 Set · Black\",\"tag\":\"Goats & Sheep\",\"date\":\"2 weeks ago\",\"title\":\"Great brush, pre-drill hardwood posts first\",\"text\":\"Bristles are super tough and animals love it. Tip: pre-drill pilot holes if mounting into seasoned oak fence posts.\"},{\"rating\":4,\"name\":\"Rachel D.\",\"variant\":\"2 Sets · Blue & Red\",\"tag\":\"Horses\",\"date\":\"2 weeks ago\",\"title\":\"Pigs and goats both fight over it\",\"text\":\"Mounted one in the hog pen and one in the goat paddock. Both are still solid after a month of nonstop rubbing.\"},{\"rating\":5,\"name\":\"Cody P.\",\"variant\":\"3 Sets · Mixed Colors\",\"tag\":\"Cattle & Cows\",\"date\":\"3 weeks ago\",\"title\":\"Yellow & Blue color really draws cattle right to it\",\"text\":\"Read that cattle see yellow and blue clearly—sure enough they walked straight over to the Yellow & Blue brush first.\"},{\"rating\":5,\"name\":\"Laura G.\",\"variant\":\"1 Set · Yellow & Blue\",\"tag\":\"Fence Saver\",\"date\":\"3 weeks ago\",\"title\":\"Saved our wooden run-in shed\",\"text\":\"Our two mares used to chew and rub the shed doorway. Now they go straight to the brush.\"},{\"rating\":5,\"name\":\"Hank B.\",\"variant\":\"2 Sets · Black\",\"tag\":\"Cattle & Cows\",\"date\":\"3 weeks ago\",\"title\":\"Heavy-duty hardware included right in the box\",\"text\":\"Didn’t have to make a trip to Tractor Supply for bolts—everything needed was in the box.\"},{\"rating\":5,\"name\":\"Kylie T.\",\"variant\":\"1 Set · Blue & Red\",\"tag\":\"Goats & Sheep\",\"date\":\"4 weeks ago\",\"title\":\"Helps shed thick winter coats fast\",\"text\":\"Pulls out tons of loose winter undercoat effortlessly and keeps the barn cleaner.\"},{\"rating\":5,\"name\":\"Wayne C.\",\"variant\":\"2 Sets · Yellow & Blue\",\"tag\":\"Fence Saver\",\"date\":\"4 weeks ago\",\"title\":\"Wraps cleanly around round cedar posts\",\"text\":\"Curved backing hugged our round pasture posts nicely with zero wobble.\"},{\"rating\":4,\"name\":\"Emily V.\",\"variant\":\"1 Set · Black\",\"tag\":\"Horses\",\"date\":\"1 month ago\",\"title\":\"Solid build, easy to hose clean\",\"text\":\"A quick spray with the barn hose knocks all the collected hair right out.\"},{\"rating\":3,\"name\":\"Sam N.\",\"variant\":\"1 Set · Yellow & Blue\",\"tag\":\"Cattle & Cows\",\"date\":\"1 month ago\",\"title\":\"Delivery took 6 days, brush itself is tough\",\"text\":\"Took an extra couple days out to our rural route, but the brush is heavy-duty and the cows love it.\"}]"
+        "reviews_json": "[{\"rating\":5,\"name\":\"Dale H.\",\"variant\":\"2 Units\",\"tag\":\"Cattle & Cows\",\"date\":\"2 days ago\",\"title\":\"Cows lined up within 10 minutes of mounting\",\"text\":\"Mounted two on our wooden pasture posts in 10 minutes using the included lag screws. Our Angus cows lined up immediately and finally stopped leaning on our perimeter fence.\",\"photo\":\"https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w200_cf03e8f5-1681-428a-8220-706634b99fef.avif?v=1797714476\"},{\"rating\":5,\"name\":\"Tanya R.\",\"variant\":\"2 Units\",\"tag\":\"Horses\",\"date\":\"4 days ago\",\"title\":\"My gelding loves it and his mane is still intact\",\"text\":\"Was worried stiff bristles would snag his mane, but the bristle density is right in the sweet spot. He spends 15 minutes every afternoon scratching his neck and shoulders.\",\"photo\":\"https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w200_b888d408-b4d6-4463-ad47-946d692a2472.avif?v=1797714476\"},{\"rating\":5,\"name\":\"Caleb W.\",\"variant\":\"3 Units\",\"tag\":\"Goats & Sheep\",\"date\":\"5 days ago\",\"title\":\"Mounted low for Nigerian Dwarf goats — huge hit\",\"text\":\"Put two low on the barn wall for our goats and one higher for the heifers. Both screw types included made mounting on wood and cinder block super easy.\",\"photo\":\"https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w200_33d0d7b2-54f0-48c2-8db4-62b76193deec.avif?v=1797714477\"},{\"rating\":5,\"name\":\"Brenda M.\",\"variant\":\"2 Units\",\"tag\":\"Fence Saver\",\"date\":\"1 week ago\",\"title\":\"Already paid for itself in saved fence repairs\",\"text\":\"Our bull used to pop boards off the corral every spring during shedding season. Since bolting two of these to a 6×6 post, zero broken rails.\"},{\"rating\":5,\"name\":\"Travis K.\",\"variant\":\"1 Unit\",\"tag\":\"Cattle & Cows\",\"date\":\"1 week ago\",\"title\":\"Holds up to 1,400-lb steers leaning full weight\",\"text\":\"Thought plastic bristles would flatten in a week, but they bounce right back even after heavy daily use by our steers.\"},{\"rating\":5,\"name\":\"Megan S.\",\"variant\":\"2 Units\",\"tag\":\"Horses\",\"date\":\"2 weeks ago\",\"title\":\"Best $80 upgrade in our barn\",\"text\":\"Ordered the 2-pack for free shipping. Easy to hose off once a month and looks bright and clean.\"},{\"rating\":4,\"name\":\"Boyd L.\",\"variant\":\"1 Unit\",\"tag\":\"Goats & Sheep\",\"date\":\"2 weeks ago\",\"title\":\"Great brush, pre-drill hardwood posts first\",\"text\":\"Bristles are super tough and animals love it. Tip: pre-drill pilot holes if mounting into seasoned oak fence posts.\"},{\"rating\":4,\"name\":\"Rachel D.\",\"variant\":\"2 Units\",\"tag\":\"Horses\",\"date\":\"2 weeks ago\",\"title\":\"Pigs and goats both fight over it\",\"text\":\"Mounted one in the hog pen and one in the goat paddock. Both are still solid after a month of nonstop rubbing.\"},{\"rating\":5,\"name\":\"Cody P.\",\"variant\":\"3 Units\",\"tag\":\"Cattle & Cows\",\"date\":\"3 weeks ago\",\"title\":\"Yellow & Blue color really draws cattle right to it\",\"text\":\"Read that cattle see yellow and blue clearly—sure enough they walked straight over to the Yellow & Blue brush first.\"},{\"rating\":5,\"name\":\"Laura G.\",\"variant\":\"1 Unit\",\"tag\":\"Fence Saver\",\"date\":\"3 weeks ago\",\"title\":\"Saved our wooden run-in shed\",\"text\":\"Our two mares used to chew and rub the shed doorway. Now they go straight to the brush.\"},{\"rating\":5,\"name\":\"Hank B.\",\"variant\":\"2 Units\",\"tag\":\"Cattle & Cows\",\"date\":\"3 weeks ago\",\"title\":\"Heavy-duty hardware included right in the box\",\"text\":\"Didn’t have to make a trip to Tractor Supply for bolts—everything needed was in the box.\"},{\"rating\":5,\"name\":\"Kylie T.\",\"variant\":\"1 Unit\",\"tag\":\"Goats & Sheep\",\"date\":\"4 weeks ago\",\"title\":\"Helps shed thick winter coats fast\",\"text\":\"Pulls out tons of loose winter undercoat effortlessly and keeps the barn cleaner.\"},{\"rating\":5,\"name\":\"Wayne C.\",\"variant\":\"2 Units\",\"tag\":\"Fence Saver\",\"date\":\"4 weeks ago\",\"title\":\"Wraps cleanly around round cedar posts\",\"text\":\"Curved backing hugged our round pasture posts nicely with zero wobble.\"},{\"rating\":4,\"name\":\"Emily V.\",\"variant\":\"1 Unit\",\"tag\":\"Horses\",\"date\":\"1 month ago\",\"title\":\"Solid build, easy to hose clean\",\"text\":\"A quick spray with the barn hose knocks all the collected hair right out.\"},{\"rating\":3,\"name\":\"Sam N.\",\"variant\":\"1 Unit\",\"tag\":\"Cattle & Cows\",\"date\":\"1 month ago\",\"title\":\"Delivery took 6 days, brush itself is tough\",\"text\":\"Took an extra couple days out to our rural route, but the brush is heavy-duty and the cows love it.\"}]"
       }
     },
     "faq": {
@@ -256,7 +256,7 @@
     "final_cta": {
       "type": "zav-clx-final-cta",
       "settings": {
-        "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/570f28da-ff0d-4ecc-8bc4-a7638b5b4300_410b21b9-519d-4936-8110-ae20e23907d6.png?v=1797707727",
+        "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w600_5af09c1d-6e81-45fc-a00f-5170c46c46cd.avif?v=1797714417",
         "heading": "Happier, Cleaner Livestock — Protected Barn Fences",
         "bullet_1": "17.2\" Heavy-Duty Dense Bristles (Gentle on Manes & Tails)",
         "bullet_2": "Includes Two Types of Mounting Screws for Walls & Posts",
