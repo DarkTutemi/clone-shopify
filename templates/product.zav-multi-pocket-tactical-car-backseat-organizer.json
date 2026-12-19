@@ -1,0 +1,277 @@
+{
+  "sections": {
+    "buy_box": {
+      "type": "zav-clx-buybox",
+      "settings": {
+        "eyebrow": "HEAVY-DUTY TACTICAL MOLLE PANEL · UNIVERSAL TRUCK & SUV FIT",
+        "rating_text": "4.9/5 · 2,050+ Verified Truck, Jeep & SUV Owners",
+        "title": "Zavelyn Multi-Pocket Tactical Car Backseat Organizer (MOLLE)",
+        "submeta": "Multi-Pocket Detachable Pouches · Black & Khaki · 60-Second Strap Setup",
+        "intro": "Reclaim your cab floor and keep emergency gear, tools, first-aid kits, and travel essentials locked securely behind your front seats. Built from heavy-duty tactical nylon with MOLLE webbing, multi-size pockets, and quick-release universal straps.",
+        "benefit_1": "Heavy-duty, water-resistant tactical nylon with reinforced stitching built for trucks, Jeeps & SUVs",
+        "benefit_2": "Multi-pocket storage + modular MOLLE webbing organizes tools, first-aid kits, flashlights & bottles",
+        "benefit_3": "Protects factory seatbacks from muddy shoes, kids’ kicks, and sharp gear",
+        "benefit_4": "60-second universal buckle strap setup · Available in Black & Khaki · Free US Shipping $69+ & 90-Day Guarantee",
+        "promo_text": "50% Off Today · Buy 2 Save Extra · Buy 3 Save 25%",
+        "pack_heading": "CHOOSE YOUR PACK & COLORS",
+        "enable_vehicle_checker": false,
+        "unit_label": "Organizer",
+        "t1_name": "Buy 1 Tactical Organizer",
+        "t1_tag": "SAVE 50%",
+        "t1_desc": "1× Multi-Pocket Tactical Backseat Organizer Panel (Black or Khaki)",
+        "t2_name": "Buy 2 Tactical Organizers",
+        "t2_tag": "BEST SELLER · FREE SHIP",
+        "t2_desc": "2× Organizers ($41.49/ea) · Outfit BOTH front seats + mix colors + Free US Shipping",
+        "t3_name": "Buy 3 Tactical Organizers",
+        "t3_tag": "EXTRA 25% OFF · FREE SHIP",
+        "t3_desc": "3× Organizers ($34.49/ea) · Multi-Vehicle & Crew Pack + Free US Shipping",
+        "quote_img_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w750_041b64f8-abc4-44c2-9693-25186b3fabaf.jpg?v=1797708283",
+        "quote_text": "Put one behind each front seat of my Ram 1500. First-aid kit, flashlight, tie-down straps, and tire gauge are all off the floor and locked in tight—zero rattling on dirt roads.",
+        "quote_author": "Travis B. · Verified Truck Owner",
+        "acc_1_title": "Universal Fit & 60-Second Install",
+        "acc_1_body": "Loop the top quick-release buckle strap around the front headrest posts and wrap the lower strap securely around the base of the seatback. Fits virtually all pickup trucks, Jeeps, SUVs, vans, and sedans.",
+        "acc_2_title": "Specifications & Material",
+        "acc_2_body": "Material: Heavy-Duty Water-Resistant Tactical Nylon + Reinforced MOLLE Webbing + Quick-Release Buckles. Colors: Tactical Black & Desert Khaki. Wipes clean easily with a damp cloth.",
+        "acc_3_title": "Free US Shipping $69+ & 90-Day Guarantee",
+        "acc_3_body": "Orders dispatch within 24–48 business hours from US fulfillment hubs with full tracking. Free Standard US Shipping unlocks automatically on Buy 2 ($82.99) and Buy 3 ($103.48). Backed by our 90-Day Guarantee (support@tryzavelyn.com)."
+      }
+    },
+    "benefit_ticker": {
+      "type": "zav-clx-ticker",
+      "blocks": {
+        "b1": {
+          "type": "item",
+          "settings": {
+            "text": "HEAVY-DUTY TACTICAL NYLON"
+          }
+        },
+        "b2": {
+          "type": "item",
+          "settings": {
+            "text": "MODULAR MOLLE WEBBING + POUCHES"
+          }
+        },
+        "b3": {
+          "type": "item",
+          "settings": {
+            "text": "UNIVERSAL TRUCK · JEEP · SUV FIT"
+          }
+        },
+        "b4": {
+          "type": "item",
+          "settings": {
+            "text": "60-SECOND BUCKLE STRAP INSTALL"
+          }
+        },
+        "b5": {
+          "type": "item",
+          "settings": {
+            "text": "BLACK & KHAKI · MIX COLORS"
+          }
+        },
+        "b6": {
+          "type": "item",
+          "settings": {
+            "text": "FREE US SHIPPING $69+"
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6"
+      ],
+      "settings": {}
+    },
+    "visual_strip": {
+      "type": "zav-clx-visual-strip",
+      "blocks": {
+        "v1": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w500_85a7e854-a770-4ef1-aa1f-a27b1d75fb1d.jpg?v=1797708283",
+            "caption": "Heavy-duty tactical nylon & reinforced stitching"
+          }
+        },
+        "v2": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w500_45fa616e-44f9-4872-9530-6ac8d78ac1e2.jpg?v=1797708283",
+            "caption": "Multi-pocket layout + modular MOLLE straps"
+          }
+        },
+        "v3": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w500_9f547595-e72b-4dc7-86c1-d20c64e99262.jpg?v=1797708283",
+            "caption": "Shields seatbacks from muddy boots & scuffs"
+          }
+        },
+        "v4": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w500_86d10deb-4a17-48ab-a52e-c2f1c9d8b0f7.jpg?v=1797708283",
+            "caption": "Locks onto any front seat in 60 seconds"
+          }
+        }
+      },
+      "block_order": [
+        "v1",
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "settings": {
+        "eyebrow": "ZERO CAB CLUTTER · GEAR READY",
+        "heading": "Keep Tools, First-Aid & Daily Gear Locked & Organized"
+      }
+    },
+    "features": {
+      "type": "zav-clx-features",
+      "blocks": {
+        "f1": {
+          "type": "feature",
+          "settings": {
+            "num": "FEATURE 01",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w500_45fa616e-44f9-4872-9530-6ac8d78ac1e2.jpg?v=1797708283",
+            "title": "Heavy-Duty Abrasion & Water-Resistant Fabric",
+            "desc": "Unlike flimsy mesh seat pockets that sag and tear in a month, rugged tactical nylon holds heavy flashlights, tools, and water bottles without stretching."
+          }
+        },
+        "f2": {
+          "type": "feature",
+          "settings": {
+            "num": "FEATURE 02",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w500_9f547595-e72b-4dc7-86c1-d20c64e99262.jpg?v=1797708283",
+            "title": "Multi-Pocket & Modular MOLLE System",
+            "desc": "Clip on extra pouches, store emergency trauma kits, work gloves, maps, and charging cables neatly where you can grab them in one second."
+          }
+        },
+        "f3": {
+          "type": "feature",
+          "settings": {
+            "num": "FEATURE 03",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w500_86d10deb-4a17-48ab-a52e-c2f1c9d8b0f7.jpg?v=1797708283",
+            "title": "Full Seatback Kick & Scuff Shield",
+            "desc": "Covers the back of your front seats against muddy work boots, dogs, and kids’ shoes—wipes clean in seconds."
+          }
+        },
+        "f4": {
+          "type": "feature",
+          "settings": {
+            "num": "FEATURE 04",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w500_3d7a1200-e2b7-4577-b8e6-940c770a0a51.jpg?v=1797708283",
+            "title": "60-Second Universal Buckle Installation",
+            "desc": "Adjustable top and bottom straps snap tightly onto almost any truck, Jeep, SUV, or car seat with zero tools."
+          }
+        }
+      },
+      "block_order": [
+        "f1",
+        "f2",
+        "f3",
+        "f4"
+      ],
+      "settings": {
+        "eyebrow": "ENGINEERED DETAILS",
+        "heading": "Why Truck, Jeep & Overlanding Owners Switch to Zavelyn",
+        "subtitle": "Built for dependable everyday performance and quality-inspected prior to US dispatch."
+      }
+    },
+    "reviews": {
+      "type": "zav-clx-reviews",
+      "settings": {
+        "eyebrow": "4.9/5 · VERIFIED CUSTOMER REVIEWS",
+        "heading": "What Customers Say About The Multi-Pocket Tactical Car Backseat Organizer (MOLLE)",
+        "subtitle": "Real feedback from verified US Zavelyn buyers.",
+        "score": "4.9",
+        "count_label": "15 Verified Reviews",
+        "cta_label": "Shop Above",
+        "filter_tags": "Truck & Jeep,Heavy-Duty Build,MOLLE Storage,Easy Setup",
+        "reviews_json": "[{\"rating\":5,\"name\":\"Travis B.\",\"variant\":\"2 Units · Black\",\"tag\":\"Truck & Jeep\",\"date\":\"2 days ago\",\"title\":\"Cleared my entire Ram 1500 back floorboard\",\"text\":\"Put one behind each front seat of my Ram 1500. First-aid kit, flashlight, tie-down straps, and tire gauge are all off the floor and locked in tight—zero rattling on dirt roads.\"},{\"rating\":5,\"name\":\"Nathan R.\",\"variant\":\"2 Units · Khaki\",\"tag\":\"Heavy-Duty Build\",\"date\":\"4 days ago\",\"title\":\"Khaki looks killer inside my Jeep Wrangler\",\"text\":\"Thick nylon material and heavy stitching—doesn’t sag even loaded up with a multi-tool, tourniquet kit, and Nalgene bottle.\"},{\"rating\":5,\"name\":\"Kyle M.\",\"variant\":\"2 Units · Black\",\"tag\":\"MOLLE Storage\",\"date\":\"5 days ago\",\"title\":\"MOLLE webbing holds my extra pouches rock solid\",\"text\":\"Loved being able to clip my own radio pouch and first-aid kit straight onto the panel. Way cleaner than throwing gear in a milk crate.\"},{\"rating\":5,\"name\":\"Amanda K.\",\"variant\":\"2 Units · Black\",\"tag\":\"Easy Setup\",\"date\":\"1 week ago\",\"title\":\"Installed both seats in 2 minutes flat\",\"text\":\"Quick-release buckles make it easy to unclip and transfer between vehicles. Also keeps my kids’ muddy soccer cleats off the leather seatbacks.\"},{\"rating\":5,\"name\":\"Derek W.\",\"variant\":\"1 Unit · Khaki\",\"tag\":\"Truck & Jeep\",\"date\":\"1 week ago\",\"title\":\"Essential for hunting & camping trips\",\"text\":\"Keeps headlamps, bug spray, paracord, and snacks right at arm’s reach in my Tacoma.\"},{\"rating\":5,\"name\":\"Chris P.\",\"variant\":\"3 Units · Mixed Colors\",\"tag\":\"Heavy-Duty Build\",\"date\":\"2 weeks ago\",\"title\":\"Mixed 2 Black and 1 Khaki for our work vans\",\"text\":\"Tough fabric doesn’t fray and the zippers glide smoothly. Free shipping on the multi-pack was a nice bonus.\"},{\"rating\":4,\"name\":\"Matt H.\",\"variant\":\"1 Unit · Black\",\"tag\":\"MOLLE Storage\",\"date\":\"2 weeks ago\",\"title\":\"Super sturdy panel, snug fit on wide truck seats\",\"text\":\"Bottom strap adjusts wide enough for my Silverado seats with room to spare. Holds a ton of gear cleanly.\"},{\"rating\":4,\"name\":\"Rachel G.\",\"variant\":\"2 Units · Black\",\"tag\":\"Easy Setup\",\"date\":\"2 weeks ago\",\"title\":\"Great for family SUV road trips too\",\"text\":\"Not just for off-roading—holds wet wipes, tablets, water bottles, and dog leashes effortlessly.\"},{\"rating\":5,\"name\":\"Brandon S.\",\"variant\":\"2 Units · Black\",\"tag\":\"Truck & Jeep\",\"date\":\"3 weeks ago\",\"title\":\"Zero sagging even when packed full\",\"text\":\"Way tougher than the cheap cloth backseat organizers from big-box stores.\"},{\"rating\":5,\"name\":\"Jason L.\",\"variant\":\"1 Unit · Khaki\",\"tag\":\"Heavy-Duty Build\",\"date\":\"3 weeks ago\",\"title\":\"Water-resistant fabric wipes mud right off\",\"text\":\"Took it out on a dusty trail weekend—hosed the dirt off outside and it looked brand new.\"},{\"rating\":5,\"name\":\"Sean D.\",\"variant\":\"2 Units · Black\",\"tag\":\"MOLLE Storage\",\"date\":\"3 weeks ago\",\"title\":\"Finally have a dedicated spot for my emergency kit\",\"text\":\"Everything stays organized instead of sliding under the seats when braking hard.\"},{\"rating\":5,\"name\":\"Trevor C.\",\"variant\":\"1 Unit · Black\",\"tag\":\"Easy Setup\",\"date\":\"4 weeks ago\",\"title\":\"Snaps tight with zero strap slip\",\"text\":\"Buckles stay tight and don’t loosen up over bumpy gravel roads.\"},{\"rating\":5,\"name\":\"Justin F.\",\"variant\":\"2 Units · Khaki\",\"tag\":\"Truck & Jeep\",\"date\":\"4 weeks ago\",\"title\":\"Best $83 interior mod for my 4Runner\",\"text\":\"Both front seats outfitted for $82.99 with free shipping. Looks factory tactical.\"},{\"rating\":4,\"name\":\"Cody N.\",\"variant\":\"1 Unit · Black\",\"tag\":\"Heavy-Duty Build\",\"date\":\"1 month ago\",\"title\":\"Heavy-duty stitching and clean layout\",\"text\":\"Solid organizer that actually keeps its shape. Highly recommend buying 2 for both seats.\"},{\"rating\":3,\"name\":\"Paul V.\",\"variant\":\"1 Unit · Black\",\"tag\":\"Easy Setup\",\"date\":\"1 month ago\",\"title\":\"Delivery took 6 days, organizer itself is tough\",\"text\":\"Mail hub delayed delivery two days, but the nylon quality and straps are top-notch.\"}]"
+      }
+    },
+    "faq": {
+      "type": "zav-clx-faq",
+      "blocks": {
+        "q1": {
+          "type": "qa",
+          "settings": {
+            "question": "Will this fit my pickup truck, Jeep, or SUV seats?",
+            "answer": "Yes! Adjustable quick-release straps loop around standard front headrests and seat bases to fit virtually all trucks, Jeeps, SUVs, vans, and sedans."
+          }
+        },
+        "q2": {
+          "type": "qa",
+          "settings": {
+            "question": "Can I attach my own MOLLE pouches to it?",
+            "answer": "Yes — the heavy-duty stitched MOLLE webbing rows accept standard MOLLE pouches, flashlights, carabiners, and medical kits."
+          }
+        },
+        "q3": {
+          "type": "qa",
+          "settings": {
+            "question": "Can I mix Black and Khaki when ordering 2 or 3 units?",
+            "answer": "Yes! Select Buy 2 or Buy 3 above and choose the exact color (Black or Khaki) for each organizer right inside the pack card."
+          }
+        },
+        "q4": {
+          "type": "qa",
+          "settings": {
+            "question": "Will the bottom strap interfere with front passengers?",
+            "answer": "No — the flat nylon strap tucks neatly into the seat crease and is barely noticeable when seated."
+          }
+        },
+        "q5": {
+          "type": "qa",
+          "settings": {
+            "question": "How do I clean mud or spills off the organizer?",
+            "answer": "Simply wipe with a damp cloth or brush off dried dirt; the water-resistant tactical nylon cleans up effortlessly."
+          }
+        },
+        "q6": {
+          "type": "qa",
+          "settings": {
+            "question": "How fast is shipping and what is the guarantee?",
+            "answer": "Orders dispatch in 24–48 business hours from US hubs. Buy 2 ($82.99) or Buy 3 ($103.48) unlocks Free US Shipping automatically, backed by our 90-Day Guarantee (support@tryzavelyn.com)."
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ],
+      "settings": {
+        "eyebrow": "QUESTIONS & ANSWERS",
+        "heading": "Everything You Need to Know"
+      }
+    },
+    "final_cta": {
+      "type": "zav-clx-final-cta",
+      "settings": {
+        "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w750_041b64f8-abc4-44c2-9693-25186b3fabaf.jpg?v=1797708283",
+        "heading": "Eliminate Cab Clutter — Keep Every Essential Locked & Ready",
+        "bullet_1": "Heavy-Duty Water-Resistant Tactical Nylon + MOLLE Webbing",
+        "bullet_2": "60-Second Universal Strap Fit for Trucks, Jeeps & SUVs",
+        "bullet_3": "Free US Shipping $69+ & 90-Day Money-Back Guarantee",
+        "cta_label": "GET YOURS NOW"
+      }
+    }
+  },
+  "order": [
+    "buy_box",
+    "benefit_ticker",
+    "visual_strip",
+    "features",
+    "reviews",
+    "faq",
+    "final_cta"
+  ]
+}

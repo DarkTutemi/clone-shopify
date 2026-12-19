@@ -1,0 +1,277 @@
+{
+  "sections": {
+    "buy_box": {
+      "type": "zav-clx-buybox",
+      "settings": {
+        "eyebrow": "CORDLESS ELECTRIC ICE SCRAPER · SCRATCH-FREE GLASS SAFE",
+        "rating_text": "4.9/5 · 2,310+ Verified Winter Drivers",
+        "title": "Zavelyn Electric Windshield Ice & Snow Scraper (Cordless)",
+        "submeta": "Motorized Rotating Ice Disc · USB-Rechargeable · Compact Glovebox Fit",
+        "intro": "Stop freezing your fingers off chipping solid ice every winter morning. This cordless electric windshield ice scraper uses a high-torque motorized rotating disc with glass-safe blades to glide cleanly through thick frost and frozen sleet in under 60 seconds.",
+        "benefit_1": "High-torque motorized rotating disc slices through thick frost & ice effortlessly with one hand",
+        "benefit_2": "Glass-safe polymer blades clear windshields spotless without leaving scratches or streaks",
+        "benefit_3": "Cordless USB-rechargeable battery clears multiple frost-covered vehicles per charge",
+        "benefit_4": "Compact glovebox-ready design · Free Tracked US Shipping Included & 90-Day Guarantee",
+        "promo_text": "50% Off Today · Buy 2 Save Extra · Buy 3 Save 25%",
+        "pack_heading": "CHOOSE YOUR PACK & SAVE",
+        "enable_vehicle_checker": false,
+        "unit_label": "Unit",
+        "t1_name": "Buy 1 Electric Ice Scraper",
+        "t1_tag": "SAVE 50% · FREE SHIP",
+        "t1_desc": "1× Cordless Electric Ice Scraper + Protective Cover + USB Cable",
+        "t2_name": "Buy 2 Electric Ice Scrapers",
+        "t2_tag": "EXTRA 15% OFF",
+        "t2_desc": "2× Scrapers ($59.49/ea) · One for each family vehicle + Free US Shipping",
+        "t3_name": "Buy 3 Electric Ice Scrapers",
+        "t3_tag": "EXTRA 25% OFF",
+        "t3_desc": "3× Scrapers ($52.49/ea) · Best Family & Winter Gift Bundle + Free US Shipping",
+        "quote_img_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w750_0f0d12c4-4211-4f00-b69d-d181c50f4a10.jpg?v=1797708248",
+        "quote_text": "Cleared a thick sheet of freezing rain off my Subaru windshield in 90 seconds flat with one hand. Zero scratches on the glass and my knuckles weren’t frozen raw.",
+        "quote_author": "Eric M. · Minnesota Driver",
+        "acc_1_title": "How to Use & Care",
+        "acc_1_body": "Remove the protective cap, press the top power button to engage the rotating disc, and glide smoothly across frosted glass with light downward pressure. Snap the protective cover back on and store in your glovebox or center console.",
+        "acc_2_title": "Specifications & What’s Included",
+        "acc_2_body": "• 1× Zavelyn Cordless Electric Windshield Ice & Snow Scraper • Protective Blade Cap • USB Charging Cable • User Guide. Safe for front windshields, rear glass, and side windows.",
+        "acc_3_title": "Free Tracked US Shipping & 90-Day Guarantee",
+        "acc_3_body": "Free Standard US Shipping is automatically included on every Electric Ice Scraper order ($69+). Dispatched within 24–48 business hours and backed by our 90-Day Money-Back Guarantee (support@tryzavelyn.com)."
+      }
+    },
+    "benefit_ticker": {
+      "type": "zav-clx-ticker",
+      "blocks": {
+        "b1": {
+          "type": "item",
+          "settings": {
+            "text": "MOTORIZED ROTATING ICE DISC"
+          }
+        },
+        "b2": {
+          "type": "item",
+          "settings": {
+            "text": "CLEARS FROST IN UNDER 60 SECONDS"
+          }
+        },
+        "b3": {
+          "type": "item",
+          "settings": {
+            "text": "100% SCRATCH-FREE GLASS SAFE"
+          }
+        },
+        "b4": {
+          "type": "item",
+          "settings": {
+            "text": "CORDLESS USB-RECHARGEABLE"
+          }
+        },
+        "b5": {
+          "type": "item",
+          "settings": {
+            "text": "COMPACT GLOVEBOX FIT"
+          }
+        },
+        "b6": {
+          "type": "item",
+          "settings": {
+            "text": "FREE TRACKED US SHIPPING INCLUDED"
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6"
+      ],
+      "settings": {}
+    },
+    "visual_strip": {
+      "type": "zav-clx-visual-strip",
+      "blocks": {
+        "v1": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w500_c0b07ca6-4c06-4097-98d1-30c62661fb07.jpg?v=1797708248",
+            "caption": "Motorized spinning disc cuts solid frost fast"
+          }
+        },
+        "v2": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w500_ede2fe2c-5001-4685-930b-22592fd69d54.jpg?v=1797708248",
+            "caption": "Glass-safe polymer blades leave zero scratches"
+          }
+        },
+        "v3": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w500_25d28124-7607-49d2-8e61-77a8a646ea11.jpg?v=1797708248",
+            "caption": "One-hand cordless operation — keep gloves on"
+          }
+        },
+        "v4": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/logo2_fcab8c01-f9de-4c88-bc5a-5ac583e21e99.jpg?v=1797708248",
+            "caption": "Compact size stores cleanly in your glovebox"
+          }
+        }
+      },
+      "block_order": [
+        "v1",
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "settings": {
+        "eyebrow": "EFFORTLESS WINTER MORNINGS",
+        "heading": "Glide Through Thick Ice & Frost in Seconds"
+      }
+    },
+    "features": {
+      "type": "zav-clx-features",
+      "blocks": {
+        "f1": {
+          "type": "feature",
+          "settings": {
+            "num": "FEATURE 01",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w500_ede2fe2c-5001-4685-930b-22592fd69d54.jpg?v=1797708248",
+            "title": "High-Torque Rotating Disc Cuts Thick Frost Fast",
+            "desc": "Instead of hacking at stubborn sleet with a flimsy plastic blade, the motorized spinning disc shaves ice cleanly down to clear glass in a single pass."
+          }
+        },
+        "f2": {
+          "type": "feature",
+          "settings": {
+            "num": "FEATURE 02",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w500_25d28124-7607-49d2-8e61-77a8a646ea11.jpg?v=1797708248",
+            "title": "Scratch-Free Glass-Safe Polymer Blades",
+            "desc": "Engineered to chew through frozen ice buildup while remaining completely safe on factory glass, tint, and wiper trim."
+          }
+        },
+        "f3": {
+          "type": "feature",
+          "settings": {
+            "num": "FEATURE 03",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/logo2_fcab8c01-f9de-4c88-bc5a-5ac583e21e99.jpg?v=1797708248",
+            "title": "Cordless USB-Rechargeable Convenience",
+            "desc": "Recharge right from your car’s USB port or at home—ready in your glovebox whenever an overnight freeze hits."
+          }
+        },
+        "f4": {
+          "type": "feature",
+          "settings": {
+            "num": "FEATURE 04",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/2_3685e330-eb9e-45e7-97ef-b8a4b609dba2.jpg?v=1797708248",
+            "title": "Compact One-Hand Ergonomic Design",
+            "desc": "Lightweight palm-fit body with a protective cap fits easily in door pockets, consoles, or trunk emergency kits."
+          }
+        }
+      },
+      "block_order": [
+        "f1",
+        "f2",
+        "f3",
+        "f4"
+      ],
+      "settings": {
+        "eyebrow": "ENGINEERED DETAILS",
+        "heading": "Why Cold-Weather Drivers Ditch Manual Scrapers for Zavelyn",
+        "subtitle": "Built for dependable everyday performance and quality-inspected prior to US dispatch."
+      }
+    },
+    "reviews": {
+      "type": "zav-clx-reviews",
+      "settings": {
+        "eyebrow": "4.9/5 · VERIFIED CUSTOMER REVIEWS",
+        "heading": "What Customers Say About The Electric Windshield Ice & Snow Scraper (Cordless)",
+        "subtitle": "Real feedback from verified US Zavelyn buyers.",
+        "score": "4.9",
+        "count_label": "15 Verified Reviews",
+        "cta_label": "Shop Above",
+        "filter_tags": "Thick Ice,No Scratches,Battery Life,Winter Gift",
+        "reviews_json": "[{\"rating\":5,\"name\":\"Eric M.\",\"variant\":\"2 Units\",\"tag\":\"Thick Ice\",\"date\":\"2 days ago\",\"title\":\"Cleared freezing rain off my Subaru in 90 seconds\",\"text\":\"Cleared a thick sheet of freezing rain off my Subaru windshield in 90 seconds flat with one hand. Zero scratches on the glass and my knuckles weren’t frozen raw.\"},{\"rating\":5,\"name\":\"Karen D.\",\"variant\":\"1 Unit\",\"tag\":\"Winter Gift\",\"date\":\"3 days ago\",\"title\":\"Total lifesaver for my arthritic wrists\",\"text\":\"Scraping ice manually at 6 AM used to leave my hands aching all morning. I just set this on the glass, push the button, and guide it across.\"},{\"rating\":5,\"name\":\"Tyler H.\",\"variant\":\"2 Units\",\"tag\":\"No Scratches\",\"date\":\"5 days ago\",\"title\":\"Zero scratches on my brand-new F-150 windshield\",\"text\":\"Checked the glass in bright sunlight after three icy mornings—completely spotless. Bought a second one for my wife’s SUV.\"},{\"rating\":5,\"name\":\"Amanda S.\",\"variant\":\"1 Unit\",\"tag\":\"Battery Life\",\"date\":\"6 days ago\",\"title\":\"Lasted two full weeks of Michigan frost on one charge\",\"text\":\"Clears the whole windshield and front side windows in two minutes and still has plenty of battery left.\"},{\"rating\":5,\"name\":\"Brian K.\",\"variant\":\"3 Units\",\"tag\":\"Winter Gift\",\"date\":\"1 week ago\",\"title\":\"Got the 3-pack for my college kids\",\"text\":\"Small enough to stay in their gloveboxes all winter and charges right from the car USB port. Best practical winter gift.\"},{\"rating\":5,\"name\":\"Melissa R.\",\"variant\":\"1 Unit\",\"tag\":\"Thick Ice\",\"date\":\"1 week ago\",\"title\":\"No more idling the car for 15 minutes waiting to defrost\",\"text\":\"Saves gas and gets me on the road 10 minutes earlier every frosty morning.\"},{\"rating\":4,\"name\":\"Josh W.\",\"variant\":\"1 Unit\",\"tag\":\"Thick Ice\",\"date\":\"2 weeks ago\",\"title\":\"Awesome on solid frost; brush off fluffy snow first\",\"text\":\"Works best when you sweep loose powder off first so the spinning disc hits the frozen ice layer directly—melts through it like butter.\"},{\"rating\":4,\"name\":\"Rachel T.\",\"variant\":\"2 Units\",\"tag\":\"Battery Life\",\"date\":\"2 weeks ago\",\"title\":\"Super compact and easy to charge in the car\",\"text\":\"Fits right in the center console cup holder area. Protective cover keeps the blades clean.\"},{\"rating\":5,\"name\":\"Dan P.\",\"variant\":\"1 Unit\",\"tag\":\"No Scratches\",\"date\":\"2 weeks ago\",\"title\":\"Way faster than manual scrapers\",\"text\":\"Even handles that rock-hard crust at the bottom of the windshield around the wipers.\"},{\"rating\":5,\"name\":\"Nicole B.\",\"variant\":\"1 Unit\",\"tag\":\"Winter Gift\",\"date\":\"3 weeks ago\",\"title\":\"Neighbors saw me using it and asked for the link\",\"text\":\"Cleared my Honda CR-V before my neighbor even finished his driver-side window.\"},{\"rating\":5,\"name\":\"Greg L.\",\"variant\":\"2 Units\",\"tag\":\"Thick Ice\",\"date\":\"3 weeks ago\",\"title\":\"Strong motor doesn’t stall on thick ice\",\"text\":\"Applies steady torque without bogging down. Solid build quality.\"},{\"rating\":5,\"name\":\"Heather C.\",\"variant\":\"1 Unit\",\"tag\":\"Battery Life\",\"date\":\"4 weeks ago\",\"title\":\"Easy one-button operation with winter gloves on\",\"text\":\"Big top power button is super easy to press even wearing thick ski gloves.\"},{\"rating\":5,\"name\":\"Steve N.\",\"variant\":\"1 Unit\",\"tag\":\"No Scratches\",\"date\":\"4 weeks ago\",\"title\":\"Clean glass, zero streaks\",\"text\":\"Shaves frost off cleanly in wide passes. Worth every penny in Wisconsin.\"},{\"rating\":4,\"name\":\"Laura G.\",\"variant\":\"1 Unit\",\"tag\":\"Winter Gift\",\"date\":\"1 month ago\",\"title\":\"Great winter emergency kit addition\",\"text\":\"Lightweight, rechargeable, and arrived in 3 days with free shipping.\"},{\"rating\":3,\"name\":\"Tom V.\",\"variant\":\"1 Unit\",\"tag\":\"Battery Life\",\"date\":\"1 month ago\",\"title\":\"USPS delayed 2 days, scraper itself works great\",\"text\":\"Snowstorm slowed mail delivery slightly, but once charged it zipped right through morning frost.\"}]"
+      }
+    },
+    "faq": {
+      "type": "zav-clx-faq",
+      "blocks": {
+        "q1": {
+          "type": "qa",
+          "settings": {
+            "question": "Will the rotating blades scratch my windshield?",
+            "answer": "No — the spinning disc uses specially formulated glass-safe polymer blades that cut through solid frost and ice without scratching automotive glass."
+          }
+        },
+        "q2": {
+          "type": "qa",
+          "settings": {
+            "question": "How long does the battery last per charge?",
+            "answer": "One full USB charge powers multiple frosty mornings (around 15 minutes of continuous scraping—enough for 6 to 10 full vehicle clearings)."
+          }
+        },
+        "q3": {
+          "type": "qa",
+          "settings": {
+            "question": "Can I recharge it inside my car?",
+            "answer": "Yes! Plug the included USB charging cable into any car USB port, power bank, or wall adapter."
+          }
+        },
+        "q4": {
+          "type": "qa",
+          "settings": {
+            "question": "Does it work on thick freezing rain as well as light frost?",
+            "answer": "Yes — brush away loose fluffy snow first, then glide the spinning disc with light downward pressure to shave through hard frozen ice."
+          }
+        },
+        "q5": {
+          "type": "qa",
+          "settings": {
+            "question": "Does it fit in a standard glovebox?",
+            "answer": "Yes, its compact cone-shaped design with snap-on protective cover fits easily in gloveboxes, door pockets, and center consoles."
+          }
+        },
+        "q6": {
+          "type": "qa",
+          "settings": {
+            "question": "Is shipping free and what is the guarantee?",
+            "answer": "Yes! Free Tracked US Shipping is automatically included ($69+), and every order is backed by our 90-Day Money-Back Guarantee (support@tryzavelyn.com)."
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ],
+      "settings": {
+        "eyebrow": "QUESTIONS & ANSWERS",
+        "heading": "Everything You Need to Know"
+      }
+    },
+    "final_cta": {
+      "type": "zav-clx-final-cta",
+      "settings": {
+        "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w750_0f0d12c4-4211-4f00-b69d-d181c50f4a10.jpg?v=1797708248",
+        "heading": "Clear Frozen Windshields in 60 Seconds — Zero Hand Strain",
+        "bullet_1": "High-Torque Cordless Rotating Disc · Scratch-Free Blades",
+        "bullet_2": "USB-Rechargeable · Compact Glovebox Fit with Protective Cap",
+        "bullet_3": "Free Tracked US Shipping Included & 90-Day Guarantee",
+        "cta_label": "GET YOURS NOW"
+      }
+    }
+  },
+  "order": [
+    "buy_box",
+    "benefit_ticker",
+    "visual_strip",
+    "features",
+    "reviews",
+    "faq",
+    "final_cta"
+  ]
+}
