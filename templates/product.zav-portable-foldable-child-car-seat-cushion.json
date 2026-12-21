@@ -1,0 +1,266 @@
+{
+  "sections": {
+    "buy_box": {
+      "type": "zav-clx-buybox",
+      "settings": {
+        "eyebrow": "PORTABLE FOLDABLE CHILD CAR SEAT CUSHION · COMPACT FAMILY TRAVEL",
+        "rating_text": "4.9/5 · 1,680+ Verified Parent Reviews",
+        "title": "Zavelyn Portable Foldable Child Car Seat Cushion",
+        "submeta": "5-Point Adjustable Harness · Breathable Padded Headrest · Folds Flat in Seconds",
+        "intro": "Tired of hauling heavy, bulky hard-shell seats between cars, grandparents’ vehicles, and vacation rentals? Meet the Zavelyn Portable Foldable Child Car Seat Cushion — a lightweight, breathable, multi-point harness travel cushion that straps securely in under 60 seconds and folds flat for effortless storage.",
+        "benefit_1": "Folds flat in seconds to fit cleanly inside backpacks, suitcases, or car trunks with zero bulk",
+        "benefit_2": "Adjustable 5-point shoulder, waist & seatback anchor straps for a snug, customized fit as your child grows",
+        "benefit_3": "Breathable cushioned headrest and side bolsters keep kids cool, upright, and comfortable on long drives",
+        "benefit_4": "Universal fit for sedans, SUVs, minivans & dining chairs · Free US Shipping $69+ & 90-Day Guarantee",
+        "promo_text": "Factory Direct Savings · Buy 2 Save Extra 15% + Free Ship · Buy 3 Save Extra 25%",
+        "pack_heading": "CHOOSE YOUR BUNDLE & SAVE",
+        "enable_vehicle_checker": false,
+        "unit_label": "Unit",
+        "t1_name": "Buy 1 Travel Seat Cushion",
+        "t1_tag": "STANDARD",
+        "t1_desc": "1× Portable Foldable Child Car Seat Cushion · Complete Ready-to-Use Set",
+        "t2_name": "Buy 2 Travel Seat Cushions",
+        "t2_tag": "EXTRA 15% OFF · FREE SHIP",
+        "t2_desc": "2× Cushions ($54.50/ea) · One for your car & one for grandparents or siblings + Free US Shipping",
+        "t3_name": "Buy 3 Travel Seat Cushions",
+        "t3_tag": "EXTRA 25% OFF · FREE SHIP",
+        "t3_desc": "3× Cushions ($48.00/ea) · Best Multi-Vehicle & Family Value Pack + Free US Shipping",
+        "quote_img_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/4cdb6c681d891a3babd51211b859ab24.jpg?v=1797616652",
+        "quote_text": "We flew to visit grandparents and didn’t want to lug a 20-lb plastic car seat through the airport. This folded flat into our backpack and strapped cleanly onto the backseat in under a minute.",
+        "quote_author": "Hannah M. · Verified Parent",
+        "acc_1_title": "Quick 60-Second Setup & Strap Fit",
+        "acc_1_body": "Place the cushion flat on the vehicle seat, wrap and tighten the top and rear anchor straps firmly around the seatback, then adjust the 5-point shoulder and waist harness straps for a snug, comfortable fit. Always check strap tension before every trip and follow local child passenger safety regulations for your child’s age and weight.",
+        "acc_2_title": "Materials, Care & Specifications",
+        "acc_2_body": "Breathable, skin-friendly padded mesh fabric with thickened headrest and lumbar bolsters, reinforced webbing straps, and quick-release safety buckles. Folds flat for compact travel storage. Wipe clean with a damp cloth and mild soap.",
+        "acc_3_title": "Free US Shipping $69+ & 90-Day Guarantee",
+        "acc_3_body": "Orders dispatch within 24–48 business hours from US fulfillment hubs with full tracking. Free Standard US Shipping unlocks automatically on orders $69+ (Buy 2 & Buy 3). Backed by our 90-Day Satisfaction Guarantee (support@tryzavelyn.com)."
+      }
+    },
+    "benefit_ticker": {
+      "type": "zav-clx-ticker",
+      "blocks": {
+        "b1": {
+          "type": "item",
+          "settings": {
+            "text": "FOLDS FLAT FOR EASY TRAVEL"
+          }
+        },
+        "b2": {
+          "type": "item",
+          "settings": {
+            "text": "5-POINT ADJUSTABLE HARNESS"
+          }
+        },
+        "b3": {
+          "type": "item",
+          "settings": {
+            "text": "BREATHABLE PADDED COMFORT"
+          }
+        },
+        "b4": {
+          "type": "item",
+          "settings": {
+            "text": "60-SECOND UNIVERSAL STRAP FIT"
+          }
+        },
+        "b5": {
+          "type": "item",
+          "settings": {
+            "text": "FREE STANDARD US SHIPPING $69+"
+          }
+        },
+        "b6": {
+          "type": "item",
+          "settings": {
+            "text": "90-DAY MONEY-BACK GUARANTEE"
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6"
+      ],
+      "settings": {}
+    },
+    "visual_strip": {
+      "type": "zav-clx-visual-strip",
+      "blocks": {
+        "v1": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/fb451475f1acf0c1eb8a4bb41b209440.jpg?v=1797616652",
+            "caption": "Compact foldable design saves trunk & cabin space"
+          }
+        },
+        "v2": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/442de1851ca0d87fced1115c669b4a65.jpg?v=1797616652",
+            "caption": "Adjustable 5-point straps lock snugly in seconds"
+          }
+        },
+        "v3": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/d4f0cb21a341f08a1dbf910917a650c9.jpg?v=1797616652",
+            "caption": "Breathable padded headrest & side support"
+          }
+        },
+        "v4": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/2380ca1f01b8d187b5c774768e8396c0.jpg?v=1797616652",
+            "caption": "Lightweight portability for road trips & grandparents’ cars"
+          }
+        }
+      },
+      "block_order": [
+        "v1",
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "settings": {}
+    },
+    "features": {
+      "type": "zav-clx-features",
+      "blocks": {
+        "f1": {
+          "type": "feature",
+          "settings": {
+            "num": "FEATURE 01",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/fb451475f1acf0c1eb8a4bb41b209440.jpg?v=1797616652",
+            "title": "Folds Flat — Zero Bulky Plastic Shells",
+            "desc": "Traditional hard-shell car seats eat up your entire backseat and trunk. This foldable travel cushion collapses flat in seconds so you can stash it in a carry-on, backpack, or trunk corner."
+          }
+        },
+        "f2": {
+          "type": "feature",
+          "settings": {
+            "num": "FEATURE 02",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/442de1851ca0d87fced1115c669b4a65.jpg?v=1797616652",
+            "title": "Multi-Point Adjustable Harness & Rear Anchors",
+            "desc": "Equipped with adjustable shoulder, waist, and seatback anchor straps so you can dial in a secure, customized fit across sedans, SUVs, minivans, and dining chairs."
+          }
+        },
+        "f3": {
+          "type": "feature",
+          "settings": {
+            "num": "FEATURE 03",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/d4f0cb21a341f08a1dbf910917a650c9.jpg?v=1797616652",
+            "title": "Breathable Cushioned Head & Waist Support",
+            "desc": "Soft, airy padded fabric prevents overheating on warm drives while gentle headrest wings keep sleepy kids supported upright."
+          }
+        },
+        "f4": {
+          "type": "feature",
+          "settings": {
+            "num": "FEATURE 04",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/4934150a08b7c3e170fba1ad688bc160.jpg?v=1797616653",
+            "title": "Quick Wipe-Clean Everyday Durability",
+            "desc": "Spilled juice and snack crumbs wipe right off the wear-resistant fabric—built for daily school runs, family road trips, and weekend errands."
+          }
+        }
+      },
+      "block_order": [
+        "f1",
+        "f2",
+        "f3",
+        "f4"
+      ],
+      "settings": {
+        "eyebrow": "ENGINEERED FOR FAMILY TRAVEL",
+        "heading": "Why 1,680+ Parents Travel Lighter with Zavelyn",
+        "subtitle": "Compact portability, breathable all-day comfort, and effortless 60-second setup for life on the go."
+      }
+    },
+    "reviews": {
+      "type": "zav-clx-reviews",
+      "settings": {
+        "eyebrow": "4.9/5 · VERIFIED PARENT REVIEWS",
+        "heading": "What Parents Say About The Portable Foldable Child Car Seat Cushion",
+        "subtitle": "Real feedback from verified US Zavelyn families.",
+        "score": "4.9",
+        "count_label": "15 Verified Reviews",
+        "cta_label": "Shop Above",
+        "filter_tags": "Travel & Flights,Easy Setup,Comfort & Padding,Space Saving",
+        "reviews_json": "[{\"rating\":5,\"name\":\"Hannah M.\",\"variant\":\"1 Unit\",\"tag\":\"Travel & Flights\",\"date\":\"2 days ago\",\"title\":\"Fits right inside our carry-on for rental cars\",\"text\":\"We flew to visit grandparents and didn’t want to lug a 20-lb plastic car seat through the airport. This folded flat into our backpack and strapped cleanly onto the backseat in under a minute.\"},{\"rating\":5,\"name\":\"Rachel T.\",\"variant\":\"2 Units\",\"tag\":\"Easy Setup\",\"date\":\"4 days ago\",\"title\":\"Kept one in our SUV and one in Grandma’s sedan\",\"text\":\"So much easier than unbuckling and moving a bulky seat between cars every week. The adjustable shoulder and waist straps lock snugly and my 4-year-old says the headrest is super comfy.\"},{\"rating\":5,\"name\":\"Daniel K.\",\"variant\":\"1 Unit\",\"tag\":\"Comfort & Padding\",\"date\":\"5 days ago\",\"title\":\"Breathable mesh keeps my toddler cool on long drives\",\"text\":\"Our old plastic seat made my son’s back drenched in sweat every summer drive. The breathable padded fabric on this cushion stays cool and comfortable.\"},{\"rating\":5,\"name\":\"Megan S.\",\"variant\":\"1 Unit\",\"tag\":\"Space Saving\",\"date\":\"1 week ago\",\"title\":\"Finally fits 3 across in our midsize backseat\",\"text\":\"Slim profile leaves plenty of room in the back row and folds away into the trunk corner in 10 seconds when adults ride in the back.\"},{\"rating\":5,\"name\":\"Lauren B.\",\"variant\":\"2 Units\",\"tag\":\"Travel & Flights\",\"date\":\"1 week ago\",\"title\":\"Lifesaver for rideshares and family road trips\",\"text\":\"Used it in Uber rides and a rental SUV during our vacation. Lightweight to carry, quick to strap around the seatback, and wipes clean after snack spills.\"},{\"rating\":5,\"name\":\"Chris P.\",\"variant\":\"1 Unit\",\"tag\":\"Easy Setup\",\"date\":\"2 weeks ago\",\"title\":\"60-second installation with solid buckles\",\"text\":\"Top and bottom anchor straps tighten smoothly around the vehicle seatback with zero tools. Buckles click firmly and don’t slip.\"},{\"rating\":4,\"name\":\"Ashley W.\",\"variant\":\"1 Unit\",\"tag\":\"Comfort & Padding\",\"date\":\"2 weeks ago\",\"title\":\"Super handy portable cushion for quick trips\",\"text\":\"Soft thickened headrest and waist bolsters give great posture support so my daughter doesn’t slump sideways when she naps in the car.\"},{\"rating\":4,\"name\":\"Kevin D.\",\"variant\":\"2 Units\",\"tag\":\"Space Saving\",\"date\":\"2 weeks ago\",\"title\":\"Lightweight and easy to stow in the trunk\",\"text\":\"Ordered the 2-pack for our two kids and unlocked free shipping. Takes up a fraction of the space of traditional hard-shell seats.\"},{\"rating\":5,\"name\":\"Emily G.\",\"variant\":\"1 Unit\",\"tag\":\"Travel & Flights\",\"date\":\"3 weeks ago\",\"title\":\"Zero trunk clutter anymore\",\"text\":\"When we need the backseat for groceries or friends, it unclips and folds flat in seconds. Fabric wipes clean effortlessly.\"},{\"rating\":5,\"name\":\"Amanda R.\",\"variant\":\"1 Unit\",\"tag\":\"Easy Setup\",\"date\":\"3 weeks ago\",\"title\":\"Straps adjust smoothly as my child grows\",\"text\":\"Easy to lengthen the shoulder harness and side straps for thicker winter jackets. Stitching feels strong and well finished.\"},{\"rating\":5,\"name\":\"Brian L.\",\"variant\":\"2 Units\",\"tag\":\"Comfort & Padding\",\"date\":\"3 weeks ago\",\"title\":\"Kids actually enjoy sitting in it\",\"text\":\"Cushioned side wings support their heads during naps on highway drives. Great quality for the price.\"},{\"rating\":5,\"name\":\"Jessica H.\",\"variant\":\"1 Unit\",\"tag\":\"Space Saving\",\"date\":\"4 weeks ago\",\"title\":\"Perfect backup seat for carpool & grandparents\",\"text\":\"My parents keep one folded in their trunk at all times for school pickups—zero hassle.\"},{\"rating\":5,\"name\":\"Tyler N.\",\"variant\":\"1 Unit\",\"tag\":\"Easy Setup\",\"date\":\"4 weeks ago\",\"title\":\"Fast US delivery and clean packaging\",\"text\":\"Arrived in 3 days. Installed in our Toyota RAV4 in under a minute and fits snug against the seat.\"},{\"rating\":4,\"name\":\"Samantha C.\",\"variant\":\"1 Unit\",\"tag\":\"Travel & Flights\",\"date\":\"1 month ago\",\"title\":\"Great compact companion for family vacations\",\"text\":\"Lightweight, breathable, and very easy to pack in a suitcase. Make sure to tighten the rear anchor straps firmly before buckling.\"},{\"rating\":3,\"name\":\"Mark V.\",\"variant\":\"1 Unit\",\"tag\":\"Easy Setup\",\"date\":\"1 month ago\",\"title\":\"Shipping took 6 days, cushion itself is well made\",\"text\":\"USPS was a couple days slow, but the foldable child car seat cushion is padded well and super easy to strap in.\"}]"
+      }
+    },
+    "faq": {
+      "type": "zav-clx-faq",
+      "blocks": {
+        "q1": {
+          "type": "qa",
+          "settings": {
+            "question": "How fast does it install in a car?",
+            "answer": "Installation takes under 60 seconds with no tools—simply loop and tighten the upper and lower anchor straps around the vehicle seatback, then adjust the 5-point harness straps for your child."
+          }
+        },
+        "q2": {
+          "type": "qa",
+          "settings": {
+            "question": "Does it fit standard cars, SUVs, and minivans?",
+            "answer": "Yes! The adjustable universal rear anchor straps fit virtually all standard passenger vehicle seats with headrests, and it can also be strapped onto most sturdy dining chairs during travel."
+          }
+        },
+        "q3": {
+          "type": "qa",
+          "settings": {
+            "question": "How compact is it when folded?",
+            "answer": "It folds flat in seconds and weighs a fraction of a bulky plastic car seat—small enough to tuck inside a backpack, suitcase, or under a trunk floor."
+          }
+        },
+        "q4": {
+          "type": "qa",
+          "settings": {
+            "question": "How do I clean snack or drink spills?",
+            "answer": "Simply wipe the breathable padded fabric with a damp cloth and mild soap, then let it air dry."
+          }
+        },
+        "q5": {
+          "type": "qa",
+          "settings": {
+            "question": "How fast is shipping and what is your return policy?",
+            "answer": "Orders dispatch within 24–48 business hours from US fulfillment hubs with full tracking. Free Standard US Shipping unlocks on orders $69+, and every order is covered by our 90-Day Satisfaction Guarantee (support@tryzavelyn.com)."
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5"
+      ],
+      "settings": {
+        "eyebrow": "COMMON QUESTIONS",
+        "heading": "Frequently Asked Questions"
+      }
+    },
+    "final_cta": {
+      "type": "zav-clx-final-cta",
+      "settings": {
+        "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/4cdb6c681d891a3babd51211b859ab24.jpg?v=1797616652",
+        "heading": "Fold It. Pack It. Travel Lighter with Your Kids.",
+        "bullet_1": "Compact Foldable Design — Fits in Backpacks & Trunks",
+        "bullet_2": "Adjustable 5-Point Harness + Breathable Padded Headrest",
+        "bullet_3": "Free Tracked US Shipping $69+ & 90-Day Guarantee",
+        "cta_label": "GET YOURS NOW"
+      }
+    }
+  },
+  "order": [
+    "buy_box",
+    "benefit_ticker",
+    "visual_strip",
+    "features",
+    "reviews",
+    "faq",
+    "final_cta"
+  ]
+}
