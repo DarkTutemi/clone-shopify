@@ -46,8 +46,13 @@
                 {% endif %}
               </div>
               <div class="zav-prod-body">
-                <div class="zav-prod-stars">★★★★★ <span>4.8</span></div>
-                <h2 class="zav-prod-title">{{ prod.title }}</h2>
+                <div class="zav-prod-tp" aria-label="Rated 4.9 out of 5">
+                  <span class="zav-prod-tp-stars" aria-hidden="true">
+                    <span class="zav-prod-tp-star">★</span><span class="zav-prod-tp-star">★</span><span class="zav-prod-tp-star">★</span><span class="zav-prod-tp-star">★</span><span class="zav-prod-tp-star">★</span>
+                  </span>
+                  <span class="zav-prod-tp-score">4.9</span>
+                </div>
+                <h3 class="zav-prod-title">{{ prod.title }}</h3>
                 <div class="zav-prod-prices">
                   <span class="zav-prod-price">{{ prod.price | money }}</span>
                   {% if prod.compare_at_price > prod.price %}
@@ -117,9 +122,29 @@
     .zav-prod-media img { width: 100%; height: 100%; object-fit: contain; display: block; }
     .zav-prod-badge { position: absolute; top: 10px; left: 10px; background: #DC2626; color: #FFFFFF; font-size: 0.68rem; font-weight: 800; padding: 3px 8px; border-radius: 6px; }
     .zav-prod-body { padding: 12px 14px 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
-    .zav-prod-stars { color: #F59E0B; font-size: 0.78rem; letter-spacing: 1px; }
-    .zav-prod-stars span { color: #6B7280; font-weight: 600; letter-spacing: 0; margin-left: 3px; }
-    .zav-prod-title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 0.9rem; font-weight: 700; line-height: 1.35; color: #111827; margin: 0; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; flex: 1; }
+    .zav-prod-tp { display: inline-flex; align-items: center; gap: 6px; margin-bottom: 2px; }
+    .zav-prod-tp-stars { display: inline-flex; gap: 2px; }
+    .zav-prod-tp-star {
+      width: 15px; height: 15px; background: #00B67A; color: #FFFFFF;
+      font-size: 0.62rem; line-height: 1; border-radius: 2px;
+      display: inline-flex; align-items: center; justify-content: center;
+    }
+    .zav-prod-tp-score { font-size: 0.76rem; font-weight: 700; color: #374151; }
+    .zav-prod-title {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+      font-size: 0.88rem !important;
+      font-weight: 700 !important;
+      line-height: 1.38 !important;
+      letter-spacing: -0.01em !important;
+      color: #111827 !important;
+      margin: 0 !important;
+      text-transform: none !important;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      flex: 1;
+    }
     .zav-prod-prices { display: flex; align-items: baseline; gap: 8px; margin-top: 4px; }
     .zav-prod-price { font-size: 1rem; font-weight: 800; color: #111827; }
     .zav-prod-compare { font-size: 0.8rem; color: #9CA3AF; text-decoration: line-through; }
@@ -128,7 +153,8 @@
       .zav-home-container { padding: 0 14px; }
       .zav-prod-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
       .zav-prod-body { padding: 10px 10px 12px; }
-      .zav-prod-title { font-size: 0.82rem; }
+      .zav-prod-title { font-size: 0.8rem !important; }
+      .zav-prod-tp-star { width: 13px; height: 13px; font-size: 0.56rem; }
     }
   </style>
 </section>
