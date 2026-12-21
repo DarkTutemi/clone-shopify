@@ -1,0 +1,16 @@
+{
+  "name": "zavelyn-stripe-standalone",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone Stripe Payments integration (Checkout Sessions + Webhooks) decoupled from Shopify",
+  "scripts": {
+    "start": "node server.mjs",
+    "verify": "node verify_stripe.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "stripe": "^17.5.0"
+  }
+}
