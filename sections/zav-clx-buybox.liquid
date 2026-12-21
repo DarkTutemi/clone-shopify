@@ -8,7 +8,7 @@
 {%- assign color_opt = nil -%}
 {%- for opt in product.options_with_values -%}
   {%- assign low = opt.name | downcase -%}
-  {%- if low contains 'color' or low contains 'shade' -%}
+  {%- if low contains 'color' or low contains 'shade' or low contains 'size' -%}
     {%- assign has_color_opt = true -%}
     {%- assign color_opt = opt -%}
   {%- endif -%}

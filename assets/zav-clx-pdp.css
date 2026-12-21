@@ -270,7 +270,8 @@
   display: inline-flex; align-items: center; justify-content: center; font-size: 0.9rem; font-weight: 700; flex-shrink: 0;
 }
 .zav-clx-acc-body { display: none; padding: 0 0 14px; font-size: 0.84rem; line-height: 1.6; color: var(--clx-muted); }
-.zav-clx-acc-item.is-open .zav-clx-acc-body { display: block; }
+.zav-clx-acc-item.is-open .zav-clx-acc-body,
+.zav-clx-faq-item.is-open .zav-clx-acc-body { display: block; }
 
 /* 2. Dark Benefit Ticker */
 .zav-clx-ticker { background: var(--clx-green); color: #FFFFFF; padding: 12px 0; overflow: hidden; white-space: nowrap; }
