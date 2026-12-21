@@ -17,24 +17,34 @@
 {%- assign is_multi_tier = false -%}
 {%- for v in product.variants -%}
   {%- assign vt = v.title | downcase -%}
-  {%- if vt contains '2 unit' or vt contains '2 kit' or vt contains '2 pair' or vt contains '3 unit' or vt contains '3 kit' or vt contains '3 pair' -%}
+  {%- if vt contains '2 unit' or vt contains '2 kit' or vt contains '2 pair' or vt contains '2 set' or vt contains '3 unit' or vt contains '3 kit' or vt contains '3 pair' or vt contains '3 set' or vt contains '5 set' or vt contains '7 set' -%}
     {%- assign is_multi_tier = true -%}
   {%- endif -%}
 {%- endfor -%}
 
-{%- assign t1_var = product.variants[0] -%}
-{%- assign t2_var = product.variants[1] | default: product.variants[0] -%}
-{%- assign t3_var = product.variants[2] | default: product.variants[0] -%}
-{%- for v in product.variants -%}
-  {%- assign vt = v.title | downcase -%}
-  {%- if vt contains '1 unit' or vt contains '1 kit' or vt contains '1 pair' -%}
-    {%- if t1_var == product.variants[0] -%}{%- assign t1_var = v -%}{%- endif -%}
-  {%- elsif vt contains '2 unit' or vt contains '2 kit' or vt contains '2 pair' -%}
-    {%- assign t2_var = v -%}
-  {%- elsif vt contains '3 unit' or vt contains '3 kit' or vt contains '3 pair' -%}
-    {%- assign t3_var = v -%}
-  {%- endif -%}
-{%- endfor -%}
+{%- assign tier_count = 3 -%}
+{%- if has_color_opt == false and product.variants.size == 4 -%}
+  {%- assign tier_count = 4 -%}
+  {%- assign t1_var = product.variants[0] -%}
+  {%- assign t2_var = product.variants[1] -%}
+  {%- assign t3_var = product.variants[2] -%}
+  {%- assign t4_var = product.variants[3] -%}
+{%- else -%}
+  {%- assign t1_var = product.variants[0] -%}
+  {%- assign t2_var = product.variants[1] | default: product.variants[0] -%}
+  {%- assign t3_var = product.variants[2] | default: product.variants[0] -%}
+  {%- assign t4_var = product.variants[3] | default: product.variants[0] -%}
+  {%- for v in product.variants -%}
+    {%- assign vt = v.title | downcase -%}
+    {%- if vt contains '1 unit' or vt contains '1 kit' or vt contains '1 pair' or vt contains '1 set' -%}
+      {%- if t1_var == product.variants[0] -%}{%- assign t1_var = v -%}{%- endif -%}
+    {%- elsif vt contains '2 unit' or vt contains '2 kit' or vt contains '2 pair' or vt contains '2 set' -%}
+      {%- assign t2_var = v -%}
+    {%- elsif vt contains '3 unit' or vt contains '3 kit' or vt contains '3 pair' or vt contains '3 set' -%}
+      {%- assign t3_var = v -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endif -%}
 
 {%- assign p1 = t1_var.price -%}
 {%- assign c1 = t1_var.compare_at_price | default: p1 -%}
@@ -42,6 +52,8 @@
 {%- assign c2 = t2_var.compare_at_price | default: p2 -%}
 {%- assign p3 = t3_var.price -%}
 {%- assign c3 = t3_var.compare_at_price | default: p3 -%}
+{%- assign p4 = t4_var.price -%}
+{%- assign c4 = t4_var.compare_at_price | default: p4 -%}
 {%- assign save1 = c1 | minus: p1 -%}
 {%- assign unit_lbl = section.settings.unit_label | default: 'Holster' -%}
 
@@ -136,27 +148,37 @@
 
           <div class="zav-clx-pack-label">{{ section.settings.pack_heading | default: 'CHOOSE YOUR PACK & COLORS' }}</div>
 
-          <!-- 3 Bundle Cards -->
+          <!-- Bundle Cards (3-Tier or 4-Tier) -->
           <div class="zav-clx-packs">
-            {% for tier_num in (1..3) %}
+            {% for tier_num in (1..tier_count) %}
               {%- if tier_num == 1 -%}
                 {%- assign cur_p = p1 -%}{%- assign cur_c = c1 -%}
                 {%- assign p_name = section.settings.t1_name | default: 'Buy 1 Holster' -%}
                 {%- assign p_tag = section.settings.t1_tag | default: 'SAVE 50%' -%}
                 {%- assign p_desc = section.settings.t1_desc | default: 'Perfect for everyday hands-free carry' -%}
                 {%- assign p_ribbon = '' -%}
+                {%- assign t_qty = section.settings.t1_qty | default: 1 | plus: 0 -%}
               {%- elsif tier_num == 2 -%}
                 {%- assign cur_p = p2 -%}{%- assign cur_c = c2 -%}
                 {%- assign p_name = section.settings.t2_name | default: 'Buy 2 Holsters' -%}
                 {%- assign p_tag = section.settings.t2_tag | default: 'EXTRA 15% OFF' -%}
                 {%- assign p_desc = section.settings.t2_desc | default: 'Keep one for work & one for weekends — mix colors' -%}
-                {%- assign p_ribbon = 'MOST POPULAR' -%}
-              {%- else -%}
+                {%- if tier_count == 4 -%}{%- assign p_ribbon = 'BEST SELLER' -%}{%- else -%}{%- assign p_ribbon = 'MOST POPULAR' -%}{%- endif -%}
+                {%- assign t_qty = section.settings.t2_qty | default: 2 | plus: 0 -%}
+              {%- elsif tier_num == 3 -%}
                 {%- assign cur_p = p3 -%}{%- assign cur_c = c3 -%}
                 {%- assign p_name = section.settings.t3_name | default: 'Buy 3 Holsters' -%}
                 {%- assign p_tag = section.settings.t3_tag | default: 'EXTRA 25% OFF' -%}
                 {%- assign p_desc = section.settings.t3_desc | default: 'Best value for work, travel & gifting' -%}
+                {%- if tier_count == 4 -%}{%- assign p_ribbon = '' -%}{%- else -%}{%- assign p_ribbon = 'BEST VALUE' -%}{%- endif -%}
+                {%- assign t_qty = section.settings.t3_qty | default: 3 | plus: 0 -%}
+              {%- else -%}
+                {%- assign cur_p = p4 -%}{%- assign cur_c = c4 -%}
+                {%- assign p_name = section.settings.t4_name | default: 'Buy 4 Pack' -%}
+                {%- assign p_tag = section.settings.t4_tag | default: 'SAVE 50%' -%}
+                {%- assign p_desc = section.settings.t4_desc | default: 'Maximum family & gifting value' -%}
                 {%- assign p_ribbon = 'BEST VALUE' -%}
+                {%- assign t_qty = section.settings.t4_qty | default: 4 | plus: 0 -%}
               {%- endif -%}
 
               <div class="zav-clx-pack {% if tier_num == 1 %}is-selected{% endif %}" data-tier="{{ tier_num }}" onclick="zavClxSelectPack({{ tier_num }})">
@@ -178,8 +200,8 @@
                   <div class="zav-clx-pack-right">
                     <div class="zav-clx-pack-price">{{ cur_p | money }}</div>
                     {% if cur_c > cur_p %}<div class="zav-clx-pack-cmp">{{ cur_c | money }}</div>{% endif %}
-                    {% if tier_num > 1 %}
-                      <div class="zav-clx-pack-unit">{{ cur_p | divided_by: tier_num | money }} / {{ unit_lbl | downcase }}</div>
+                    {% if t_qty > 1 %}
+                      <div class="zav-clx-pack-unit">{{ cur_p | divided_by: t_qty | money }} / {{ unit_lbl | downcase }}</div>
                     {% endif %}
                   </div>
                 </div>
@@ -381,7 +403,7 @@
   var colorLabel = {{ color_opt.name | default: 'Color' | json }};
   var curTier = 1;
   var curImgIdx = 0;
-  var unitColors = { 1: {}, 2: {}, 3: {} };
+  var unitColors = { 1: {}, 2: {}, 3: {}, 4: {} };
 
   // Seed default unit colors from active buttons
   document.querySelectorAll('.zav-clx-color-btn.is-active').forEach(function(b) {
@@ -395,9 +417,12 @@
   }
 
   function findVar(tier, colorVal) {
+    if (!hasColor) {
+      return variants[tier - 1] || variants[0];
+    }
     var match = variants.find(function(v) {
       var vt = (v.title || '').toLowerCase();
-      var tierOk = vt.indexOf(tier + ' unit') !== -1 || vt.indexOf(tier + ' kit') !== -1 || vt.indexOf(tier + ' pair') !== -1;
+      var tierOk = vt.indexOf(tier + ' unit') !== -1 || vt.indexOf(tier + ' kit') !== -1 || vt.indexOf(tier + ' pair') !== -1 || vt.indexOf(tier + ' set') !== -1;
       if (!tierOk) return false;
       if (hasColor && colorVal) {
         return vt.indexOf(colorVal.toLowerCase()) !== -1;
@@ -707,6 +732,13 @@
     { "type": "text", "id": "t3_name", "label": "Tier 3 Name", "default": "Buy 3 Holsters" },
     { "type": "text", "id": "t3_tag", "label": "Tier 3 Tag", "default": "EXTRA 25% OFF" },
     { "type": "text", "id": "t3_desc", "label": "Tier 3 Desc" },
+    { "type": "text", "id": "t4_name", "label": "Tier 4 Name" },
+    { "type": "text", "id": "t4_tag", "label": "Tier 4 Tag" },
+    { "type": "text", "id": "t4_desc", "label": "Tier 4 Desc" },
+    { "type": "number", "id": "t1_qty", "label": "Tier 1 Qty (for per-unit price)", "default": 1 },
+    { "type": "number", "id": "t2_qty", "label": "Tier 2 Qty (for per-unit price)", "default": 2 },
+    { "type": "number", "id": "t3_qty", "label": "Tier 3 Qty (for per-unit price)", "default": 3 },
+    { "type": "number", "id": "t4_qty", "label": "Tier 4 Qty (for per-unit price)", "default": 4 },
     { "type": "text", "id": "quote_img_url", "label": "Quote Avatar URL" },
     { "type": "textarea", "id": "quote_text", "label": "Quote Text" },
     { "type": "text", "id": "quote_author", "label": "Quote Author" },

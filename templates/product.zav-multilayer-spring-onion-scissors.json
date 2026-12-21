@@ -4,7 +4,7 @@
       "type": "zav-clx-buybox",
       "settings": {
         "eyebrow": "5-BLADE STAINLESS STEEL HERB & SCALLION SHEARS · INCLUDES CLEANING COMB",
-        "rating_text": "4.9/5 · 18,030+ Verified Home Cooks",
+        "rating_text": "4.9\/5 · 18,030+ Verified Home Cooks",
         "title": "Zavelyn 5-Blade Multilayer Spring Onion & Herb Scissors",
         "submeta": "5 Parallel Stainless Blades · Non-Slip Grip · Protective Cover & Cleaning Comb",
         "intro": "Stop spending 10 minutes mincing scallions, chives, cilantro, and parsley on a messy cutting board. Five precision-aligned stainless steel blades deliver five uniform slices in a single snip—straight into your pan, salad, or soup bowl.",
@@ -12,20 +12,27 @@
         "benefit_2": "Heavy-duty food-grade stainless steel blades stay razor-sharp without crushing delicate herbs",
         "benefit_3": "Includes custom cleaning comb & protective blade cover for safe, 5-second cleanup and drawer storage",
         "benefit_4": "Skip the extra cutting board every night · Free US Shipping $69+ & 90-Day Guarantee",
-        "promo_text": "50% Off Today · Buy 2 Extra 15% Off · Buy 3 Extra 25% Off",
+        "promo_text": "50% Off Today · Buy 3, 5 or 7 Sets & Save Big",
         "pack_heading": "CHOOSE YOUR BUNDLE & SAVE",
         "enable_vehicle_checker": false,
         "unit_label": "Set",
-        "t1_name": "Buy 1 Scissors Set",
-        "t1_tag": "SAVE 50%",
-        "t1_desc": "1× 5-Blade Herb Scissors + Comb",
-        "t2_name": "Buy 2 Scissors Sets",
-        "t2_tag": "EXTRA 15% OFF",
-        "t2_desc": "2× Sets · Kitchen & Gift",
-        "t3_name": "Buy 3 Scissors Sets",
-        "t3_tag": "EXTRA 25% OFF",
-        "t3_desc": "3× Sets · Family Value Pack",
-        "quote_img_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/c162c84f-b2fd-4cfb-e684-a68260eca200.png?v=1797836299",
+        "t1_name": "1 Set / Large",
+        "t1_tag": "50% OFF",
+        "t1_desc": "1× 5-Blade Scissors + Comb",
+        "t2_name": "3 Sets / Large",
+        "t2_tag": "50% OFF",
+        "t2_desc": "3× Complete Sets · Most Popular",
+        "t3_name": "5 Sets / Large",
+        "t3_tag": "50% OFF",
+        "t3_desc": "5× Complete Sets · Kitchen & Gifts",
+        "t4_name": "7 Sets / Large",
+        "t4_tag": "50% OFF",
+        "t4_desc": "7× Complete Sets · Lowest Cost/Set",
+        "t1_qty": 1,
+        "t2_qty": 3,
+        "t3_qty": 5,
+        "t4_qty": 7,
+        "quote_img_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/c162c84f-b2fd-4cfb-e684-a68260eca200.png?v=1797836299",
         "quote_text": "What used to take me five minutes on a cutting board now takes ten seconds straight over the pan. Five stainless blades give clean, even cuts every single snip.",
         "quote_author": "Olivia B. · Verified Home Cook",
         "acc_1_title": "How to Use & Clean in 5 Seconds",
@@ -92,28 +99,28 @@
         "v1": {
           "type": "card",
           "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w750_0e5d80c8-bfd4-4cf7-8db6-c0f6ef2735d8.jpg?v=1797836299",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w750_0e5d80c8-bfd4-4cf7-8db6-c0f6ef2735d8.jpg?v=1797836299",
             "caption": "5 parallel stainless blades slice evenly in one snip"
           }
         },
         "v2": {
           "type": "card",
           "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w750_72ab36b4-37fe-4ce9-a63e-672ca7cf1c42.jpg?v=1797836299",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w750_72ab36b4-37fe-4ce9-a63e-672ca7cf1c42.jpg?v=1797836299",
             "caption": "Snip herbs directly over bowls, pans & salads"
           }
         },
         "v3": {
           "type": "card",
           "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w750_b77b4f33-45cb-4419-97f0-fa2711e8e30a.jpg?v=1797836299",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w750_b77b4f33-45cb-4419-97f0-fa2711e8e30a.jpg?v=1797836299",
             "caption": "Ergonomic non-slip grip for effortless prep"
           }
         },
         "v4": {
           "type": "card",
           "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w150.jpg?v=1797836299",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w150.jpg?v=1797836299",
             "caption": "Built-in cleaning comb clears blades in seconds"
           }
         }
@@ -133,7 +140,7 @@
           "type": "feature",
           "settings": {
             "num": "FEATURE 01",
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w750_0e5d80c8-bfd4-4cf7-8db6-c0f6ef2735d8.jpg?v=1797836299",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w750_0e5d80c8-bfd4-4cf7-8db6-c0f6ef2735d8.jpg?v=1797836299",
             "title": "5 Precision Blades = 5× Faster Meal Prep",
             "desc": "One squeeze equals five clean knife chops—turn whole bunches of scallions, chives, cilantro, or basil into uniform garnishes in seconds."
           }
@@ -142,7 +149,7 @@
           "type": "feature",
           "settings": {
             "num": "FEATURE 02",
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w750_72ab36b4-37fe-4ce9-a63e-672ca7cf1c42.jpg?v=1797836299",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w750_72ab36b4-37fe-4ce9-a63e-672ca7cf1c42.jpg?v=1797836299",
             "title": "Food-Grade Stainless Steel That Won’t Bruise Herbs",
             "desc": "Sharp, rust-resistant blades slice cleanly through delicate leaves instead of crushing them, preserving fresh aroma and crisp texture."
           }
@@ -151,7 +158,7 @@
           "type": "feature",
           "settings": {
             "num": "FEATURE 03",
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w750_b77b4f33-45cb-4419-97f0-fa2711e8e30a.jpg?v=1797836299",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w750_b77b4f33-45cb-4419-97f0-fa2711e8e30a.jpg?v=1797836299",
             "title": "Custom Cleaning Comb & Blade Safety Cover",
             "desc": "Slide the slotted comb between the blades for instant cleanup and snap on the protective sheath for safe kitchen drawer storage."
           }
@@ -160,7 +167,7 @@
           "type": "feature",
           "settings": {
             "num": "FEATURE 04",
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w150_b1b68948-bcfe-4053-8a6a-c5d137b26422.jpg?v=1797836299",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/w150_b1b68948-bcfe-4053-8a6a-c5d137b26422.jpg?v=1797836299",
             "title": "Ergonomic Comfort-Grip Handle",
             "desc": "Contoured non-slip handles stay steady even with wet hands, making daily salad, soup, ramen, and taco prep effortless."
           }
@@ -181,7 +188,7 @@
     "reviews": {
       "type": "zav-clx-reviews",
       "settings": {
-        "eyebrow": "4.9/5 · VERIFIED CUSTOMER REVIEWS",
+        "eyebrow": "4.9\/5 · VERIFIED CUSTOMER REVIEWS",
         "heading": "What Home Cooks Say About The 5-Blade Herb & Spring Onion Scissors",
         "subtitle": "Real feedback from verified US Zavelyn buyers.",
         "score": "4.9",
@@ -245,7 +252,7 @@
     "final_cta": {
       "type": "zav-clx-final-cta",
       "settings": {
-        "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/c162c84f-b2fd-4cfb-e684-a68260eca200.png?v=1797836299",
+        "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/c162c84f-b2fd-4cfb-e684-a68260eca200.png?v=1797836299",
         "heading": "Chop Herbs & Scallions 5× Faster — Zero Cutting Board Mess",
         "bullet_1": "5 Sharp Food-Grade Stainless Steel Parallel Blades",
         "bullet_2": "Includes Cleaning Comb + Protective Blade Cover",
