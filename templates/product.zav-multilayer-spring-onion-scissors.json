@@ -1,0 +1,266 @@
+{
+  "sections": {
+    "buy_box": {
+      "type": "zav-clx-buybox",
+      "settings": {
+        "eyebrow": "5-BLADE STAINLESS STEEL HERB & SCALLION SHEARS · INCLUDES CLEANING COMB",
+        "rating_text": "4.9/5 · 18,030+ Verified Home Cooks",
+        "title": "Zavelyn 5-Blade Multilayer Spring Onion & Herb Scissors",
+        "submeta": "5 Parallel Stainless Blades · Non-Slip Grip · Protective Cover & Cleaning Comb",
+        "intro": "Stop spending 10 minutes mincing scallions, chives, cilantro, and parsley on a messy cutting board. Five precision-aligned stainless steel blades deliver five uniform slices in a single snip—straight into your pan, salad, or soup bowl.",
+        "benefit_1": "Chops green onions, chives, basil, parsley & leafy greens 5× faster with even restaurant-style cuts",
+        "benefit_2": "Heavy-duty food-grade stainless steel blades stay razor-sharp without crushing delicate herbs",
+        "benefit_3": "Includes custom cleaning comb & protective blade cover for safe, 5-second cleanup and drawer storage",
+        "benefit_4": "Skip the extra cutting board every night · Free US Shipping $69+ & 90-Day Guarantee",
+        "promo_text": "50% Off Today · Buy 2 Extra 15% Off · Buy 3 Extra 25% Off",
+        "pack_heading": "CHOOSE YOUR BUNDLE & SAVE",
+        "enable_vehicle_checker": false,
+        "unit_label": "Set",
+        "t1_name": "Buy 1 Scissors Set",
+        "t1_tag": "SAVE 50%",
+        "t1_desc": "1× 5-Blade Herb Scissors + Comb",
+        "t2_name": "Buy 2 Scissors Sets",
+        "t2_tag": "EXTRA 15% OFF",
+        "t2_desc": "2× Sets · Kitchen & Gift",
+        "t3_name": "Buy 3 Scissors Sets",
+        "t3_tag": "EXTRA 25% OFF",
+        "t3_desc": "3× Sets · Family Value Pack",
+        "quote_img_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/c162c84f-b2fd-4cfb-e684-a68260eca200.png?v=1797836299",
+        "quote_text": "What used to take me five minutes on a cutting board now takes ten seconds straight over the pan. Five stainless blades give clean, even cuts every single snip.",
+        "quote_author": "Olivia B. · Verified Home Cook",
+        "acc_1_title": "How to Use & Clean in 5 Seconds",
+        "acc_1_body": "Hold scallions, herbs, or leafy greens directly over your bowl or pan and snip—5 parallel blades slice cleanly in one motion. After use, swipe the included cleaning comb down the blades to push out any herb bits, then rinse under warm water or place in the dishwasher.",
+        "acc_2_title": "Materials & What’s Included",
+        "acc_2_body": "5× heavy-duty food-grade stainless steel parallel blades with reinforced steel rivet, ergonomic non-slip comfort-grip handles, 1× fitted blade safety cover, and 1× slotted cleaning comb.",
+        "acc_3_title": "US Shipping & 90-Day Guarantee",
+        "acc_3_body": "Orders dispatch within 24–48 business hours from US fulfillment hubs with full tracking. Free Standard US Shipping unlocks automatically on orders $69+. Backed by our 90-Day Satisfaction Guarantee (support@tryzavelyn.com)."
+      }
+    },
+    "benefit_ticker": {
+      "type": "zav-clx-ticker",
+      "blocks": {
+        "b1": {
+          "type": "item",
+          "settings": {
+            "text": "CHOP HERBS & SCALLIONS 5× FASTER"
+          }
+        },
+        "b2": {
+          "type": "item",
+          "settings": {
+            "text": "5 RAZOR-SHARP STAINLESS BLADES"
+          }
+        },
+        "b3": {
+          "type": "item",
+          "settings": {
+            "text": "INCLUDES CLEANING COMB & COVER"
+          }
+        },
+        "b4": {
+          "type": "item",
+          "settings": {
+            "text": "ZERO CUTTING BOARD MESS"
+          }
+        },
+        "b5": {
+          "type": "item",
+          "settings": {
+            "text": "FREE STANDARD US SHIPPING $69+"
+          }
+        },
+        "b6": {
+          "type": "item",
+          "settings": {
+            "text": "90-DAY MONEY-BACK GUARANTEE"
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6"
+      ],
+      "settings": {}
+    },
+    "visual_strip": {
+      "type": "zav-clx-visual-strip",
+      "blocks": {
+        "v1": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w750_0e5d80c8-bfd4-4cf7-8db6-c0f6ef2735d8.jpg?v=1797836299",
+            "caption": "5 parallel stainless blades slice evenly in one snip"
+          }
+        },
+        "v2": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w750_72ab36b4-37fe-4ce9-a63e-672ca7cf1c42.jpg?v=1797836299",
+            "caption": "Snip herbs directly over bowls, pans & salads"
+          }
+        },
+        "v3": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w750_b77b4f33-45cb-4419-97f0-fa2711e8e30a.jpg?v=1797836299",
+            "caption": "Ergonomic non-slip grip for effortless prep"
+          }
+        },
+        "v4": {
+          "type": "card",
+          "settings": {
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w150.jpg?v=1797836299",
+            "caption": "Built-in cleaning comb clears blades in seconds"
+          }
+        }
+      },
+      "block_order": [
+        "v1",
+        "v2",
+        "v3",
+        "v4"
+      ],
+      "settings": {}
+    },
+    "features": {
+      "type": "zav-clx-features",
+      "blocks": {
+        "f1": {
+          "type": "feature",
+          "settings": {
+            "num": "FEATURE 01",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w750_0e5d80c8-bfd4-4cf7-8db6-c0f6ef2735d8.jpg?v=1797836299",
+            "title": "5 Precision Blades = 5× Faster Meal Prep",
+            "desc": "One squeeze equals five clean knife chops—turn whole bunches of scallions, chives, cilantro, or basil into uniform garnishes in seconds."
+          }
+        },
+        "f2": {
+          "type": "feature",
+          "settings": {
+            "num": "FEATURE 02",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w750_72ab36b4-37fe-4ce9-a63e-672ca7cf1c42.jpg?v=1797836299",
+            "title": "Food-Grade Stainless Steel That Won’t Bruise Herbs",
+            "desc": "Sharp, rust-resistant blades slice cleanly through delicate leaves instead of crushing them, preserving fresh aroma and crisp texture."
+          }
+        },
+        "f3": {
+          "type": "feature",
+          "settings": {
+            "num": "FEATURE 03",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w750_b77b4f33-45cb-4419-97f0-fa2711e8e30a.jpg?v=1797836299",
+            "title": "Custom Cleaning Comb & Blade Safety Cover",
+            "desc": "Slide the slotted comb between the blades for instant cleanup and snap on the protective sheath for safe kitchen drawer storage."
+          }
+        },
+        "f4": {
+          "type": "feature",
+          "settings": {
+            "num": "FEATURE 04",
+            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/w150_b1b68948-bcfe-4053-8a6a-c5d137b26422.jpg?v=1797836299",
+            "title": "Ergonomic Comfort-Grip Handle",
+            "desc": "Contoured non-slip handles stay steady even with wet hands, making daily salad, soup, ramen, and taco prep effortless."
+          }
+        }
+      },
+      "block_order": [
+        "f1",
+        "f2",
+        "f3",
+        "f4"
+      ],
+      "settings": {
+        "eyebrow": "SMART KITCHEN ESSENTIAL",
+        "heading": "Why 18,030+ Home Cooks Upgrade Their Prep with Zavelyn",
+        "subtitle": "Faster chopping, cleaner garnishes, and zero extra cutting boards to wash."
+      }
+    },
+    "reviews": {
+      "type": "zav-clx-reviews",
+      "settings": {
+        "eyebrow": "4.9/5 · VERIFIED CUSTOMER REVIEWS",
+        "heading": "What Home Cooks Say About The 5-Blade Herb & Spring Onion Scissors",
+        "subtitle": "Real feedback from verified US Zavelyn buyers.",
+        "score": "4.9",
+        "count_label": "15 Verified Reviews",
+        "cta_label": "Shop Above",
+        "filter_tags": "Chopping Speed,Comfort & Grip,Easy Cleanup,Everyday Prep",
+        "reviews_json": "[{\"rating\":5,\"name\":\"Olivia B.\",\"variant\":\"1 Unit\",\"tag\":\"Chopping Speed\",\"date\":\"2 days ago\",\"title\":\"Chops scallions and chives in 10 seconds flat\",\"text\":\"What used to take me five minutes on a cutting board now takes ten seconds straight over the pan. Five stainless blades give clean, even cuts every single snip.\"},{\"rating\":5,\"name\":\"Sophie L.\",\"variant\":\"2 Units\",\"tag\":\"Comfort & Grip\",\"date\":\"3 days ago\",\"title\":\"Ergonomic non-slip handle feels great even with wet hands\",\"text\":\"Zero slipping or hand fatigue when prepping big taco nights or stir-fry bowls. Bought the 2-pack so I always have a clean pair ready.\"},{\"rating\":5,\"name\":\"Daniel H.\",\"variant\":\"1 Unit\",\"tag\":\"Easy Cleanup\",\"date\":\"5 days ago\",\"title\":\"The included cleaning comb is genius\",\"text\":\"One quick swipe with the comb clears every stuck herb leaf between the five blades, then a fast rinse under warm water and it’s spotless.\"},{\"rating\":5,\"name\":\"Rachel M.\",\"variant\":\"3 Units\",\"tag\":\"Everyday Prep\",\"date\":\"6 days ago\",\"title\":\"Kept one and gifted two to my mom and sister\",\"text\":\"Grabbed the 3-pack for 25% off. Everyone who cooks at home immediately wonders how they lived without 5-blade herb scissors.\"},{\"rating\":5,\"name\":\"Kevin T.\",\"variant\":\"1 Unit\",\"tag\":\"Chopping Speed\",\"date\":\"1 week ago\",\"title\":\"No more bruising delicate basil and cilantro\",\"text\":\"Unlike dull knives that crush fresh herbs into a mushy mess, these sharp stainless blades snip cleanly right onto soup, ramen, and salads.\"},{\"rating\":5,\"name\":\"Amanda K.\",\"variant\":\"2 Units\",\"tag\":\"Easy Cleanup\",\"date\":\"1 week ago\",\"title\":\"Saves washing a cutting board every single night\",\"text\":\"I snip green onions straight into ramen bowls and omelets. Zero extra cutting board to scrub afterward.\"},{\"rating\":4,\"name\":\"Brian W.\",\"variant\":\"1 Unit\",\"tag\":\"Chopping Speed\",\"date\":\"2 weeks ago\",\"title\":\"Super sharp right out of the box\",\"text\":\"Cuts through thick scallion stalks, parsley, rosemary, and even seaweed strips cleanly. Protective cover keeps the blades safe in the drawer.\"},{\"rating\":4,\"name\":\"Lauren P.\",\"variant\":\"2 Units\",\"tag\":\"Comfort & Grip\",\"date\":\"2 weeks ago\",\"title\":\"Lightweight and balanced in the hand\",\"text\":\"Comfortable soft-grip handles make quick work of garnish prep for family dinners.\"},{\"rating\":5,\"name\":\"Jessica R.\",\"variant\":\"1 Unit\",\"tag\":\"Everyday Prep\",\"date\":\"2 weeks ago\",\"title\":\"Game changer for ramen, tacos, and salads\",\"text\":\"Makes every home-cooked meal look restaurant-plated in seconds without pulling out the chef’s knife.\"},{\"rating\":5,\"name\":\"Chris D.\",\"variant\":\"1 Unit\",\"tag\":\"Easy Cleanup\",\"date\":\"3 weeks ago\",\"title\":\"Dishwasher safe and zero rust\",\"text\":\"Been using them almost daily for three weeks—still razor sharp and stainless steel looks brand new.\"},{\"rating\":5,\"name\":\"Emily S.\",\"variant\":\"2 Units\",\"tag\":\"Chopping Speed\",\"date\":\"3 weeks ago\",\"title\":\"Cuts meal prep time in half\",\"text\":\"Five uniform slices in a single snip. Perfect for fresh dill, mint, chives, and lettuce ribbons.\"},{\"rating\":5,\"name\":\"Tyler G.\",\"variant\":\"1 Unit\",\"tag\":\"Comfort & Grip\",\"date\":\"3 weeks ago\",\"title\":\"Protective blade sheath is a great touch\",\"text\":\"Slides right on when stored in our utensil drawer so nobody accidentally nicks a finger.\"},{\"rating\":5,\"name\":\"Hannah N.\",\"variant\":\"3 Units\",\"tag\":\"Everyday Prep\",\"date\":\"4 weeks ago\",\"title\":\"Best under-$25 kitchen upgrade\",\"text\":\"Simple, practical, and genuinely gets used every single day.\"},{\"rating\":4,\"name\":\"David C.\",\"variant\":\"1 Unit\",\"tag\":\"Easy Cleanup\",\"date\":\"1 month ago\",\"title\":\"Sturdy stainless rivets and clean cut\",\"text\":\"Blades stay aligned cleanly without wobbling. Rinse right after cutting sticky herbs for easiest cleaning.\"},{\"rating\":3,\"name\":\"Mark V.\",\"variant\":\"1 Unit\",\"tag\":\"Everyday Prep\",\"date\":\"1 month ago\",\"title\":\"USPS took 6 days, scissors work awesome\",\"text\":\"Shipping was a couple days slower than expected, but the 5-blade scissors are super sharp and save tons of prep time.\"}]"
+      }
+    },
+    "faq": {
+      "type": "zav-clx-faq",
+      "blocks": {
+        "q1": {
+          "type": "qa",
+          "settings": {
+            "question": "What foods can I cut with these 5-blade scissors?",
+            "answer": "They excel at green onions (scallions), chives, cilantro, parsley, basil, mint, dill, rosemary, lettuce ribbons, seaweed (nori), and fresh salad toppings."
+          }
+        },
+        "q2": {
+          "type": "qa",
+          "settings": {
+            "question": "How do I clean between the 5 blades?",
+            "answer": "Use the included slotted cleaning comb to sweep out any herb bits in one quick pass, then rinse under warm soapy water or place in the dishwasher."
+          }
+        },
+        "q3": {
+          "type": "qa",
+          "settings": {
+            "question": "Are the blades rust-resistant stainless steel?",
+            "answer": "Yes — all 5 parallel blades are crafted from durable, food-grade stainless steel built for daily kitchen use."
+          }
+        },
+        "q4": {
+          "type": "qa",
+          "settings": {
+            "question": "Does it include a protective cover for drawer storage?",
+            "answer": "Yes! Every set includes both a fitted protective blade sheath and the slotted cleaning comb."
+          }
+        },
+        "q5": {
+          "type": "qa",
+          "settings": {
+            "question": "How fast is shipping and what is your guarantee?",
+            "answer": "Orders dispatch within 24–48 business hours from US fulfillment hubs with full tracking. Free Standard US Shipping unlocks on orders $69+, backed by our 90-Day Guarantee (support@tryzavelyn.com)."
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5"
+      ],
+      "settings": {
+        "eyebrow": "COMMON QUESTIONS",
+        "heading": "Frequently Asked Questions"
+      }
+    },
+    "final_cta": {
+      "type": "zav-clx-final-cta",
+      "settings": {
+        "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/c162c84f-b2fd-4cfb-e684-a68260eca200.png?v=1797836299",
+        "heading": "Chop Herbs & Scallions 5× Faster — Zero Cutting Board Mess",
+        "bullet_1": "5 Sharp Food-Grade Stainless Steel Parallel Blades",
+        "bullet_2": "Includes Cleaning Comb + Protective Blade Cover",
+        "bullet_3": "Free Tracked US Shipping $69+ & 90-Day Guarantee",
+        "cta_label": "GET YOURS NOW"
+      }
+    }
+  },
+  "order": [
+    "buy_box",
+    "benefit_ticker",
+    "visual_strip",
+    "features",
+    "reviews",
+    "faq",
+    "final_cta"
+  ]
+}
