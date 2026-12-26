@@ -3,10 +3,10 @@
     "buy_box": {
       "type": "zav-clx-buybox",
       "settings": {
-        "eyebrow": "2-IN-1 DAY & NIGHT ANTI-GLARE VISOR · 10-SECOND CLIP-ON INSTALL",
-        "rating_text": "4.9/5 · 3,420+ Verified US Drivers",
+        "eyebrow": "",
+        "rating_text": "4.9\/5 · 3,420+ Verified US Drivers",
         "title": "Zavelyn 2-in-1 Day & Night Anti-Glare Car Sun Visor",
-        "submeta": "Smoked Grey Day Lens + Amber Night Lens · Works Over Glasses · 12.6\" × 4.7\"",
+        "submeta": "",
         "intro": "Stop squinting into blinding sunrise sun and harsh oncoming LED headlights. This 2-in-1 flip-down visor clips onto your existing car sun visor in 10 seconds—giving you a smoked grey daytime shield and an amber nighttime anti-glare lens that work comfortably with prescription glasses.",
         "benefit_1": "Smoked grey daytime lens cuts harsh low sun and dashboard glare without blocking road visibility",
         "benefit_2": "Amber nighttime lens softens blinding oncoming LED headlights and wet-road glare after dark",
@@ -25,10 +25,14 @@
         "t3_name": "3 Visors",
         "t3_tag": "BEST VALUE · FREE SHIP",
         "t3_desc": "3× Visors · One for Every Car",
+        "t4_name": "",
+        "t4_tag": "",
+        "t4_desc": "",
         "t1_qty": 1,
         "t2_qty": 2,
         "t3_qty": 3,
-        "quote_img_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/08.jpg?v=1798296544",
+        "t4_qty": 4,
+        "quote_img_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/Screenshot_2026-12-26_220212.png?v=1798297346",
         "quote_text": "I commute home on a dark two-lane highway every evening and modern LED high beams used to wreck my eyes. Flipping down the amber lens softens the harsh glare immediately without darkening the road.",
         "quote_author": "James M. · Verified Driver",
         "acc_1_title": "10-Second Install & Safety Note",
@@ -36,7 +40,7 @@
         "acc_2_title": "Dimensions, Fit & What’s Included",
         "acc_2_body": "Lens Size: 12.6 × 4.7 in (32 × 12 cm). Fit: Universal spring clip fits most sedans, SUVs, crossovers, and pickup trucks (very thick visors or visors with large built-in screens may not fit). In the Box: 1× Dual-Lens Day & Night Anti-Glare Visor with integrated spring clip.",
         "acc_3_title": "US Shipping & 90-Day Guarantee",
-        "acc_3_body": "Orders dispatch within 24–48 business hours with full USPS/UPS tracking. Free Standard US Shipping unlocks automatically on orders $69+ (3-Visor Pack). Covered by our 90-Day Satisfaction Guarantee (support@tryzavelyn.com)."
+        "acc_3_body": "Orders dispatch within 24–48 business hours with full USPS\/UPS tracking. Free Standard US Shipping unlocks automatically on orders $69+ (3-Visor Pack). Covered by our 90-Day Satisfaction Guarantee (support@tryzavelyn.com)."
       }
     },
     "benefit_ticker": {
@@ -89,46 +93,6 @@
       ],
       "settings": {}
     },
-    "visual_strip": {
-      "type": "zav-clx-visual-strip",
-      "blocks": {
-        "v1": {
-          "type": "card",
-          "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/07_0d47ef7f-7a93-4a51-bd4a-162dab1d473a.jpg?v=1798296544",
-            "caption": "Smoked grey lens tames blinding low sun glare"
-          }
-        },
-        "v2": {
-          "type": "card",
-          "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/06_bb6b0206-1fda-4871-b0d6-a99e3c1c0664.jpg?v=1798296544",
-            "caption": "Amber lens softens harsh oncoming LED headlights"
-          }
-        },
-        "v3": {
-          "type": "card",
-          "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/03.jpg?v=1798296544",
-            "caption": "Universal spring clip installs in 10 seconds"
-          }
-        },
-        "v4": {
-          "type": "card",
-          "settings": {
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/04.jpg?v=1798296544",
-            "caption": "Works comfortably with prescription glasses"
-          }
-        }
-      },
-      "block_order": [
-        "v1",
-        "v2",
-        "v3",
-        "v4"
-      ],
-      "settings": {}
-    },
     "features": {
       "type": "zav-clx-features",
       "blocks": {
@@ -136,7 +100,7 @@
           "type": "feature",
           "settings": {
             "num": "FEATURE 01",
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/07_0d47ef7f-7a93-4a51-bd4a-162dab1d473a.jpg?v=1798296544",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/04.jpg?v=1798296544",
             "title": "Daytime Smoked Grey Sun Shield",
             "desc": "Filters harsh low-angle sunrise, sunset, and snow glare while keeping traffic lights, lane lines, and brake lights crisp and clear."
           }
@@ -145,7 +109,7 @@
           "type": "feature",
           "settings": {
             "num": "FEATURE 02",
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/06_bb6b0206-1fda-4871-b0d6-a99e3c1c0664.jpg?v=1798296544",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/05_75d91a5d-8462-4ecd-a506-d22911f2e9f7.jpg?v=1798296544",
             "title": "Nighttime Amber Headlight Diffuser",
             "desc": "Engineered to tone down piercing oncoming LED high beams and wet-pavement glare so evening commutes feel calmer and less fatiguing."
           }
@@ -154,7 +118,7 @@
           "type": "feature",
           "settings": {
             "num": "FEATURE 03",
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/05_75d91a5d-8462-4ecd-a506-d22911f2e9f7.jpg?v=1798296544",
+            "image_url": "https:\/\/tryzavelyn.com\/cdn\/shop\/files\/01.jpg?v=1798296544&width=1000",
             "title": "Zero Pressure on Prescription Glasses",
             "desc": "Unlike bulky fit-over sunglasses or clip-ons that scratch lenses, this mounts overhead to your car visor so nothing touches your face."
           }
@@ -163,7 +127,7 @@
           "type": "feature",
           "settings": {
             "num": "FEATURE 04",
-            "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/image_fe3720bd-a133-4930-9109-1ef59adbb8ee.jpg?v=1798296544",
+            "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/image_fe3720bd-a133-4930-9109-1ef59adbb8ee.jpg?v=1798296544",
             "title": "10-Second Universal Clip & Flat Fold",
             "desc": "Slides tightly onto almost any car, SUV, or truck visor with zero tools and folds flat out of sight whenever you don’t need it."
           }
@@ -184,14 +148,14 @@
     "reviews": {
       "type": "zav-clx-reviews",
       "settings": {
-        "eyebrow": "4.9/5 · VERIFIED DRIVER REVIEWS",
+        "eyebrow": "4.9\/5 · VERIFIED DRIVER REVIEWS",
         "heading": "What Drivers Say About The 2-in-1 Day & Night Anti-Glare Visor",
         "subtitle": "Real feedback from verified US Zavelyn drivers.",
         "score": "4.9",
         "count_label": "15 Verified Reviews",
         "cta_label": "Shop Above",
         "filter_tags": "Night Headlights,Low Sun Glare,Glasses Friendly,10-Second Install",
-        "reviews_json": "[{\"rating\":5,\"name\":\"James M.\",\"variant\":\"2 Units\",\"tag\":\"Night Headlights\",\"date\":\"2 days ago\",\"title\":\"Takes the sting right out of blinding truck LEDs\",\"text\":\"I commute home on a dark two-lane highway every evening and modern LED high beams used to wreck my eyes. Flipping down the amber lens softens the harsh glare immediately without darkening the road.\"},{\"rating\":5,\"name\":\"Andrea R.\",\"variant\":\"2 Units\",\"tag\":\"Low Sun Glare\",\"date\":\"3 days ago\",\"title\":\"Life saver for sunrise and sunset highway drives\",\"text\":\"The smoked grey daytime panel blocks blinding low winter sun right over the hood while still letting me see traffic lights and brake lights clearly. Bought 2 for driver and passenger.\"},{\"rating\":5,\"name\":\"Robert K.\",\"variant\":\"1 Unit\",\"tag\":\"Glasses Friendly\",\"date\":\"5 days ago\",\"title\":\"Works effortlessly over my prescription glasses\",\"text\":\"Clip-on sunglasses always scratched my lenses and felt heavy on my nose. Since this mounts directly to the car visor, nothing sits on my face.\"},{\"rating\":5,\"name\":\"Linda S.\",\"variant\":\"3 Units\",\"tag\":\"10-Second Install\",\"date\":\"6 days ago\",\"title\":\"Put one in all three family vehicles in 2 minutes\",\"text\":\"Literally slid the spring clip onto my CR-V, my husband’s F-150, and our daughter’s Civic in 10 seconds each. Holds firm even on bumpy roads.\"},{\"rating\":5,\"name\":\"David P.\",\"variant\":\"2 Units\",\"tag\":\"Night Headlights\",\"date\":\"1 week ago\",\"title\":\"Much more relaxed driving at night in the rain\",\"text\":\"Wet pavement reflections plus lifted pickup headlights used to give me instant headaches. The yellow night visor cuts that harsh starburst haze cleanly.\"},{\"rating\":5,\"name\":\"Karen T.\",\"variant\":\"1 Unit\",\"tag\":\"Low Sun Glare\",\"date\":\"1 week ago\",\"title\":\"Folds flat out of the way when I don’t need it\",\"text\":\"Super clean hinge design—flip down grey for sunny mornings, amber for night, or fold both flat against the factory visor.\"},{\"rating\":4,\"name\":\"Michael B.\",\"variant\":\"2 Units\",\"tag\":\"10-Second Install\",\"date\":\"2 weeks ago\",\"title\":\"Solid clip grip, just peel both protective films first\",\"text\":\"Remember to peel the clear protective film off both sides of each lens before driving—once peeled, clarity is crystal sharp.\"},{\"rating\":4,\"name\":\"Susan H.\",\"variant\":\"1 Unit\",\"tag\":\"Glasses Friendly\",\"date\":\"2 weeks ago\",\"title\":\"Great for shorter drivers too\",\"text\":\"Factory car visors never drop low enough for me. This adds the exact 4.7 inches of coverage I needed without blocking my view.\"},{\"rating\":5,\"name\":\"Gary W.\",\"variant\":\"3 Units\",\"tag\":\"Night Headlights\",\"date\":\"2 weeks ago\",\"title\":\"Best $75 safety upgrade for our three cars\",\"text\":\"Unlocked free shipping with the 3-pack. Every driver in the house noticed the difference on the first night drive.\"},{\"rating\":5,\"name\":\"Patricia L.\",\"variant\":\"1 Unit\",\"tag\":\"Low Sun Glare\",\"date\":\"3 weeks ago\",\"title\":\"No more squinting into afternoon glare\",\"text\":\"Driving west at 5 PM used to be miserable. Now I just tap the grey lens down with one finger.\"},{\"rating\":5,\"name\":\"Thomas G.\",\"variant\":\"2 Units\",\"tag\":\"10-Second Install\",\"date\":\"3 weeks ago\",\"title\":\"Zero rattling on highway expansion joints\",\"text\":\"Spring clamp holds tightly to my Silverado sun visor without slipping or vibrating.\"},{\"rating\":5,\"name\":\"Nancy D.\",\"variant\":\"1 Unit\",\"tag\":\"Glasses Friendly\",\"date\":\"3 weeks ago\",\"title\":\"Finally comfortable driving after dusk again\",\"text\":\"I used to avoid night driving because of glare with my glasses. The amber panel makes oncoming traffic way easier on my eyes.\"},{\"rating\":5,\"name\":\"Steve C.\",\"variant\":\"2 Units\",\"tag\":\"Night Headlights\",\"date\":\"4 weeks ago\",\"title\":\"Clean optical clarity, zero distortion\",\"text\":\"Wide 12.6-inch lens covers the full windshield view cleanly with zero wavy distortion.\"},{\"rating\":4,\"name\":\"Diane N.\",\"variant\":\"1 Unit\",\"tag\":\"Low Sun Glare\",\"date\":\"1 month ago\",\"title\":\"Very practical gift for older parents\",\"text\":\"Got one for my dad’s Camry—he immediately asked for a second one for the passenger side.\"},{\"rating\":3,\"name\":\"Paul V.\",\"variant\":\"1 Unit\",\"tag\":\"10-Second Install\",\"date\":\"1 month ago\",\"title\":\"USPS took 6 days, visor itself works great\",\"text\":\"Delivery took a couple extra days, but installation took 10 seconds and both lenses work exactly as described.\"}]"
+        "reviews_json": "[{\"rating\":5,\"name\":\"James M.\",\"variant\":\"2 Units\",\"tag\":\"Night Headlights\",\"date\":\"2 days ago\",\"title\":\"Takes the sting right out of blinding truck LEDs\",\"text\":\"I commute home on a dark two-lane highway every evening and modern LED high beams used to wreck my eyes. Flipping down the amber lens softens the harsh glare immediately without darkening the road.\",\"photo\":\"https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/Screenshot_2026-12-26_215927.png?v=1798297254\"},{\"rating\":5,\"name\":\"Andrea R.\",\"variant\":\"2 Units\",\"tag\":\"Low Sun Glare\",\"date\":\"3 days ago\",\"title\":\"Life saver for sunrise and sunset highway drives\",\"text\":\"The smoked grey daytime panel blocks blinding low winter sun right over the hood while still letting me see traffic lights and brake lights clearly. Bought 2 for driver and passenger.\",\"photo\":\"https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/Screenshot_2026-12-26_215908.png?v=1798297255\"},{\"rating\":5,\"name\":\"Robert K.\",\"variant\":\"1 Unit\",\"tag\":\"Glasses Friendly\",\"date\":\"5 days ago\",\"title\":\"Works effortlessly over my prescription glasses\",\"text\":\"Clip-on sunglasses always scratched my lenses and felt heavy on my nose. Since this mounts directly to the car visor, nothing sits on my face.\",\"photo\":\"https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/Screenshot_2026-12-26_220010.png?v=1798297255\"},{\"rating\":5,\"name\":\"Linda S.\",\"variant\":\"3 Units\",\"tag\":\"10-Second Install\",\"date\":\"6 days ago\",\"title\":\"Put one in all three family vehicles in 2 minutes\",\"text\":\"Literally slid the spring clip onto my CR-V, my husband’s F-150, and our daughter’s Civic in 10 seconds each. Holds firm even on bumpy roads.\",\"photo\":\"https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/Screenshot_2026-12-26_220005.png?v=1798297255\"},{\"rating\":5,\"name\":\"David P.\",\"variant\":\"2 Units\",\"tag\":\"Night Headlights\",\"date\":\"1 week ago\",\"title\":\"Much more relaxed driving at night in the rain\",\"text\":\"Wet pavement reflections plus lifted pickup headlights used to give me instant headaches. The yellow night visor cuts that harsh starburst haze cleanly.\",\"photo\":\"https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/Screenshot_2026-12-26_215915.png?v=1798297255\"},{\"rating\":5,\"name\":\"Karen T.\",\"variant\":\"1 Unit\",\"tag\":\"Low Sun Glare\",\"date\":\"1 week ago\",\"title\":\"Folds flat out of the way when I don’t need it\",\"text\":\"Super clean hinge design—flip down grey for sunny mornings, amber for night, or fold both flat against the factory visor.\",\"photo\":\"https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/Screenshot_2026-12-26_215859.png?v=1798297255\"},{\"rating\":4,\"name\":\"Michael B.\",\"variant\":\"2 Units\",\"tag\":\"10-Second Install\",\"date\":\"2 weeks ago\",\"title\":\"Solid clip grip, just peel both protective films first\",\"text\":\"Remember to peel the clear protective film off both sides of each lens before driving—once peeled, clarity is crystal sharp.\"},{\"rating\":4,\"name\":\"Susan H.\",\"variant\":\"1 Unit\",\"tag\":\"Glasses Friendly\",\"date\":\"2 weeks ago\",\"title\":\"Great for shorter drivers too\",\"text\":\"Factory car visors never drop low enough for me. This adds the exact 4.7 inches of coverage I needed without blocking my view.\"},{\"rating\":5,\"name\":\"Gary W.\",\"variant\":\"3 Units\",\"tag\":\"Night Headlights\",\"date\":\"2 weeks ago\",\"title\":\"Best $75 safety upgrade for our three cars\",\"text\":\"Unlocked free shipping with the 3-pack. Every driver in the house noticed the difference on the first night drive.\"},{\"rating\":5,\"name\":\"Patricia L.\",\"variant\":\"1 Unit\",\"tag\":\"Low Sun Glare\",\"date\":\"3 weeks ago\",\"title\":\"No more squinting into afternoon glare\",\"text\":\"Driving west at 5 PM used to be miserable. Now I just tap the grey lens down with one finger.\"},{\"rating\":5,\"name\":\"Thomas G.\",\"variant\":\"2 Units\",\"tag\":\"10-Second Install\",\"date\":\"3 weeks ago\",\"title\":\"Zero rattling on highway expansion joints\",\"text\":\"Spring clamp holds tightly to my Silverado sun visor without slipping or vibrating.\"},{\"rating\":5,\"name\":\"Nancy D.\",\"variant\":\"1 Unit\",\"tag\":\"Glasses Friendly\",\"date\":\"3 weeks ago\",\"title\":\"Finally comfortable driving after dusk again\",\"text\":\"I used to avoid night driving because of glare with my glasses. The amber panel makes oncoming traffic way easier on my eyes.\"},{\"rating\":5,\"name\":\"Steve C.\",\"variant\":\"2 Units\",\"tag\":\"Night Headlights\",\"date\":\"4 weeks ago\",\"title\":\"Clean optical clarity, zero distortion\",\"text\":\"Wide 12.6-inch lens covers the full windshield view cleanly with zero wavy distortion.\"},{\"rating\":4,\"name\":\"Diane N.\",\"variant\":\"1 Unit\",\"tag\":\"Low Sun Glare\",\"date\":\"1 month ago\",\"title\":\"Very practical gift for older parents\",\"text\":\"Got one for my dad’s Camry—he immediately asked for a second one for the passenger side.\"},{\"rating\":3,\"name\":\"Paul V.\",\"variant\":\"1 Unit\",\"tag\":\"10-Second Install\",\"date\":\"1 month ago\",\"title\":\"USPS took 6 days, visor itself works great\",\"text\":\"Delivery took a couple extra days, but installation took 10 seconds and both lenses work exactly as described.\"}]"
       }
     },
     "faq": {
@@ -248,7 +212,7 @@
     "final_cta": {
       "type": "zav-clx-final-cta",
       "settings": {
-        "image_url": "https://cdn.shopify.com/s/files/1/0826/2483/9865/files/08.jpg?v=1798296544",
+        "image_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/0826\/2483\/9865\/files\/08.jpg?v=1798296544",
         "heading": "Drive Clearer Day & Night — Zero Blinding Glare",
         "bullet_1": "Smoked Grey Day Lens + Amber Night Headlight Lens",
         "bullet_2": "10-Second Universal Clip Install · Prescription Glasses Friendly",
@@ -260,7 +224,6 @@
   "order": [
     "buy_box",
     "benefit_ticker",
-    "visual_strip",
     "features",
     "reviews",
     "faq",
